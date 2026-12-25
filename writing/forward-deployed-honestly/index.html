@@ -195,6 +195,16 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
  .cta{padding:30px 24px}
 }
 @media print{body{background:#fff}.stats{border-color:#ccc}.stat+.stat{border-color:#ccc}}
+
+/* Minimal editorial figures */
+.fig{margin:34px 0;padding:26px 26px 18px;background:#10141a;border:1px solid var(--line);border-radius:14px}
+.fig svg{width:100%;height:auto;display:block}
+.fig figcaption{color:var(--mut);font-size:13.5px;line-height:1.55;margin-top:16px}
+.fig .fl{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:11px;letter-spacing:.14em;fill:#a7adb6;text-transform:uppercase}
+.fig .ft{font-family:Georgia,"Times New Roman",serif;font-size:17px;fill:#f2f0eb}
+.fig .fs{font-size:12.5px;fill:#a7adb6}
+.fig .box{fill:#141922;stroke:rgba(242,240,235,.16)}
+.fig .acc{fill:#6fc7d4}.fig .grn{fill:#8fd0b2}.fig .line{stroke:rgba(242,240,235,.28);fill:none}
 </style></head><body>
 <nav><div class="in"><span class="brand"><a href="/" style="color:inherit;text-decoration:none">bill<b>shoap</b>.com</a></span><button type="button" class="menu-btn" aria-label="Menu" aria-expanded="false">&#9776;</button><span class="links">
 <a href="/">Home</a><a href="/writing/">Writing</a><a href="/resume.pdf" class="hideS">Résumé PDF</a><a href="/#contact">Contact</a>
@@ -204,6 +214,30 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
 <h1>Forward deployed, honestly</h1>
 <p class="dek">Forward deployed engineering is having a moment, which means it&rsquo;s also collecting buzzwords. Strip those away and the job is old and simple: sit with the customer, understand the work, build the thing inside their constraints, and stay until people actually use it. Some notes from doing versions of this for 19 years.</p>
 <p class="byline">Bill Shoap · December 25, 2026 · <a href="/writing/">All writing</a></p>
+<figure class="fig" role="img" aria-label="Diagram: forward deployed loop from discovery to prototype to integration to adoption">
+<svg viewBox="0 0 720 220">
+<text x="0" y="18" class="fl">The forward deployed loop</text>
+<g>
+<rect x="0" y="60" width="158" height="86" rx="10" class="box"/>
+<text x="79" y="92" text-anchor="middle" class="ft">Discovery</text>
+<text x="79" y="114" text-anchor="middle" class="fs">watch the real</text><text x="79" y="130" text-anchor="middle" class="fs">workflow, not the doc</text>
+<rect x="187" y="60" width="158" height="86" rx="10" class="box"/>
+<text x="266" y="92" text-anchor="middle" class="ft">Prototype</text>
+<text x="266" y="114" text-anchor="middle" class="fs">on the real</text><text x="266" y="130" text-anchor="middle" class="fs">data shape</text>
+<rect x="374" y="60" width="158" height="86" rx="10" class="box"/>
+<text x="453" y="92" text-anchor="middle" class="ft">Integration</text>
+<text x="453" y="114" text-anchor="middle" class="fs">auth · APIs · audit ·</text><text x="453" y="130" text-anchor="middle" class="fs">change control</text>
+<rect x="561" y="60" width="158" height="86" rx="10" fill="none" stroke="rgba(143,208,178,.55)"/>
+<text x="640" y="92" text-anchor="middle" class="ft">Adoption</text>
+<text x="640" y="114" text-anchor="middle" class="fs">measured use,</text><text x="640" y="130" text-anchor="middle" class="fs">not launch day</text>
+</g>
+<g stroke="rgba(111,199,212,.8)" fill="none"><path d="M160 103 H183"/><path d="M347 103 H370"/><path d="M534 103 H557"/></g>
+<path d="M640 150 C640 196 79 196 79 150" stroke="rgba(242,240,235,.28)" fill="none" stroke-dasharray="4 5"/>
+<text x="360" y="206" text-anchor="middle" class="fs">What adoption teaches feeds the next discovery</text>
+</svg>
+<figcaption>Four phases, one loop. Demos live in phase two; forward deployment is everything around it.</figcaption>
+</figure>
+
 
 <h3>Discovery means watching the work</h3>
 <p>The workflow in the requirements document is a polite fiction. The real workflow lives in spreadsheets with names like <code>FINAL_v7_REAL.xlsx</code>, in the workaround the senior adjuster invented in 2019, in the field everyone leaves blank because the downstream system ignores it. You find the real workflow by sitting with the people who do it — clinical teams, claims staff, training officers — and asking what they do when the system doesn&rsquo;t cooperate.</p>
