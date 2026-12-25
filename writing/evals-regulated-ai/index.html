@@ -195,6 +195,16 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
  .cta{padding:30px 24px}
 }
 @media print{body{background:#fff}.stats{border-color:#ccc}.stat+.stat{border-color:#ccc}}
+
+/* Minimal editorial figures */
+.fig{margin:34px 0;padding:26px 26px 18px;background:#10141a;border:1px solid var(--line);border-radius:14px}
+.fig svg{width:100%;height:auto;display:block}
+.fig figcaption{color:var(--mut);font-size:13.5px;line-height:1.55;margin-top:16px}
+.fig .fl{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:11px;letter-spacing:.14em;fill:#a7adb6;text-transform:uppercase}
+.fig .ft{font-family:Georgia,"Times New Roman",serif;font-size:17px;fill:#f2f0eb}
+.fig .fs{font-size:12.5px;fill:#a7adb6}
+.fig .box{fill:#141922;stroke:rgba(242,240,235,.16)}
+.fig .acc{fill:#6fc7d4}.fig .grn{fill:#8fd0b2}.fig .line{stroke:rgba(242,240,235,.28);fill:none}
 </style></head><body>
 <nav><div class="in"><span class="brand"><a href="/" style="color:inherit;text-decoration:none">bill<b>shoap</b>.com</a></span><button type="button" class="menu-btn" aria-label="Menu" aria-expanded="false">&#9776;</button><span class="links">
 <a href="/">Home</a><a href="/writing/">Writing</a><a href="/resume.pdf" class="hideS">Résumé PDF</a><a href="/#contact">Contact</a>
@@ -204,6 +214,29 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
 <h1>In regulated AI, the evals are the product</h1>
 <p class="dek">In healthcare, insurance, and public safety, an agent that&rsquo;s right 95% of the time isn&rsquo;t impressive. It&rsquo;s a liability with good marketing. The work that makes agents deployable in regulated environments isn&rsquo;t the model — it&rsquo;s the evaluation and guardrail layer around it.</p>
 <p class="byline">Bill Shoap · December 25, 2026 · <a href="/writing/">All writing</a></p>
+<figure class="fig" role="img" aria-label="Diagram: verification pipeline from golden set to deterministic checks to LLM judge to human gate">
+<svg viewBox="0 0 720 220">
+<text x="0" y="18" class="fl">Verification pipeline — cheapest check first</text>
+<g>
+<rect x="0" y="60" width="158" height="86" rx="10" class="box"/>
+<text x="79" y="92" text-anchor="middle" class="ft">Golden set</text>
+<text x="79" y="114" text-anchor="middle" class="fs">real workflows,</text><text x="79" y="130" text-anchor="middle" class="fs">real failure modes</text>
+<rect x="187" y="60" width="158" height="86" rx="10" class="box"/>
+<text x="266" y="92" text-anchor="middle" class="ft">Deterministic</text>
+<text x="266" y="114" text-anchor="middle" class="fs">schema · rules ·</text><text x="266" y="130" text-anchor="middle" class="fs">PII tokenization</text>
+<rect x="374" y="60" width="158" height="86" rx="10" class="box"/>
+<text x="453" y="92" text-anchor="middle" class="ft">LLM judge</text>
+<text x="453" y="114" text-anchor="middle" class="fs">groundedness,</text><text x="453" y="130" text-anchor="middle" class="fs">calibrated, sampled</text>
+<rect x="561" y="60" width="158" height="86" rx="10" fill="none" stroke="rgba(143,208,178,.55)"/>
+<text x="640" y="92" text-anchor="middle" class="ft">Human gate</text>
+<text x="640" y="114" text-anchor="middle" class="fs">irreversible +</text><text x="640" y="130" text-anchor="middle" class="fs">regulated actions</text>
+</g>
+<g stroke="rgba(111,199,212,.8)" fill="none"><path d="M160 103 H183"/><path d="M347 103 H370"/><path d="M534 103 H557"/></g>
+<text x="360" y="186" text-anchor="middle" class="fs">Every failure becomes a new golden-set case. Audit trail at every step.</text>
+</svg>
+<figcaption>Order matters: deterministic checks catch what they can for free, judges grade what rules cannot, and humans spend attention only where a mistake cannot be taken back.</figcaption>
+</figure>
+
 
 <h3>Start with the workflow, not the benchmark</h3>
 <p>Public benchmarks tell you almost nothing about whether an agent can handle <em>your</em> claims queue, <em>your</em> adherence outreach, <em>your</em> training records. The eval set that matters is built from the customer&rsquo;s real work: actual inputs (de-identified), the outputs a good human produces, and — most valuable of all — the edge cases where good humans disagree. That disagreement is where your rubric lives.</p>
