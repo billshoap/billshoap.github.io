@@ -108,7 +108,7 @@ footer a{color:var(--acc);text-decoration:none;font-weight:650}
 @media print{nav,.btns,.cta{display:none}body{background:#fff;color:#111}body::before,body::after{display:none}.card,.stat,.plain li,.edu div{background:#fff;border-color:#ccc}h1 .grad,.stat .n{color:#0b6e99;-webkit-text-fill-color:#0b6e99}.lede,ul,.card p,.plain li{color:#222}}
 </style></head><body>
 <nav><div class="in"><span class="brand">bill<b>shoap</b>.com</span><span class="links">
-<a href="#work" class="hideS">Work</a><a href="#products" class="hideS">Projects</a><a href="#experience">Experience</a><a href="/writing/">Writing</a><a href="/resume.pdf">Résumé PDF</a><a href="#" class="copy-email" role="button">Copy Email</a>
+<a href="#work" class="hideS">Work</a><a href="#data" class="hideS">Data as an asset</a><a href="#products" class="hideS">Projects</a><a href="#experience">Experience</a><a href="/writing/">Writing</a><a href="/resume.pdf">Résumé PDF</a><a href="#" class="copy-email" role="button">Copy Email</a>
 </span></div></nav>
 <div class="wrap">
 <header>
@@ -137,6 +137,24 @@ footer a{color:var(--acc);text-decoration:none;font-weight:650}
 <h2>Core skills</h2>
 <div class="tags rv">
 <span>Forward deployed engineering</span><span>Agentic &amp; multi-agent systems</span><span>RAG</span><span>AI evaluations &amp; guardrails</span><span>MCP servers &amp; tool use</span><span>PII/PHI-safe design</span><span>Customer discovery &amp; adoption</span><span>TypeScript / JavaScript</span><span>C# / .NET</span><span>SQL / T-SQL</span><span>Azure</span><span>Google Cloud · Vertex AI · Firebase</span><span>Guidewire</span><span>Snowflake</span><span>PostgreSQL · SQL Server</span><span>Pinecone · Chroma</span><span>Docker · CI/CD</span><span>CMS Stars · PDC adherence</span><span>Pharmacy &amp; payer data</span>
+</div>
+
+<h2 id="data">Data as an asset</h2>
+<p class="lede rv" style="font-size:17px">Models are becoming a commodity. <strong>Governed, proprietary data — connected to a real workflow and a measurable decision — is the asset that compounds.</strong> I have treated data that way since 2007: first as a data architect in payer, pharmacy, insurance, and public-safety systems, now by leveraging those same assets with modern AI and systems-integration practices. An extract nobody trusts is a liability. A data product with an owner, a contract, lineage, and an outcome attached is capital.</p>
+<p class="lede rv" style="font-size:17px;margin-bottom:18px">The pattern is consistent across the work below: find the value trapped in operational data — adherence gaps before Star measures slip, recoverable dollars buried in 835 remittances, underwriting and loss signals scattered across Guidewire, warehouses, and file shares — then make that data safe and usable for agents, and prove the result with evals instead of demos.</p>
+<div class="grid products">
+<div class="card rv"><span class="tag">1 · Inventory the asset</span><h3>Put data on the balance sheet</h3>
+<p>Catalog what the organization actually holds, what decision each dataset drives, and what that decision is worth — recoverable revenue, avoided loss, adherence and Star-measure movement, cycle time.</p>
+<p class="hook">Value first, tooling second: if a dataset cannot be tied to a dollar, a risk, or a customer outcome, it does not get an AI budget.</p></div>
+<div class="card rv"><span class="tag">2 · Make it AI-ready</span><h3>Contracts, quality &amp; semantics</h3>
+<p>Data contracts, quality checks, lineage, entity resolution, and shared definitions — PDC, paid vs. QPA, claim status — so humans and agents mean the same thing by the same word.</p>
+<p class="hook">Integration plumbing done properly: HL7/FHIR, 835 EDI, Guidewire, warehouse and file-system sources, with PII/PHI tokenization and least-privilege access by design.</p></div>
+<div class="card rv"><span class="tag">3 · Put agents to work</span><h3>RAG &amp; tools, not raw databases</h3>
+<p>Agents retrieve from governed corpora and act through MCP tools with scoped permissions — never with a raw connection string and a hope. Multi-agent workflows decompose the job; humans approve the consequential steps.</p>
+<p class="hook">Production evals and guardrails on every system: grounded answers, audit trails, and failure modes measured before customers find them.</p></div>
+<div class="card rv"><span class="tag">4 · Compound it</span><h3>Outcomes become training signal</h3>
+<p>Every decision, correction, and outcome feeds back as labeled data and eval cases. The asset appreciates: better retrieval, sharper agents, and reusable data products instead of one-off extracts.</p>
+<p class="hook">Owners, SLAs, and reuse across teams — the difference between a pilot that demos well and a platform the business runs on.</p></div>
 </div>
 
 <h2 id="products">Selected projects — past work</h2>
