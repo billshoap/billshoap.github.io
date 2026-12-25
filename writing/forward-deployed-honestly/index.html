@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forward deployed, honestly — Bill Shoap</title>
+<meta name="description" content="Discovery, prototyping on real data shapes, the ugly integration middle, adoption metrics, and knowing what to reuse vs. rebuild — notes from 19 years embedding with clinical, business, and public-safety teams.">
+<meta property="og:title" content="Forward deployed, honestly — Bill Shoap">
+<meta property="og:description" content="Discovery, prototyping on real data shapes, the ugly integration middle, adoption metrics, and knowing what to reuse vs. rebuild — notes from 19 years embedding with clinical, business, and public-safety teams.">
+<meta property="og:image" content="https://billshoap.com/profile.jpg">
+<meta property="og:url" content="https://billshoap.com/writing/forward-deployed-honestly/">
+<link rel="icon" href="/profile.jpg">
+<style>
+:root{--ink:#eaf2f8;--mut:#9db4c8;--acc:#22d3ee;--acc2:#818cf8;--acc3:#34d399;--bg:#070d16;--card:rgba(255,255,255,.045);--line:rgba(148,197,255,.16)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16.5px/1.65 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:-40vmax;z-index:-2;background:
+ radial-gradient(42vmax 42vmax at 18% 8%,rgba(34,211,238,.20),transparent 60%),
+ radial-gradient(38vmax 38vmax at 85% 18%,rgba(129,140,248,.20),transparent 60%),
+ radial-gradient(34vmax 34vmax at 55% 95%,rgba(52,211,153,.13),transparent 60%),#070d16;
+ animation:drift 26s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(4vmax,3vmax) scale(1.06)}}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.5;
+ background-image:linear-gradient(rgba(148,197,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(148,197,255,.045) 1px,transparent 1px);
+ background-size:56px 56px;mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 75%)}
+.wrap{max-width:920px;margin:0 auto;padding:0 22px 72px}
+nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:rgba(7,13,22,.72);border-bottom:1px solid var(--line)}
+nav .in{max-width:920px;margin:0 auto;padding:13px 22px;display:flex;justify-content:space-between;align-items:center;gap:14px}
+nav .brand{font-weight:800;letter-spacing:.02em}nav .brand b{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav .links a{color:var(--mut);text-decoration:none;margin-left:18px;font-size:14.5px;font-weight:600}
+nav .links a:hover{color:var(--acc)}
+@media(max-width:640px){nav .links a{margin-left:12px;font-size:13.5px}nav .links a.hideS{display:none}}
+header{padding:64px 0 40px;display:flex;gap:34px;align-items:center;flex-wrap:wrap}
+.ava{position:relative;flex:none}
+.ava img{width:176px;height:176px;border-radius:50%;object-fit:cover;display:block;border:3px solid transparent;
+ background:linear-gradient(var(--bg),var(--bg)) padding-box,linear-gradient(135deg,var(--acc),var(--acc2),var(--acc3)) border-box}
+.ava::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:1px dashed rgba(34,211,238,.35);animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.headtext{flex:1;min-width:270px}
+.kicker{color:var(--acc);font-weight:750;letter-spacing:.16em;text-transform:uppercase;font-size:13px;margin:0 0 10px}
+h1{font-size:clamp(38px,6vw,56px);line-height:1.05;margin:0 0 12px;letter-spacing:-.02em}
+h1 .grad{background:linear-gradient(92deg,var(--acc),var(--acc2) 55%,var(--acc3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:clamp(18px,2.6vw,22px);color:#cfe3f2;font-weight:650;margin:0 0 14px}
+.meta{color:var(--mut)}.meta a{color:var(--acc);text-decoration:none;font-weight:650}.meta a:hover{text-decoration:underline}
+.btns{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:750;color:#04121c;
+ background:linear-gradient(92deg,var(--acc),var(--acc3));box-shadow:0 8px 28px rgba(34,211,238,.28);transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(34,211,238,.38)}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--line);box-shadow:none}
+.btn.alt:hover{border-color:var(--acc);color:var(--acc)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0 6px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;backdrop-filter:blur(8px)}
+.stat .n{font-size:30px;font-weight:850;line-height:1;background:linear-gradient(92deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat .l{color:var(--mut);font-size:13.5px;margin-top:7px;line-height:1.45}
+h2{font-size:14px;text-transform:uppercase;letter-spacing:.18em;color:var(--acc);margin:52px 0 16px;display:flex;align-items:center;gap:14px}
+h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+.lede{font-size:19px;line-height:1.7;color:#d7e6f2;margin:0}
+.lede strong{color:#fff}
+.tags span{display:inline-block;background:rgba(34,211,238,.08);border:1px solid rgba(34,211,238,.22);color:#bdeffb;border-radius:999px;padding:6px 14px;margin:4px 5px 4px 0;font-size:14px;font-weight:620;transition:.18s}
+.tags span:hover{background:rgba(34,211,238,.18);transform:translateY(-1px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px;margin:0;backdrop-filter:blur(8px);transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:rgba(34,211,238,.45)}
+.card h3{margin:0 0 4px;font-size:19px}
+.card .tag{color:var(--acc3);font-size:12.5px;font-weight:750;letter-spacing:.1em;text-transform:uppercase}
+.card p{color:#c9d9e7;margin:8px 0 0}
+.when{color:var(--acc);font-size:13.5px;font-weight:700;letter-spacing:.04em;margin:2px 0 10px}
+.timeline{display:grid;gap:14px}
+.timeline .card{position:relative;padding-left:30px}
+.timeline .card::before{content:"";position:absolute;left:0;top:22px;bottom:22px;width:3px;border-radius:3px;background:linear-gradient(var(--acc),var(--acc2),transparent)}
+ul{margin:8px 0 0;padding-left:20px;color:#c9d9e7}li{margin:6px 0}li strong{color:#fff}
+.plain{list-style:none;padding:0}.plain li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px 18px;margin:10px 0;color:#c9d9e7}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.edu div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.edu b{display:block;color:#fff}.edu span{color:var(--mut);font-size:14px}
+.cta{margin-top:56px;text-align:center;background:linear-gradient(135deg,rgba(34,211,238,.14),rgba(129,140,248,.14));border:1px solid rgba(34,211,238,.3);border-radius:22px;padding:38px 26px}
+.cta h2{justify-content:center;margin:0 0 10px}.cta h2::after{display:none}
+.cta p{color:#cfe3f2;margin:0 auto 22px;max-width:560px}
+footer{color:var(--mut);font-size:14px;margin-top:44px;border-top:1px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer a{color:var(--acc);text-decoration:none;font-weight:650}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
+.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media print{nav,.btns,.cta{display:none}body{background:#fff;color:#111}body::before,body::after{display:none}.card,.stat,.plain li,.edu div{background:#fff;border-color:#ccc}h1 .grad,.stat .n{color:#0b6e99;-webkit-text-fill-color:#0b6e99}.lede,ul,.card p,.plain li{color:#222}}
+
+article{max-width:760px;margin:0 auto}
+article h1{font-size:clamp(32px,5vw,46px)}
+article h3{font-size:22px;margin:34px 0 8px;color:#fff}
+article p,article li{color:#d3e2ef;font-size:17.5px}
+article .dek{font-size:20px;color:#cfe3f2}
+.byline{color:var(--mut);font-size:14.5px;margin:0 0 28px}
+.byline a{color:var(--acc);text-decoration:none;font-weight:650}
+.callout{background:var(--card);border:1px solid rgba(34,211,238,.3);border-radius:16px;padding:18px 22px;margin:26px 0}
+.callout p{margin:0}
+.postlist{display:grid;gap:14px;margin-top:10px}
+.postlist a{text-decoration:none;color:inherit}
+.postlist .card p{margin-top:6px}
+.readmore{color:var(--acc);font-weight:750;font-size:14.5px}
+code{background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.2);border-radius:6px;padding:1px 6px;font-size:.92em}
+</style></head><body>
+<nav><div class="in"><span class="brand"><a href="/" style="color:inherit;text-decoration:none">bill<b>shoap</b>.com</a></span><span class="links">
+<a href="/">Home</a><a href="/writing/">Writing</a><a href="/resume.pdf" class="hideS">Résumé PDF</a><a href="mailto:wshoap@gmail.com">Email</a>
+</span></div></nav>
+<div class="wrap"><article>
+<p class="kicker">Forward deployed</p>
+<h1>Forward deployed, honestly</h1>
+<p class="dek">Forward deployed engineering is having a moment, which means it&rsquo;s also collecting buzzwords. Strip those away and the job is old and simple: sit with the customer, understand the work, build the thing inside their constraints, and stay until people actually use it. Some notes from doing versions of this for 19 years.</p>
+<p class="byline">Bill Shoap · December 25, 2026 · <a href="/writing/">All writing</a></p>
+
+<h3>Discovery means watching the work</h3>
+<p>The workflow in the requirements document is a polite fiction. The real workflow lives in spreadsheets with names like <code>FINAL_v7_REAL.xlsx</code>, in the workaround the senior adjuster invented in 2019, in the field everyone leaves blank because the downstream system ignores it. You find the real workflow by sitting with the people who do it — clinical teams, claims staff, training officers — and asking what they do when the system doesn&rsquo;t cooperate.</p>
+<p>This is also where trust is built or lost. Customers have been sold transformation before. An engineer who asks good questions about their Tuesday, and repeats the answers back accurately, is already ahead of the last three vendors.</p>
+<h3>Prototype on the real data shape</h3>
+<p>A proof of concept on clean sample data proves the concept works on clean sample data. I prototype against the customer&rsquo;s actual data shapes — the missing fields, the legacy codes, the HL7 message with the segment nobody documented — de-identified as needed, but structurally honest. Every ugly surprise found in week two is one that doesn&rsquo;t detonate in month four, in front of executives.</p>
+<p>The prototype&rsquo;s job is not to impress. It&rsquo;s to surface the three hardest problems early, while they&rsquo;re still cheap: usually identity/auth, data quality, and one integration that turns out to be a person with a spreadsheet.</p>
+<h3>The integration middle is the job</h3>
+<p>Demos end where forward deployment begins: SSO and role-based access, APIs with rate limits and opinions, data warehouses with history, audit requirements, the change-control board that meets every other Thursday. None of this is glamorous and all of it is decisive. The engineers who thrive embedded are the ones who treat a customer&rsquo;s constraints as the design brief, not as obstacles to complain about.</p>
+<p>My background helps here in a specific way: I&rsquo;ve been the data architect on the customer side of the table — payer and pharmacy systems, CMS Stars and adherence measures, insurance platforms like Guidewire, workforce training systems for law-enforcement agencies. I know which questions the security review will ask because I&rsquo;ve sat in that review. Answering them before they&rsquo;re asked is half of deployment speed.</p>
+<h3>Adoption is a metric, not a hope</h3>
+<ul>
+<li><strong>Measure use, not launch.</strong> Accounts provisioned is vanity. Weekly active users doing the target workflow, time saved per case, error rate vs. the old process — that&rsquo;s the scoreboard, agreed with the customer before go-live.</li>
+<li><strong>Train the skeptics first.</strong> The respected veteran who thinks the new tool is nonsense is your best early user. Win them with honesty about limits and they&rsquo;ll sell it to the floor better than you ever will.</li>
+<li><strong>Leave patterns behind.</strong> Every deployment should produce reusable assets — integration guides, eval sets, deployment checklists — so the next customer starts at week six, not week one. Bespoke where it must be, productized where it can be.</li>
+<li><strong>Say no clearly.</strong> Sometimes the right answer is that the agent shouldn&rsquo;t do that task, or not yet, or not without a human gate. Customers remember the vendor who protected them from a bad idea longer than the one who said yes to everything.</li>
+</ul>
+<h3>Why I keep doing it this way</h3>
+<p>I build products too — AdherenceStar, NeXtriage, ArbiClear, and VIQKEY, which serves five law-enforcement agency customers in production — and product work teaches the same lesson from the other side: software only matters when it survives contact with someone&rsquo;s real workflow, real data, and real constraints. Forward deployment is where that contact happens. It&rsquo;s ambiguous, political, technical, and human all at once.</p>
+<div class="callout"><p>That&rsquo;s not a bug in the job. That is the job — and it&rsquo;s the part I&rsquo;m best at.</p></div>
+
+<p style="margin-top:40px"><a class="btn" href="mailto:wshoap@gmail.com">Email me</a> <a class="btn alt" href="/">About Bill</a></p>
+</article>
+<footer><span>Bill Shoap · Thompsons Station, TN</span><span><a href="/">Home</a> · <a href="/writing/">Writing</a> · <a href="https://www.linkedin.com/in/bill-shoap-1a441810">LinkedIn</a> · <a href="/resume.pdf">Résumé PDF</a></span></footer>
+</div></body></html>
