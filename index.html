@@ -47,7 +47,7 @@ h1 .grad{background:linear-gradient(92deg,var(--acc),var(--acc2) 55%,var(--acc3)
 .btn.alt:hover{border-color:var(--acc);color:var(--acc)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0 6px}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;backdrop-filter:blur(8px)}
-.stat .n{font-size:30px;font-weight:850;line-height:1;background:linear-gradient(92deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat .n{font-size:clamp(22px,3vw,30px);font-weight:850;line-height:1;background:linear-gradient(92deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
 .stat .l{color:var(--mut);font-size:13.5px;margin-top:7px;line-height:1.45}
 h2{font-size:14px;text-transform:uppercase;letter-spacing:.18em;color:var(--acc);margin:52px 0 16px;display:flex;align-items:center;gap:14px}
 h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
@@ -78,10 +78,37 @@ footer a{color:var(--acc);text-decoration:none;font-weight:650}
 .rv{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
 .rv.on{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+/* Products: balanced 2x2 on desktop, 1 column on mobile */
+.grid.products{grid-template-columns:repeat(2,1fr)}
+@media(max-width:700px){.grid.products{grid-template-columns:1fr}}
+.card .hook{color:var(--mut);font-size:14.5px;border-left:3px solid rgba(52,211,153,.5);padding-left:12px;margin-top:12px}
+.card .actions{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap}
+.pbtn{display:inline-block;padding:9px 18px;border-radius:999px;text-decoration:none;font-weight:750;font-size:14.5px;color:#04121c;background:linear-gradient(92deg,var(--acc),var(--acc3));border:none;cursor:pointer;font-family:inherit}
+.pbtn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.pbtn.alt:hover{border-color:var(--acc);color:var(--acc)}
+.ship{margin-top:18px;background:linear-gradient(135deg,rgba(34,211,238,.10),rgba(52,211,153,.08));border:1px solid rgba(34,211,238,.28);border-radius:16px;padding:16px 20px;color:#d7e6f2}
+.ship strong{color:var(--acc3)}
+.pill{display:inline-block;background:rgba(129,140,248,.14);border:1px solid rgba(129,140,248,.35);color:#c7d2fe;border-radius:999px;padding:2px 11px;font-size:12.5px;font-weight:700;margin-left:8px;vertical-align:middle}
+.roles{margin:4px 0 14px;padding:0;list-style:none}
+.roles li{margin:10px 0;padding-left:16px;border-left:3px solid rgba(34,211,238,.35)}
+.roles .rt{color:#fff;font-weight:750}
+.roles .rw{color:var(--acc);font-size:13.5px;font-weight:700;margin-left:8px}
+.copybtn{cursor:pointer;font-family:inherit}
+.lightbox{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:22px;background:rgba(3,8,15,.86);backdrop-filter:blur(8px)}
+.lightbox.open{display:flex}
+.lightbox figure{margin:0;max-width:min(980px,100%);max-height:92vh;overflow:auto;background:#0a1624;border:1px solid var(--line);border-radius:20px;padding:18px}
+.lightbox img{width:100%;height:auto;display:block;border-radius:12px;background:#0d1c2e}
+.lightbox figcaption{color:#c9d9e7;margin-top:14px;font-size:15px}
+.lightbox .lbhead{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:12px}
+.lightbox .lbtitle{font-weight:800;font-size:19px}
+.lbclose{background:transparent;border:1.5px solid var(--line);color:var(--ink);border-radius:999px;padding:7px 16px;font-weight:750;cursor:pointer;font-family:inherit}
+.lbclose:hover{border-color:var(--acc);color:var(--acc)}
+.lbfallback{display:none;border:1.5px dashed rgba(34,211,238,.4);border-radius:12px;padding:44px 22px;text-align:center;color:var(--mut)}
 @media print{nav,.btns,.cta{display:none}body{background:#fff;color:#111}body::before,body::after{display:none}.card,.stat,.plain li,.edu div{background:#fff;border-color:#ccc}h1 .grad,.stat .n{color:#0b6e99;-webkit-text-fill-color:#0b6e99}.lede,ul,.card p,.plain li{color:#222}}
 </style></head><body>
 <nav><div class="in"><span class="brand">bill<b>shoap</b>.com</span><span class="links">
-<a href="#work" class="hideS">Work</a><a href="#products" class="hideS">Products</a><a href="#experience">Experience</a><a href="/writing/">Writing</a><a href="/resume.pdf">Résumé PDF</a><a href="mailto:wshoap@gmail.com">Email</a>
+<a href="#work" class="hideS">Work</a><a href="#products" class="hideS">Products</a><a href="#experience">Experience</a><a href="/writing/">Writing</a><a href="/resume.pdf">Résumé PDF</a><a href="#" class="copy-email" role="button">Copy Email</a>
 </span></div></nav>
 <div class="wrap">
 <header>
@@ -90,20 +117,22 @@ footer a{color:var(--acc);text-decoration:none;font-weight:650}
 <p class="kicker">Forward Deployed Engineering</p>
 <h1>William (Bill) <span class="grad">Shoap</span></h1>
 <p class="role">Healthcare AI, agents, RAG &amp; evals — embedded with the teams who use them.</p>
-<p class="meta">Thompsons Station, Tennessee (Nashville area) · Remote US · <a href="mailto:wshoap@gmail.com">wshoap@gmail.com</a> · <a href="https://www.linkedin.com/in/bill-shoap-1a441810">LinkedIn</a></p>
-<div class="btns"><a class="btn" href="/resume.pdf">Download résumé (PDF)</a><a class="btn alt" href="mailto:wshoap@gmail.com">Email me</a></div>
+<p class="meta">Thompsons Station, Tennessee (Nashville area) · Remote US · <a href="#" class="copy-email" role="button">Copy Email</a> · <a href="https://www.linkedin.com/in/bill-shoap-1a441810">LinkedIn</a></p>
+<div class="btns"><a class="btn" href="/resume.pdf">Download résumé (PDF)</a><button type="button" class="btn alt copybtn copy-email">Copy Email</button><!-- GITHUB_PLACEHOLDER: replace YOUR_GITHUB_URL below and uncomment to show the GitHub button.
+<a class="btn alt" href="YOUR_GITHUB_URL" target="_blank" rel="noopener noreferrer">GitHub</a> --></div>
 </div>
 </header>
 
 <div class="stats rv">
 <div class="stat"><div class="n">19 yrs</div><div class="l">regulated healthcare, insurance, real estate &amp; public safety</div></div>
-<div class="stat"><div class="n">20–30</div><div class="l">people led across 2–3 teams</div></div>
+<div class="stat"><div class="n">Hands-on lead</div><div class="l">Still shipping daily · previously led 20–30 across 2–3 teams</div></div>
 <div class="stat"><div class="n">4</div><div class="l">products built / co-owned, incl. VIQKEY</div></div>
 <div class="stat"><div class="n">Payer-deep</div><div class="l">CMS Stars · pharmacy · adherence</div></div>
 </div>
 
 <h2 id="work">Summary</h2>
 <p class="lede rv">Forward deployed applied-AI engineer and data architect with <strong>19 years embedding with business and clinical teams in regulated healthcare, insurance, real estate, and public safety</strong>. I design and direct autonomous agents, RAG systems, MCP tooling, and AI evaluations — taking customer workflows from discovery through proof of concept, working application, integration, and adoption. Deep payer/pharmacy background: CMS Stars, pharmacy claims, medication adherence, and Medi-Span data integration.</p>
+<div class="ship rv"><strong>What I actually ship:</strong> hands-on architecture and code — multi-agent systems, RAG pipelines, MCP servers, and production evals/guardrails — embedded with the customer team from discovery through adoption. Not slideware; working systems in regulated production environments.</div>
 
 <h2>Core skills</h2>
 <div class="tags rv">
@@ -111,12 +140,27 @@ footer a{color:var(--acc);text-decoration:none;font-weight:650}
 </div>
 
 <h2 id="products">Products — author / builder / co-owner</h2>
-<div class="grid">
-<div class="card rv"><span class="tag">Medication adherence</span><h3>AdherenceStar</h3><p>Medicare Advantage medication-adherence opportunity identification, applying payer/Stars domain expertise to adherence workflows.</p></div>
-<div class="card rv"><span class="tag">Emergency care</span><h3>NeXtriage</h3><p>Emergency-department triage decision support, built on Firebase/Firestore.</p></div>
-<div class="card rv"><span class="tag">Claims</span><h3>ArbiClear</h3><p>Claims-arbitration analysis from 835 remittance data.</p></div>
-<div class="card rv"><span class="tag">Workforce training · Co-owner</span><h3>VIQKEY</h3><p>InterventionPro, rebranding as <strong>VIQKEY</strong> — workforce training, certification &amp; performance in one platform. Train. Measure. Certify. Prove. Serving five law-enforcement agency customers in production.</p></div>
+<div class="grid products">
+<div class="card rv"><span class="tag">Medication adherence</span><h3>AdherenceStar</h3>
+<p>Identifies Medicare Advantage medication-adherence opportunities so payer/pharmacy teams can intervene before Star measures slip.</p>
+<p class="hook">Built on CMS Stars / PDC adherence logic and pharmacy-claims data — the same measures I architected at PharmMD, now productized.</p>
+<div class="actions"><a class="pbtn" href="https://adherencestar.com" target="_blank" rel="noopener noreferrer">Visit AdherenceStar &#8599;</a></div></div>
+<div class="card rv"><span class="tag">Emergency care</span><h3>NeXtriage</h3>
+<p>Emergency-department triage decision support that augments — never replaces — clinical judgment at the front door.</p>
+<p class="hook">Working MVP on Firebase/Firestore: real-time data model designed for lobby/queue state, with AI assistance kept inside clinician-controlled guardrails.</p>
+<div class="actions"><a class="pbtn" href="https://nextriage.com" target="_blank" rel="noopener noreferrer">Visit NeXtriage &#8599;</a></div></div>
+<div class="card rv"><span class="tag">Workforce training · Co-owner</span><h3>VIQKEY</h3>
+<p>InterventionPro, rebranding as <strong>VIQKEY</strong> — workforce training, certification &amp; performance in one platform. Train. Measure. Certify. Prove.</p>
+<p class="hook">Serving five law-enforcement agency customers in production; multi-tenant training/certification records with audit-ready completion evidence.</p>
+<div class="actions"><button type="button" class="pbtn alt" data-shot="/assets/screenshots/viqkey.png" data-title="VIQKEY" data-alt="Screenshot of the VIQKEY workforce training and certification platform dashboard" data-caption="VIQKEY (rebranding from InterventionPro) — workforce training, certification &amp; performance, serving 5 law-enforcement agency customers in production. Completed the 13-week Spring 2026 Project Healthcare accelerator at the Nashville Entrepreneur Center.">View Screenshot</button></div></div>
+<div class="card rv"><span class="tag">Claims</span><h3>ArbiClear</h3>
+<p>Claims-arbitration analysis that turns raw remittance data into a clear picture of what was paid, denied, and why.</p>
+<p class="hook">Parses 835 remittance files into analyzable claim-line data — the unglamorous EDI plumbing that decides whether arbitration analysis is trustworthy.</p>
+<div class="actions"><button type="button" class="pbtn alt" data-shot="/assets/screenshots/arbiclear.png" data-title="ArbiClear" data-alt="Screenshot of ArbiClear claims-arbitration analysis from 835 remittance data" data-caption="ArbiClear — claims-arbitration analysis from 835 remittance data: paid/denied claim lines reconciled into an arbitration-ready view.">View Screenshot</button></div></div>
 </div>
+<!-- Screenshot assets: drop real PNGs at /assets/screenshots/viqkey.png and /assets/screenshots/arbiclear.png
+     (recommended 1600x900, 16:9). No code change needed — the lightbox loads these paths directly and
+     shows a graceful fallback panel if a file is missing. -->
 <p class="meta" style="margin-top:14px">Project Healthcare, Spring 2026 cohort, Nashville Entrepreneur Center — completed the 13-week accelerator; continuing active EC member.</p>
 
 <h2 id="experience">Experience</h2>
@@ -130,7 +174,12 @@ footer a{color:var(--acc);text-decoration:none;font-weight:650}
 <li>Custom MCP server and modular Agent + LLM + MCP platform (Azure / local Ollama); reusable zero-trust pattern tokenizing PII before it reaches an LLM.</li>
 </ul></div>
 
-<div class="card rv"><h3>Data Manager &amp; Data Architect — Farm Bureau Insurance of Tennessee</h3><div class="when">Sep 2018 – May 2025 · manager Nov 2021 – May 2025</div>
+<div class="card rv"><h3>Farm Bureau Insurance of Tennessee — Data &amp; Architecture</h3>
+<ul class="roles">
+<li><span class="rt">Research &amp; Development Engineer, AI Data Innovation</span><span class="rw">May 2025 – Present</span> <span style="color:var(--mut)">(detail above)</span></li>
+<li><span class="rt">Data Manager &amp; Data Architect</span><span class="rw">Nov 2021 – May 2025</span></li>
+<li><span class="rt">Data Architect</span><span class="rw">Sep 2018 – Nov 2021</span></li>
+</ul>
 <ul>
 <li>Managed 2–3 teams totaling 20–30 people; IT Leadership Committee, Architecture Review Board, Software Selection Committee.</li>
 <li>Invented and architected <strong>Agent Information Management (AIM)</strong> from no specification — nine-plus subsystem integrations including Guidewire — shipped to production, still running today.</li>
@@ -166,20 +215,67 @@ footer a{color:var(--acc);text-decoration:none;font-weight:650}
 
 <h2>Writing</h2>
 <div class="grid rv">
-<div class="card"><span class="tag">Agents in production</span><h3><a href="/writing/hermes-fleet/" style="color:inherit;text-decoration:none">I run a 33-agent Hermes fleet. Here&rsquo;s what actually breaks.</a></h3><p>Architecture, approval gates, and failure modes from running 33 Nous Hermes agents across multiple machines — orchestration, handoffs, memory, and the unglamorous parts that decide whether agents survive contact with real work.</p><p><a href="/writing/hermes-fleet/" style="color:var(--acc);font-weight:750;text-decoration:none">Read &rarr;</a></p></div>
-<div class="card"><span class="tag">Evals &amp; guardrails</span><h3><a href="/writing/evals-regulated-ai/" style="color:inherit;text-decoration:none">In regulated AI, the evals are the product</a></h3><p>Golden sets from real workflows, deterministic checks before LLM judges, PII tokenization, human approval for irreversible actions, and audit trails — how to make agents safe where mistakes cost money and compliance.</p><p><a href="/writing/evals-regulated-ai/" style="color:var(--acc);font-weight:750;text-decoration:none">Read &rarr;</a></p></div>
-<div class="card"><span class="tag">Forward deployed</span><h3><a href="/writing/forward-deployed-honestly/" style="color:inherit;text-decoration:none">Forward deployed, honestly</a></h3><p>Discovery, prototyping on real data shapes, the ugly integration middle, adoption metrics, and knowing what to reuse vs. rebuild — notes from 19 years embedding with clinical, business, and public-safety teams.</p><p><a href="/writing/forward-deployed-honestly/" style="color:var(--acc);font-weight:750;text-decoration:none">Read &rarr;</a></p></div>
+<div class="card"><span class="tag">Agents in production</span><span class="pill">Agents · 6 min read</span><h3><a href="/writing/hermes-fleet/" style="color:inherit;text-decoration:none">I run a 33-agent Hermes fleet. Here&rsquo;s what actually breaks.</a></h3><p>Architecture, approval gates, and failure modes from running 33 Nous Hermes agents across multiple machines — orchestration, handoffs, memory, and the unglamorous parts that decide whether agents survive contact with real work.</p><p><a href="/writing/hermes-fleet/" style="color:var(--acc);font-weight:750;text-decoration:none">Read &rarr;</a></p></div>
+<div class="card"><span class="tag">Evals &amp; guardrails</span><span class="pill">Evals · 5 min read</span><h3><a href="/writing/evals-regulated-ai/" style="color:inherit;text-decoration:none">In regulated AI, the evals are the product</a></h3><p>Golden sets from real workflows, deterministic checks before LLM judges, PII tokenization, human approval for irreversible actions, and audit trails — how to make agents safe where mistakes cost money and compliance.</p><p><a href="/writing/evals-regulated-ai/" style="color:var(--acc);font-weight:750;text-decoration:none">Read &rarr;</a></p></div>
+<div class="card"><span class="tag">Forward deployed</span><span class="pill">FDE · 5 min read</span><h3><a href="/writing/forward-deployed-honestly/" style="color:inherit;text-decoration:none">Forward deployed, honestly</a></h3><p>Discovery, prototyping on real data shapes, the ugly integration middle, adoption metrics, and knowing what to reuse vs. rebuild — notes from 19 years embedding with clinical, business, and public-safety teams.</p><p><a href="/writing/forward-deployed-honestly/" style="color:var(--acc);font-weight:750;text-decoration:none">Read &rarr;</a></p></div>
 </div>
-<div class="cta rv">
-<h2>Let's build the thing</h2>
-<p>Forward deployed roles in healthcare and insurance AI — discovery to adoption, with the domain depth to know what “good” looks like in production.</p>
-<div class="btns" style="justify-content:center;margin:0"><a class="btn" href="mailto:wshoap@gmail.com">wshoap@gmail.com</a><a class="btn alt" href="/resume.pdf">Résumé PDF</a></div>
+<div class="cta rv" id="contact">
+<h2>Let&rsquo;s put AI into production</h2>
+<p>Senior/staff Forward Deployed Engineering and Applied AI roles in regulated healthcare and insurance — discovery to adoption, hands-on architecture and code, with the domain depth to know what &ldquo;good&rdquo; looks like in production.</p>
+<div class="btns" style="justify-content:center;margin:0"><button type="button" class="btn copybtn copy-email">Copy Email</button><a class="btn alt" href="/resume.pdf">Résumé PDF</a><a class="btn alt" href="https://www.linkedin.com/in/bill-shoap-1a441810" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
 </div>
 
-<footer><span>Bill Shoap · Thompsons Station, TN</span><span><a href="https://www.linkedin.com/in/bill-shoap-1a441810">LinkedIn</a> · <a href="/resume.pdf">Résumé PDF</a></span></footer>
+<footer><span>Bill Shoap · Thompsons Station, TN</span><span><a href="#" class="copy-email" role="button">Copy Email</a> · <a href="https://www.linkedin.com/in/bill-shoap-1a441810" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="/resume.pdf">Résumé PDF</a><!-- GITHUB_PLACEHOLDER: replace YOUR_GITHUB_URL and uncomment: · <a href="YOUR_GITHUB_URL" target="_blank" rel="noopener noreferrer">GitHub</a> --></span></footer>
 </div>
 <script>
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" aria-hidden="true">
+<figure>
+<div class="lbhead"><span class="lbtitle" id="lb-title">Screenshot</span><button type="button" class="lbclose" id="lb-close">Close &#10005;</button></div>
+<img id="lb-img" src="" alt="">
+<div class="lbfallback" id="lb-fallback">Screenshot coming soon — drop the PNG at the path in the page comments (1600&times;900 recommended) and it will appear here automatically.</div>
+<figcaption id="lb-caption"></figcaption>
+</figure>
+</div>
+<script>
+(function(){
+  // Copy Email: address assembled in JS only, to reduce scraping of the raw markup.
+  var addr=['wshoap','gmail.com'].join('@');
+  document.querySelectorAll('.copy-email').forEach(function(el){
+    el.addEventListener('click',function(e){
+      e.preventDefault();
+      var done=function(){var old=el.textContent;el.textContent='Copied!';setTimeout(function(){el.textContent=old;},1600);};
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(addr).then(done,function(){window.location.href='mailto:'+addr;});}
+      else{window.location.href='mailto:'+addr;}
+    });
+  });
+  // Screenshot lightbox: Escape / backdrop click close, focus in on open, focus back on close.
+  var lb=document.getElementById('lightbox'),img=document.getElementById('lb-img'),
+      cap=document.getElementById('lb-caption'),title=document.getElementById('lb-title'),
+      fb=document.getElementById('lb-fallback'),closeBtn=document.getElementById('lb-close'),lastFocus=null;
+  function open(btn){
+    lastFocus=btn;
+    title.textContent=btn.getAttribute('data-title')||'Screenshot';
+    cap.innerHTML=btn.getAttribute('data-caption')||'';
+    img.alt=btn.getAttribute('data-alt')||'';
+    fb.style.display='none';img.style.display='block';
+    img.onerror=function(){img.style.display='none';fb.style.display='block';};
+    img.src=btn.getAttribute('data-shot');
+    lb.classList.add('open');lb.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';closeBtn.focus();
+  }
+  function close(){
+    lb.classList.remove('open');lb.setAttribute('aria-hidden','true');
+    document.body.style.overflow='';img.removeAttribute('src');
+    if(lastFocus)lastFocus.focus();
+  }
+  document.querySelectorAll('[data-shot]').forEach(function(b){b.addEventListener('click',function(){open(b);});});
+  closeBtn.addEventListener('click',close);
+  lb.addEventListener('click',function(e){if(e.target===lb)close();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.classList.contains('open'))close();});
+})();
 </script>
 </body></html>
