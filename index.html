@@ -207,6 +207,16 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
  .cta{padding:30px 24px}
 }
 @media print{body{background:#fff}.stats{border-color:#ccc}.stat+.stat{border-color:#ccc}}
+
+/* Minimal editorial figures */
+.fig{margin:34px 0;padding:26px 26px 18px;background:#10141a;border:1px solid var(--line);border-radius:14px}
+.fig svg{width:100%;height:auto;display:block}
+.fig figcaption{color:var(--mut);font-size:13.5px;line-height:1.55;margin-top:16px}
+.fig .fl{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:11px;letter-spacing:.14em;fill:#a7adb6;text-transform:uppercase}
+.fig .ft{font-family:Georgia,"Times New Roman",serif;font-size:17px;fill:#f2f0eb}
+.fig .fs{font-size:12.5px;fill:#a7adb6}
+.fig .box{fill:#141922;stroke:rgba(242,240,235,.16)}
+.fig .acc{fill:#6fc7d4}.fig .grn{fill:#8fd0b2}.fig .line{stroke:rgba(242,240,235,.28);fill:none}
 </style></head><body>
 <nav><div class="in"><span class="brand">bill<b>shoap</b>.com</span><button type="button" class="menu-btn" aria-label="Menu" aria-expanded="false">&#9776;</button><span class="links">
 <a href="#work" class="hideS">Work</a><a href="#data" class="hideS">Data as an asset</a><a href="#products" class="hideS">Projects</a><a href="#experience">Experience</a><a href="/writing/">Writing</a><a href="/resume.pdf">Résumé PDF</a><a href="#" class="copy-email" role="button">Copy Email</a>
@@ -258,6 +268,28 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
 <p class="hook">Owners, SLAs, and reuse across teams — the difference between a pilot that demos well and a platform the business runs on.</p></div>
 </div>
 
+<figure class="fig" role="img" aria-label="Diagram: data asset loop from inventory to AI-ready to agents at work to outcomes compounding">
+<svg viewBox="0 0 720 220">
+<text x="0" y="18" class="fl">Data as an asset — the compounding loop</text>
+<g>
+<rect x="0" y="60" width="158" height="86" rx="10" class="box"/>
+<text x="79" y="92" text-anchor="middle" class="ft">Inventory</text>
+<text x="79" y="114" text-anchor="middle" class="fs">what decision,</text><text x="79" y="130" text-anchor="middle" class="fs">what is it worth</text>
+<rect x="187" y="60" width="158" height="86" rx="10" class="box"/>
+<text x="266" y="92" text-anchor="middle" class="ft">AI-ready</text>
+<text x="266" y="114" text-anchor="middle" class="fs">contracts · quality ·</text><text x="266" y="130" text-anchor="middle" class="fs">semantics · access</text>
+<rect x="374" y="60" width="158" height="86" rx="10" class="box"/>
+<text x="453" y="92" text-anchor="middle" class="ft">Agents work</text>
+<text x="453" y="114" text-anchor="middle" class="fs">RAG + MCP tools,</text><text x="453" y="130" text-anchor="middle" class="fs">human gates</text>
+<rect x="561" y="60" width="158" height="86" rx="10" fill="none" stroke="rgba(143,208,178,.55)"/>
+<text x="640" y="92" text-anchor="middle" class="ft">Outcomes</text>
+<text x="640" y="114" text-anchor="middle" class="fs">labels + eval cases</text><text x="640" y="130" text-anchor="middle" class="fs">feed the asset</text>
+</g>
+<g stroke="rgba(111,199,212,.8)" fill="none"><path d="M160 103 H183"/><path d="M347 103 H370"/><path d="M534 103 H557"/></g>
+<path d="M640 150 C640 196 79 196 79 150" stroke="rgba(242,240,235,.28)" fill="none" stroke-dasharray="4 5"/>
+<text x="360" y="206" text-anchor="middle" class="fs">Each cycle, the asset is worth more than the last</text>
+</svg>
+</figure>
 <h2 id="products">Selected projects — past work</h2>
 <p class="lede rv" style="font-size:17px;margin-bottom:18px">Projects I&rsquo;ve built or co-owned over the years. I&rsquo;ve been doing this kind of work — data systems, then applied AI, embedded with the teams who use them — <strong>since 2007</strong>. These are examples from that track record, not current engagements.</p>
 <div class="grid products">
