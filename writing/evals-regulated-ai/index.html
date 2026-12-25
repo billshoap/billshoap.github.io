@@ -26,7 +26,15 @@ nav .in{max-width:920px;margin:0 auto;padding:13px 22px;display:flex;justify-con
 nav .brand{font-weight:800;letter-spacing:.02em}nav .brand b{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
 nav .links a{color:var(--mut);text-decoration:none;margin-left:18px;font-size:14.5px;font-weight:600}
 nav .links a:hover{color:var(--acc)}
-@media(max-width:640px){nav .links a{margin-left:12px;font-size:13.5px}nav .links a.hideS{display:none}}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:10px;color:var(--tx,#e8eef7);font-size:20px;line-height:1;padding:7px 12px;cursor:pointer}
+@media(max-width:760px){
+ nav .in{padding:12px 18px}
+ .menu-btn{display:block}
+ nav .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:rgba(7,13,22,.97);border-bottom:1px solid var(--line);padding:8px 18px 14px}
+ nav .links.open{display:flex}
+ nav .links a{margin:0;padding:13px 4px;font-size:16px;border-bottom:1px solid rgba(148,197,255,.08)}
+ nav .links a:last-child{border-bottom:none}
+}
 header{padding:64px 0 40px;display:flex;gap:34px;align-items:center;flex-wrap:wrap}
 .ava{position:relative;flex:none}
 .ava img{width:176px;height:176px;border-radius:50%;object-fit:cover;display:block;border:3px solid transparent;
@@ -95,7 +103,7 @@ article .dek{font-size:20px;color:#cfe3f2}
 .readmore{color:var(--acc);font-weight:750;font-size:14.5px}
 code{background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.2);border-radius:6px;padding:1px 6px;font-size:.92em}
 </style></head><body>
-<nav><div class="in"><span class="brand"><a href="/" style="color:inherit;text-decoration:none">bill<b>shoap</b>.com</a></span><span class="links">
+<nav><div class="in"><span class="brand"><a href="/" style="color:inherit;text-decoration:none">bill<b>shoap</b>.com</a></span><button type="button" class="menu-btn" aria-label="Menu" aria-expanded="false">&#9776;</button><span class="links">
 <a href="/">Home</a><a href="/writing/">Writing</a><a href="/resume.pdf" class="hideS">Résumé PDF</a><a href="/#contact">Contact</a>
 </span></div></nav>
 <div class="wrap"><article>
@@ -126,4 +134,10 @@ code{background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.2);border-
 <p style="margin-top:40px"><a class="btn" href="/#contact">Contact</a> <a class="btn alt" href="/">About Bill</a></p>
 </article>
 <footer><span>Bill Shoap · Thompsons Station, TN</span><span><a href="/">Home</a> · <a href="/writing/">Writing</a> · <a href="https://www.linkedin.com/in/bill-shoap-1a441810">LinkedIn</a> · <a href="/resume.pdf">Résumé PDF</a></span></footer>
-</div></body></html>
+</div><script>
+(function(){var b=document.querySelector('.menu-btn'),l=document.querySelector('nav .links');if(!b||!l)return;
+b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'\u2715':'\u2630';});
+l.addEventListener('click',function(e){if(e.target.closest('a')){l.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='\u2630';}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){l.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='\u2630';}});})();
+</script>
+</body></html>
