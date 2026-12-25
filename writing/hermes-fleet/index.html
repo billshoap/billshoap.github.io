@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>I run a 33-agent Hermes fleet. Here’s what actually breaks. — Bill Shoap</title>
+<meta name="description" content="Architecture, approval gates, and failure modes from running 33 Nous Hermes agents across multiple machines — orchestration, handoffs, memory, and the unglamorous parts that decide whether agents survive contact with real work.">
+<meta property="og:title" content="I run a 33-agent Hermes fleet. Here’s what actually breaks. — Bill Shoap">
+<meta property="og:description" content="Architecture, approval gates, and failure modes from running 33 Nous Hermes agents across multiple machines — orchestration, handoffs, memory, and the unglamorous parts that decide whether agents survive contact with real work.">
+<meta property="og:image" content="https://billshoap.com/profile.jpg">
+<meta property="og:url" content="https://billshoap.com/writing/hermes-fleet/">
+<link rel="icon" href="/profile.jpg">
+<style>
+:root{--ink:#eaf2f8;--mut:#9db4c8;--acc:#22d3ee;--acc2:#818cf8;--acc3:#34d399;--bg:#070d16;--card:rgba(255,255,255,.045);--line:rgba(148,197,255,.16)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16.5px/1.65 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:-40vmax;z-index:-2;background:
+ radial-gradient(42vmax 42vmax at 18% 8%,rgba(34,211,238,.20),transparent 60%),
+ radial-gradient(38vmax 38vmax at 85% 18%,rgba(129,140,248,.20),transparent 60%),
+ radial-gradient(34vmax 34vmax at 55% 95%,rgba(52,211,153,.13),transparent 60%),#070d16;
+ animation:drift 26s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(4vmax,3vmax) scale(1.06)}}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.5;
+ background-image:linear-gradient(rgba(148,197,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(148,197,255,.045) 1px,transparent 1px);
+ background-size:56px 56px;mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 75%)}
+.wrap{max-width:920px;margin:0 auto;padding:0 22px 72px}
+nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:rgba(7,13,22,.72);border-bottom:1px solid var(--line)}
+nav .in{max-width:920px;margin:0 auto;padding:13px 22px;display:flex;justify-content:space-between;align-items:center;gap:14px}
+nav .brand{font-weight:800;letter-spacing:.02em}nav .brand b{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav .links a{color:var(--mut);text-decoration:none;margin-left:18px;font-size:14.5px;font-weight:600}
+nav .links a:hover{color:var(--acc)}
+@media(max-width:640px){nav .links a{margin-left:12px;font-size:13.5px}nav .links a.hideS{display:none}}
+header{padding:64px 0 40px;display:flex;gap:34px;align-items:center;flex-wrap:wrap}
+.ava{position:relative;flex:none}
+.ava img{width:176px;height:176px;border-radius:50%;object-fit:cover;display:block;border:3px solid transparent;
+ background:linear-gradient(var(--bg),var(--bg)) padding-box,linear-gradient(135deg,var(--acc),var(--acc2),var(--acc3)) border-box}
+.ava::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:1px dashed rgba(34,211,238,.35);animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.headtext{flex:1;min-width:270px}
+.kicker{color:var(--acc);font-weight:750;letter-spacing:.16em;text-transform:uppercase;font-size:13px;margin:0 0 10px}
+h1{font-size:clamp(38px,6vw,56px);line-height:1.05;margin:0 0 12px;letter-spacing:-.02em}
+h1 .grad{background:linear-gradient(92deg,var(--acc),var(--acc2) 55%,var(--acc3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:clamp(18px,2.6vw,22px);color:#cfe3f2;font-weight:650;margin:0 0 14px}
+.meta{color:var(--mut)}.meta a{color:var(--acc);text-decoration:none;font-weight:650}.meta a:hover{text-decoration:underline}
+.btns{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:750;color:#04121c;
+ background:linear-gradient(92deg,var(--acc),var(--acc3));box-shadow:0 8px 28px rgba(34,211,238,.28);transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(34,211,238,.38)}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--line);box-shadow:none}
+.btn.alt:hover{border-color:var(--acc);color:var(--acc)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0 6px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;backdrop-filter:blur(8px)}
+.stat .n{font-size:30px;font-weight:850;line-height:1;background:linear-gradient(92deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat .l{color:var(--mut);font-size:13.5px;margin-top:7px;line-height:1.45}
+h2{font-size:14px;text-transform:uppercase;letter-spacing:.18em;color:var(--acc);margin:52px 0 16px;display:flex;align-items:center;gap:14px}
+h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+.lede{font-size:19px;line-height:1.7;color:#d7e6f2;margin:0}
+.lede strong{color:#fff}
+.tags span{display:inline-block;background:rgba(34,211,238,.08);border:1px solid rgba(34,211,238,.22);color:#bdeffb;border-radius:999px;padding:6px 14px;margin:4px 5px 4px 0;font-size:14px;font-weight:620;transition:.18s}
+.tags span:hover{background:rgba(34,211,238,.18);transform:translateY(-1px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px;margin:0;backdrop-filter:blur(8px);transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:rgba(34,211,238,.45)}
+.card h3{margin:0 0 4px;font-size:19px}
+.card .tag{color:var(--acc3);font-size:12.5px;font-weight:750;letter-spacing:.1em;text-transform:uppercase}
+.card p{color:#c9d9e7;margin:8px 0 0}
+.when{color:var(--acc);font-size:13.5px;font-weight:700;letter-spacing:.04em;margin:2px 0 10px}
+.timeline{display:grid;gap:14px}
+.timeline .card{position:relative;padding-left:30px}
+.timeline .card::before{content:"";position:absolute;left:0;top:22px;bottom:22px;width:3px;border-radius:3px;background:linear-gradient(var(--acc),var(--acc2),transparent)}
+ul{margin:8px 0 0;padding-left:20px;color:#c9d9e7}li{margin:6px 0}li strong{color:#fff}
+.plain{list-style:none;padding:0}.plain li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px 18px;margin:10px 0;color:#c9d9e7}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.edu div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.edu b{display:block;color:#fff}.edu span{color:var(--mut);font-size:14px}
+.cta{margin-top:56px;text-align:center;background:linear-gradient(135deg,rgba(34,211,238,.14),rgba(129,140,248,.14));border:1px solid rgba(34,211,238,.3);border-radius:22px;padding:38px 26px}
+.cta h2{justify-content:center;margin:0 0 10px}.cta h2::after{display:none}
+.cta p{color:#cfe3f2;margin:0 auto 22px;max-width:560px}
+footer{color:var(--mut);font-size:14px;margin-top:44px;border-top:1px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer a{color:var(--acc);text-decoration:none;font-weight:650}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
+.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media print{nav,.btns,.cta{display:none}body{background:#fff;color:#111}body::before,body::after{display:none}.card,.stat,.plain li,.edu div{background:#fff;border-color:#ccc}h1 .grad,.stat .n{color:#0b6e99;-webkit-text-fill-color:#0b6e99}.lede,ul,.card p,.plain li{color:#222}}
+
+article{max-width:760px;margin:0 auto}
+article h1{font-size:clamp(32px,5vw,46px)}
+article h3{font-size:22px;margin:34px 0 8px;color:#fff}
+article p,article li{color:#d3e2ef;font-size:17.5px}
+article .dek{font-size:20px;color:#cfe3f2}
+.byline{color:var(--mut);font-size:14.5px;margin:0 0 28px}
+.byline a{color:var(--acc);text-decoration:none;font-weight:650}
+.callout{background:var(--card);border:1px solid rgba(34,211,238,.3);border-radius:16px;padding:18px 22px;margin:26px 0}
+.callout p{margin:0}
+.postlist{display:grid;gap:14px;margin-top:10px}
+.postlist a{text-decoration:none;color:inherit}
+.postlist .card p{margin-top:6px}
+.readmore{color:var(--acc);font-weight:750;font-size:14.5px}
+code{background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.2);border-radius:6px;padding:1px 6px;font-size:.92em}
+</style></head><body>
+<nav><div class="in"><span class="brand"><a href="/" style="color:inherit;text-decoration:none">bill<b>shoap</b>.com</a></span><span class="links">
+<a href="/">Home</a><a href="/writing/">Writing</a><a href="/resume.pdf" class="hideS">Résumé PDF</a><a href="mailto:wshoap@gmail.com">Email</a>
+</span></div></nav>
+<div class="wrap"><article>
+<p class="kicker">Agents in production</p>
+<h1>I run a 33-agent Hermes fleet. Here&rsquo;s what actually breaks.</h1>
+<p class="dek">Anyone can demo one agent. Running thirty-three of them, every day, across several machines, on real work — that&rsquo;s where the interesting failures live. Here&rsquo;s the setup, and what it taught me about deploying agents inside organizations that can&rsquo;t afford surprises.</p>
+<p class="byline">Bill Shoap · December 25, 2026 · <a href="/writing/">All writing</a></p>
+
+<h3>The shape of it</h3>
+<p>The fleet is built on Nous Research&rsquo;s Hermes agents, self-hosted across multiple machines — a small always-on box, a workstation-class machine, a couple of other nodes, even a Raspberry Pi doing lightweight edge work — all stitched together on a private Tailscale network. Nothing is exposed to the public internet that doesn&rsquo;t have to be.</p>
+<p>At the top sits a lead orchestrator, Atlas. Under Atlas are domain leads — engineering, research, voice/media, operations — and under them, specialists. Thirty-three agents total. I talk to them over Telegram; they talk to each other through durable mailbox files and scheduled handoffs, not just ephemeral chat. That last choice matters more than it sounds: when an agent finishes work at 3 a.m., the result lands in a mailbox the next agent (or I) can read at 7, with the full context attached. Chat is a fine interface and a terrible system of record.</p>
+<p>Work runs on schedules as much as on requests: inbox polls, health checks, research sweeps, QA retest loops, daily briefings. The fleet does a lot of its work while I&rsquo;m asleep, which is the point — and also where every hard lesson below came from.</p>
+<h3>Approval gates are the whole game</h3>
+<p>The single most important design decision: agents can read, research, draft, and prepare almost anything autonomously. They cannot <em>commit</em> anything irreversible — sending mail as me, publishing, spending money, deleting, trading — without my explicit approval for that specific action. A past &ldquo;yes&rdquo; never carries forward to the next form, the next send, the next trade.</p>
+<p>This sounds like friction. It&rsquo;s the opposite. Because the boundary is crisp, I can let the fleet run wide open everywhere else. Autonomy with a hard edge beats autonomy with a vague vibe of caution, every time. If you&rsquo;re deploying agents in a regulated enterprise, this is the conversation to have first — not which model, but which actions require a human signature, and how that signature is captured and audited.</p>
+<h3>What actually breaks</h3>
+<ul>
+<li><strong>Transport, not intelligence.</strong> The most common failure in my fleet isn&rsquo;t a model saying something dumb. It&rsquo;s a connection dropping mid-handoff, a poll returning an error instead of an empty inbox, a result that finished but never got delivered. I now treat &ldquo;the work is done&rdquo; and &ldquo;the result reached a human&rdquo; as two separate states that both need verification. Silent success and silent failure look identical from the outside.</li>
+<li><strong>Credentials rotate; assumptions don&rsquo;t.</strong> OAuth refresh tokens that are single-use will happily invalidate themselves if some well-meaning health check &ldquo;tests&rdquo; them. Secrets belong in locked-down files or a vault, never in chat logs, and any diagnostic that prints a token has just become an incident.</li>
+<li><strong>Memory drifts.</strong> Agents with long-term memory will confidently repeat a fact that was true in October. The fix is boring and effective: dated notes, source attribution (&ldquo;Bill said X on Dec 5&rdquo; vs. &ldquo;inferred&rdquo;), and a standing rule that a live check beats a remembered note when they disagree.</li>
+<li><strong>One-word approvals are ambiguous.</strong> &ldquo;Yes&rdquo; in reply to a message containing four questions is not four yeses. My agents are trained — by me, the hard way — to ask one consequential question at a time and to read back what they&rsquo;re about to do.</li>
+<li><strong>Defaults lie.</strong> Upload a video and the platform defaults it to private. Submit a form and step one turns out to be final, no review screen. Every external system gets verified after the action, on the system&rsquo;s own record, before anyone claims it worked.</li>
+</ul>
+<h3>Model routing and cost</h3>
+<p>Not every task deserves the biggest model. The fleet routes by job: heavy reasoning and code to frontier models, routine classification and summarization to cheaper or local ones, voice work to a dedicated cloning service. The discipline is the same one I&rsquo;d apply to a customer deployment — measure cost per completed task, not cost per token, and notice when an agent is burning budget retrying something that was never going to work. A retry loop with no stop condition is just a slow way to set money on fire.</p>
+<h3>Why I run it this way</h3>
+<p>Partly because it&rsquo;s genuinely useful — research, QA, operations, and drafting capacity I couldn&rsquo;t staff any other way. Partly because it&rsquo;s the best possible training for forward-deployed work. When you&rsquo;ve personally been paged by your own agent fleet, debugged orchestration at midnight, and rebuilt a handoff protocol because messages were vanishing, you walk into a customer&rsquo;s environment already knowing where their deployment will hurt: identity and auth, data access, observability, approval workflows, and the long tail of integrations nobody put in the demo.</p>
+<div class="callout"><p>The demo is the easy part. The deployment is the product. Thirty-three agents taught me that; I&rsquo;d rather learn it on my own infrastructure than on a customer&rsquo;s.</p></div>
+
+<p style="margin-top:40px"><a class="btn" href="mailto:wshoap@gmail.com">Email me</a> <a class="btn alt" href="/">About Bill</a></p>
+</article>
+<footer><span>Bill Shoap · Thompsons Station, TN</span><span><a href="/">Home</a> · <a href="/writing/">Writing</a> · <a href="https://www.linkedin.com/in/bill-shoap-1a441810">LinkedIn</a> · <a href="/resume.pdf">Résumé PDF</a></span></footer>
+</div></body></html>
