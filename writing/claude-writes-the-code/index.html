@@ -195,6 +195,16 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
  .cta{padding:30px 24px}
 }
 @media print{body{background:#fff}.stats{border-color:#ccc}.stat+.stat{border-color:#ccc}}
+
+/* Minimal editorial figures */
+.fig{margin:34px 0;padding:26px 26px 18px;background:#10141a;border:1px solid var(--line);border-radius:14px}
+.fig svg{width:100%;height:auto;display:block}
+.fig figcaption{color:var(--mut);font-size:13.5px;line-height:1.55;margin-top:16px}
+.fig .fl{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:11px;letter-spacing:.14em;fill:#a7adb6;text-transform:uppercase}
+.fig .ft{font-family:Georgia,"Times New Roman",serif;font-size:17px;fill:#f2f0eb}
+.fig .fs{font-size:12.5px;fill:#a7adb6}
+.fig .box{fill:#141922;stroke:rgba(242,240,235,.16)}
+.fig .acc{fill:#6fc7d4}.fig .grn{fill:#8fd0b2}.fig .line{stroke:rgba(242,240,235,.28);fill:none}
 </style></head><body>
 <nav><div class="in"><span class="brand"><a href="/" style="color:inherit;text-decoration:none">bill<b>shoap</b>.com</a></span><button type="button" class="menu-btn" aria-label="Menu" aria-expanded="false">&#9776;</button><span class="links">
 <a href="/">Home</a><a href="/writing/">Writing</a><a href="/resume.pdf" class="hideS">Résumé PDF</a><a href="/#contact">Contact</a>
@@ -211,6 +221,26 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
 <p>Handle the number with care. It is self-reported, unaudited, and measured on Anthropic&rsquo;s home turf — the company that builds the tool, staffed by people who chose to work there, building products where the model is strongest. &ldquo;Share of merged code&rdquo; also measures production, not value: a thousand generated lines and ten hand-written ones count very differently in that metric than they do in a postmortem. Cherny&rsquo;s own productivity claim — one product engineer now producing what 10 to 100 did a couple of years ago — spans an order of magnitude, which is the signature of an impression, not a measurement.</p>
 <p>And yet. Discount the headline by half and the direction still holds, because the capability curve underneath it is independently measured.</p>
 
+<figure class="fig" role="img" aria-label="Bar chart: Claude share of merged code at Anthropic rose from low single digits in February 2025 to over 80 percent fifteen months later to nearly 100 percent in December 2026">
+<svg viewBox="0 0 720 300">
+<text x="0" y="18" class="fl">Claude share of merged code at Anthropic</text>
+<line x1="70" y1="250" x2="700" y2="250" class="line"/>
+<line x1="70" y1="50" x2="700" y2="50" stroke="rgba(242,240,235,.07)"/>
+<rect x="120" y="242" width="90" height="8" class="acc" opacity=".45"/>
+<rect x="315" y="90" width="90" height="160" class="acc" opacity=".75"/>
+<rect x="510" y="54" width="90" height="196" class="acc"/>
+<text x="165" y="228" text-anchor="middle" class="ft">&lt;5%</text>
+<text x="360" y="76" text-anchor="middle" class="ft">&gt;80%</text>
+<text x="555" y="40" text-anchor="middle" class="ft">~100%</text>
+<text x="165" y="272" text-anchor="middle" class="fs">Feb 2025</text>
+<text x="165" y="288" text-anchor="middle" class="fs">Claude Code launches</text>
+<text x="360" y="272" text-anchor="middle" class="fs">~May 2026</text>
+<text x="360" y="288" text-anchor="middle" class="fs">15 months later</text>
+<text x="555" y="272" text-anchor="middle" class="fs">Dec 2026</text>
+<text x="555" y="288" text-anchor="middle" class="fs">Cherny essay</text>
+</svg>
+<figcaption>Self-reported by Anthropic (Boris Cherny, December 2026); not independently audited. Share of merged code measures production, not value — which is the point of this post.</figcaption>
+</figure>
 <h3>The number nobody quotes</h3>
 <p>Anthropic&rsquo;s own internal study, published in December 2025, surveyed 132 of its engineers and researchers. They reported using Claude in 59% of their work, up from 28% a year earlier, with a self-estimated 50% productivity gain. But most said they could <strong>fully delegate only 0–20% of their work</strong>. The rest involved active supervision and validation, especially where the stakes were high. (<a href="https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic">Anthropic, &ldquo;How AI is transforming work at Anthropic.&rdquo;</a>)</p>
 <p>Hold those two facts together and you have the actual picture: <strong>code production is nearly fully automated at the frontier; accountability is not automated at all.</strong> The model writes. A human still decides what should exist, steers it toward a coherent system, verifies the result, and owns the consequences when it&rsquo;s wrong. That gap — between generating code and standing behind it — is where the developer job now lives.</p>
