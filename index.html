@@ -8,230 +8,152 @@
 <meta property="og:url" content="https://billshoap.com/">
 <link rel="icon" href="/profile.jpg">
 <style>
-:root{--ink:#eaf2f8;--mut:#9db4c8;--acc:#22d3ee;--acc2:#818cf8;--acc3:#34d399;--bg:#070d16;--card:rgba(255,255,255,.045);--line:rgba(148,197,255,.16)}
+:root{--navy:#123a5c;--navy2:#0e2f4a;--blue:#17779e;--ink:#1c2733;--mut:#5b6b7a;--line:#dbe4ec;--soft:#f2f6fa;--side-mut:#b9cbdc}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font:16.5px/1.65 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);overflow-x:hidden}
-body::before{content:"";position:fixed;inset:-40vmax;z-index:-2;background:
- radial-gradient(42vmax 42vmax at 18% 8%,rgba(34,211,238,.20),transparent 60%),
- radial-gradient(38vmax 38vmax at 85% 18%,rgba(129,140,248,.20),transparent 60%),
- radial-gradient(34vmax 34vmax at 55% 95%,rgba(52,211,153,.13),transparent 60%),#070d16;
- animation:drift 26s ease-in-out infinite alternate}
-@keyframes drift{to{transform:translate(4vmax,3vmax) scale(1.06)}}
-body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.5;
- background-image:linear-gradient(rgba(148,197,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(148,197,255,.045) 1px,transparent 1px);
- background-size:56px 56px;mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 75%)}
-.wrap{max-width:920px;margin:0 auto;padding:0 22px 72px}
-nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:rgba(7,13,22,.72);border-bottom:1px solid var(--line)}
-nav .in{max-width:920px;margin:0 auto;padding:13px 22px;display:flex;justify-content:space-between;align-items:center;gap:14px}
-nav .brand{font-weight:800;letter-spacing:.02em}nav .brand b{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
-nav .links a{color:var(--mut);text-decoration:none;margin-left:18px;font-size:14.5px;font-weight:600}
-nav .links a:hover{color:var(--acc)}
-.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:10px;color:var(--tx,#e8eef7);font-size:20px;line-height:1;padding:7px 12px;cursor:pointer}
-@media(max-width:760px){
- nav .in{padding:12px 18px}
- .menu-btn{display:block}
- nav .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:rgba(7,13,22,.97);border-bottom:1px solid var(--line);padding:8px 18px 14px}
- nav .links.open{display:flex}
- nav .links a{margin:0;padding:13px 4px;font-size:16px;border-bottom:1px solid rgba(148,197,255,.08)}
- nav .links a:last-child{border-bottom:none}
-}
-header{padding:64px 0 40px;display:flex;gap:34px;align-items:center;flex-wrap:wrap}
-.ava{position:relative;flex:none}
-.ava img{width:176px;height:176px;border-radius:50%;object-fit:cover;display:block;border:3px solid transparent;
- background:linear-gradient(var(--bg),var(--bg)) padding-box,linear-gradient(135deg,var(--acc),var(--acc2),var(--acc3)) border-box}
-.ava::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:1px dashed rgba(34,211,238,.35);animation:spin 40s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-.headtext{flex:1;min-width:270px}
-.kicker{color:var(--acc);font-weight:750;letter-spacing:.16em;text-transform:uppercase;font-size:13px;margin:0 0 10px}
-h1{font-size:clamp(38px,6vw,56px);line-height:1.05;margin:0 0 12px;letter-spacing:-.02em}
-h1 .grad{background:linear-gradient(92deg,var(--acc),var(--acc2) 55%,var(--acc3));-webkit-background-clip:text;background-clip:text;color:transparent}
-.role{font-size:clamp(18px,2.6vw,22px);color:#cfe3f2;font-weight:650;margin:0 0 14px}
-.meta{color:var(--mut)}.meta a{color:var(--acc);text-decoration:none;font-weight:650}.meta a:hover{text-decoration:underline}
+body{margin:0;font:16px/1.65 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+a{color:var(--blue)}
+.layout{display:grid;grid-template-columns:320px minmax(0,1fr);max-width:1280px;margin:0 auto;min-height:100vh}
+/* ---- Navy sidebar (mirrors the v3 résumé) ---- */
+aside{background:linear-gradient(180deg,var(--navy),var(--navy2));color:#eaf2f8;padding:34px 30px 44px}
+aside .photo{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;border-radius:6px;margin-bottom:30px}
+aside h2{font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:#fff;margin:34px 0 14px;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.28)}
+aside h2:first-of-type{margin-top:0}
+aside p{font-size:14px;line-height:1.6;color:var(--side-mut);margin:0 0 14px}
+aside p b{color:#fff}
+aside .ach{margin:0 0 16px}
+aside .ach b{display:block;color:#fff;font-size:14.5px;margin-bottom:2px}
+aside .ach b::before{content:"◆ ";color:#7fc4de;font-size:11px}
+aside .ach span{font-size:14px;line-height:1.55;color:var(--side-mut)}
+aside .edu{margin:0 0 14px}
+aside .edu b{display:block;color:#fff;font-size:14.5px}
+aside .edu span{font-size:14px;color:var(--side-mut)}
+/* ---- White main column ---- */
+.maincol{min-width:0}
+nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .in{padding:13px 44px;display:flex;justify-content:space-between;align-items:center;gap:14px}
+nav .brand{font-weight:800;letter-spacing:.01em;color:var(--navy)}nav .brand b{color:var(--blue)}
+nav .links a{color:var(--mut);text-decoration:none;margin-left:20px;font-size:14px;font-weight:600}
+nav .links a:hover{color:var(--blue)}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:8px;color:var(--ink);font-size:19px;line-height:1;padding:7px 12px;cursor:pointer}
+main{padding:44px 44px 64px;max-width:880px}
+header h1{font-size:clamp(38px,5.4vw,54px);line-height:1.05;letter-spacing:.01em;text-transform:uppercase;color:#14202c;margin:0 0 10px}
+.title{font-size:clamp(18px,2.5vw,22px);line-height:1.45;color:var(--blue);font-weight:550;margin:0 0 14px;max-width:36em}
+.meta{color:var(--mut);font-size:15px;margin:0}
+.meta a{font-weight:600;text-decoration:none}.meta a:hover{text-decoration:underline}
 .btns{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:750;color:#04121c;
- background:linear-gradient(92deg,var(--acc),var(--acc3));box-shadow:0 8px 28px rgba(34,211,238,.28);transition:transform .18s,box-shadow .18s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(34,211,238,.38)}
-.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--line);box-shadow:none}
-.btn.alt:hover{border-color:var(--acc);color:var(--acc)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0 6px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;backdrop-filter:blur(8px)}
-.stat .n{font-size:clamp(22px,3vw,30px);font-weight:850;line-height:1;background:linear-gradient(92deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.stat .l{color:var(--mut);font-size:13.5px;margin-top:7px;line-height:1.45}
-h2{font-size:14px;text-transform:uppercase;letter-spacing:.18em;color:var(--acc);margin:52px 0 16px;display:flex;align-items:center;gap:14px}
-h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
-.lede{font-size:19px;line-height:1.7;color:#d7e6f2;margin:0}
-.lede strong{color:#fff}
-.tags span{display:inline-block;background:rgba(34,211,238,.08);border:1px solid rgba(34,211,238,.22);color:#bdeffb;border-radius:999px;padding:6px 14px;margin:4px 5px 4px 0;font-size:14px;font-weight:620;transition:.18s}
-.tags span:hover{background:rgba(34,211,238,.18);transform:translateY(-1px)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px;margin:0;backdrop-filter:blur(8px);transition:transform .2s,border-color .2s}
-.card:hover{transform:translateY(-3px);border-color:rgba(34,211,238,.45)}
-.card h3{margin:0 0 4px;font-size:19px}
-.card .tag{color:var(--acc3);font-size:12.5px;font-weight:750;letter-spacing:.1em;text-transform:uppercase}
-.card p{color:#c9d9e7;margin:8px 0 0}
-.when{color:var(--acc);font-size:13.5px;font-weight:700;letter-spacing:.04em;margin:2px 0 10px}
-.timeline{display:grid;gap:14px}
-.timeline .card{position:relative;padding-left:30px}
-.timeline .card::before{content:"";position:absolute;left:0;top:22px;bottom:22px;width:3px;border-radius:3px;background:linear-gradient(var(--acc),var(--acc2),transparent)}
-ul{margin:8px 0 0;padding-left:20px;color:#c9d9e7}li{margin:6px 0}li strong{color:#fff}
-.plain{list-style:none;padding:0}.plain li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px 18px;margin:10px 0;color:#c9d9e7}
-.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
-.edu div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
-.edu b{display:block;color:#fff}.edu span{color:var(--mut);font-size:14px}
-.cta{margin-top:56px;text-align:center;background:linear-gradient(135deg,rgba(34,211,238,.14),rgba(129,140,248,.14));border:1px solid rgba(34,211,238,.3);border-radius:22px;padding:38px 26px}
-.cta h2{justify-content:center;margin:0 0 10px}.cta h2::after{display:none}
-.cta p{color:#cfe3f2;margin:0 auto 22px;max-width:560px}
-footer{color:var(--mut);font-size:14px;margin-top:44px;border-top:1px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-footer a{color:var(--acc);text-decoration:none;font-weight:650}
-.rv{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
-.rv.on{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
-
-/* Products: balanced 2x2 on desktop, 1 column on mobile */
+.btn{display:inline-block;padding:11px 22px;border-radius:8px;text-decoration:none;font-weight:700;font-size:15px;color:#fff;background:var(--navy);border:1.5px solid var(--navy);cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--blue);border-color:var(--blue)}
+.btn.alt{background:#fff;color:var(--navy);border-color:#b9cbdc}
+.btn.alt:hover{color:var(--blue);border-color:var(--blue)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;margin:36px 0 4px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{padding:20px 18px 20px 0}
+.stat+.stat{border-left:1px solid var(--line);padding-left:18px}
+.stat .n{font-size:24px;font-weight:800;color:var(--navy);line-height:1.15}
+.stat .l{color:var(--mut);font-size:13px;margin-top:6px;line-height:1.45}
+main h2{font-size:16px;text-transform:uppercase;letter-spacing:.12em;color:#14202c;margin:48px 0 16px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.lede{font-size:17.5px;line-height:1.72;color:#2c3a48;margin:0 0 16px}
+.lede strong{color:#14202c}
+.ship{margin:20px 0 4px;background:var(--soft);border-left:4px solid var(--blue);border-radius:0 10px 10px 0;padding:18px 22px;color:#2c3a48}
+.ship strong{color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
 .grid.products{grid-template-columns:repeat(2,1fr)}
-@media(max-width:700px){.grid.products{grid-template-columns:1fr}}
-.card .hook{color:var(--mut);font-size:14.5px;border-left:3px solid rgba(52,211,153,.5);padding-left:12px;margin-top:12px}
-.card .actions{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap}
-.pbtn{display:inline-block;padding:9px 18px;border-radius:999px;text-decoration:none;font-weight:750;font-size:14.5px;color:#04121c;background:linear-gradient(92deg,var(--acc),var(--acc3));border:none;cursor:pointer;font-family:inherit}
-.pbtn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
-.pbtn.alt:hover{border-color:var(--acc);color:var(--acc)}
-.ship{margin-top:18px;background:linear-gradient(135deg,rgba(34,211,238,.10),rgba(52,211,153,.08));border:1px solid rgba(34,211,238,.28);border-radius:16px;padding:16px 20px;color:#d7e6f2}
-.ship strong{color:var(--acc3)}
-.pill{display:inline-block;background:rgba(129,140,248,.14);border:1px solid rgba(129,140,248,.35);color:#c7d2fe;border-radius:999px;padding:2px 11px;font-size:12.5px;font-weight:700;margin-left:8px;vertical-align:middle}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px;margin:0}
+.card h3{margin:8px 0 6px;font-size:20px;color:#14202c}
+.card .tag{color:var(--blue);font-size:12px;font-weight:750;letter-spacing:.1em;text-transform:uppercase}
+.card p{color:#3d4d5e;margin:8px 0 0}
+.card .hook{color:var(--mut);font-size:14.5px;border-left:3px solid #b9d6e4;padding-left:12px;margin-top:14px}
+.card .actions{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
+.pbtn{display:inline-block;padding:9px 18px;border-radius:8px;text-decoration:none;font-weight:700;font-size:14.5px;color:#fff;background:var(--navy);border:1.5px solid var(--navy);cursor:pointer;font-family:inherit}
+.pbtn:hover{background:var(--blue);border-color:var(--blue)}
+.pbtn.alt{background:#fff;color:var(--navy);border-color:#b9cbdc}
+.pbtn.alt:hover{color:var(--blue);border-color:var(--blue)}
+.pill{display:inline-block;background:var(--soft);border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:2px 11px;font-size:12.5px;font-weight:600;margin-left:8px;vertical-align:middle}
+.when{color:var(--blue);font-size:14px;font-weight:650;margin:2px 0 10px}
+.timeline{display:grid;gap:16px}
+.timeline .card{border-left:4px solid var(--navy)}
+.timeline .card h3{margin-top:0;font-size:18.5px}
+ul{margin:8px 0 0;padding-left:20px;color:#3d4d5e}li{margin:7px 0}li strong{color:#14202c}
+.plain{list-style:none;padding:0}.plain li{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:15px 18px;margin:10px 0;color:#3d4d5e}
 .roles{margin:4px 0 14px;padding:0;list-style:none}
-.roles li{margin:10px 0;padding-left:16px;border-left:3px solid rgba(34,211,238,.35)}
-.roles .rt{color:#fff;font-weight:750}
-.roles .rw{color:var(--acc);font-size:13.5px;font-weight:700;margin-left:8px}
-.copybtn{cursor:pointer;font-family:inherit}
-.lightbox{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:22px;background:rgba(3,8,15,.86);backdrop-filter:blur(8px)}
+.roles li{margin:10px 0;padding-left:16px;border-left:3px solid #b9d6e4}
+.roles .rt{color:#14202c;font-weight:750}
+.roles .rw{color:var(--blue);font-size:13.5px;font-weight:650;margin-left:8px}
+.fig{margin:30px 0;padding:24px 24px 16px;background:var(--soft);border:1px solid var(--line);border-radius:12px}
+.fig svg{width:100%;height:auto;display:block}
+.fig figcaption{color:var(--mut);font-size:13.5px;line-height:1.55;margin-top:14px}
+.fig .fl{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:11px;letter-spacing:.14em;fill:#5b6b7a;text-transform:uppercase}
+.fig .ft{font-size:17px;font-weight:700;fill:#123a5c}
+.fig .fs{font-size:12.5px;fill:#5b6b7a}
+.fig .box{fill:#fff;stroke:#c3d3e0}
+.cta{margin-top:52px;background:var(--navy);border-radius:14px;padding:38px;color:#eaf2f8}
+.cta h2{color:#fff;border:none;padding:0;margin:0 0 12px;font-size:clamp(24px,3.4vw,32px);text-transform:none;letter-spacing:-.01em}
+.cta p{color:var(--side-mut);margin:0 0 24px;max-width:52em}
+.cta .btn{background:#fff;color:var(--navy);border-color:#fff}
+.cta .btn:hover{background:#d9ecf5}
+.cta .btn.alt{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.cta .btn.alt:hover{border-color:#fff;color:#fff}
+footer{color:var(--mut);font-size:14px;margin-top:44px;border-top:1px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer a{font-weight:650;text-decoration:none}footer a:hover{text-decoration:underline}
+.lightbox{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:22px;background:rgba(10,25,40,.86)}
 .lightbox.open{display:flex}
-.lightbox figure{margin:0;max-width:min(980px,100%);max-height:92vh;overflow:auto;background:#0a1624;border:1px solid var(--line);border-radius:20px;padding:18px}
-.lightbox img{width:100%;height:auto;display:block;border-radius:12px;background:#0d1c2e}
-.lightbox figcaption{color:#c9d9e7;margin-top:14px;font-size:15px}
+.lightbox figure{margin:0;max-width:min(980px,100%);max-height:92vh;overflow:auto;background:#fff;border-radius:14px;padding:18px}
+.lightbox img{width:100%;height:auto;display:block;border-radius:10px;background:var(--soft)}
+.lightbox figcaption{color:#3d4d5e;margin-top:14px;font-size:15px}
 .lightbox .lbhead{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:12px}
-.lightbox .lbtitle{font-weight:800;font-size:19px}
-.lbclose{background:transparent;border:1.5px solid var(--line);color:var(--ink);border-radius:999px;padding:7px 16px;font-weight:750;cursor:pointer;font-family:inherit}
-.lbclose:hover{border-color:var(--acc);color:var(--acc)}
-.lbfallback{display:none;border:1.5px dashed rgba(34,211,238,.4);border-radius:12px;padding:44px 22px;text-align:center;color:var(--mut)}
-@media print{nav,.btns,.cta{display:none}body{background:#fff;color:#111}body::before,body::after{display:none}.card,.stat,.plain li,.edu div{background:#fff;border-color:#ccc}h1 .grad,.stat .n{color:#0b6e99;-webkit-text-fill-color:#0b6e99}.lede,ul,.card p,.plain li{color:#222}}
-
-/* ===== Design system v2 — editorial, restrained, Figma-grade polish =====
-   Principles: one accent, warm neutrals, serif display + sans body + mono labels,
-   hairline rules over glows, flat surfaces, 8pt spacing rhythm, no gradient text,
-   no animated blobs/grid (the usual AI-generated tells). */
-:root{--ink:#f2f0eb;--mut:#a7adb6;--acc:#6fc7d4;--acc2:#6fc7d4;--acc3:#8fd0b2;--bg:#0a0c10;--card:#11141a;--line:rgba(242,240,235,.10)}
-body{background:var(--bg);font-size:16.5px;line-height:1.7;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-body::before,body::after{display:none}
-::selection{background:rgba(111,199,212,.35)}
-.wrap{max-width:1040px;padding:0 28px 88px}
-nav{background:rgba(10,12,16,.88);backdrop-filter:blur(10px)}
-nav .in{max-width:1040px;padding:16px 28px}
-nav .brand{font-weight:700;letter-spacing:-.01em;color:var(--ink)}
-nav .brand b{background:none;-webkit-text-fill-color:var(--acc);color:var(--acc)}
-nav .links a{font-size:14px;font-weight:550;color:var(--mut);margin-left:26px;letter-spacing:.01em}
-nav .links a:hover{color:var(--ink)}
-.menu-btn{border-radius:8px;color:var(--ink)}
-@media(max-width:760px){nav .links{background:#0d1015;padding:6px 22px 16px}nav .links a{padding:15px 2px;font-size:16px;border-bottom:1px solid var(--line)}}
-header{padding:88px 0 56px;gap:44px}
-.ava img{width:168px;height:168px;border:1px solid var(--line);background:none;border-radius:28px}
-.ava::after{display:none}
-.kicker{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:12px;font-weight:600;letter-spacing:.22em;color:var(--acc);margin-bottom:18px}
-h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:clamp(44px,6.4vw,68px);line-height:1.04;letter-spacing:-.015em;margin-bottom:18px}
-h1 .grad{background:none;-webkit-text-fill-color:var(--ink);color:var(--ink);font-style:normal}
-.role{font-size:clamp(18px,2.4vw,21px);font-weight:500;color:#d8d5cd;line-height:1.5;max-width:34em}
-.meta{font-size:14.5px;color:var(--mut)}
-.meta a{color:var(--ink);text-decoration:underline;text-decoration-color:rgba(111,199,212,.55);text-underline-offset:3px;font-weight:550}
-.btns{margin-top:30px;gap:12px}
-.btn{padding:12px 22px;border-radius:10px;font-weight:650;font-size:15px;color:#0a0c10;background:var(--ink);box-shadow:none;transition:background .15s,border-color .15s,color .15s}
-.btn:hover{transform:none;background:#fff;box-shadow:none}
-.btn.alt{background:transparent;color:var(--ink);border:1px solid rgba(242,240,235,.28)}
-.btn.alt:hover{border-color:var(--ink);color:#fff}
-.stats{gap:0;margin:8px 0 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.stat{background:none;border:none;border-radius:0;padding:26px 22px 26px 0;backdrop-filter:none}
-.stat+.stat{border-left:1px solid var(--line);padding-left:22px}
-.stat .n{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:clamp(24px,3vw,32px);background:none;-webkit-text-fill-color:var(--ink);color:var(--ink)}
-.stat .l{font-size:13px;color:var(--mut);margin-top:8px;max-width:22em}
-body{counter-reset:sec}
-h2{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:12.5px;font-weight:600;text-transform:uppercase;letter-spacing:.22em;color:var(--mut);margin:76px 0 24px;gap:16px}
-h2::before{counter-increment:sec;content:counter(sec,decimal-leading-zero);color:var(--acc)}
-h2::after{background:var(--line)}
-.lede{font-size:18px;line-height:1.75;color:#dcd9d1;max-width:68ch}
-.lede strong{color:#fff;font-weight:650}
-.ship{margin-top:24px;background:#101820;border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:0 12px 12px 0;padding:20px 24px;color:#dcd9d1;max-width:72ch}
-.ship strong{color:var(--ink)}
-.tags{max-width:820px}
-.tags span{background:transparent;border:1px solid var(--line);color:#cfd3d9;border-radius:8px;padding:6px 12px;margin:0 6px 8px 0;font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:12.5px;font-weight:500;transition:border-color .15s,color .15s}
-.tags span:hover{background:transparent;transform:none;border-color:rgba(111,199,212,.6);color:#fff}
-.grid{gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px;backdrop-filter:none;transition:border-color .15s}
-.card:hover{transform:none;border-color:rgba(242,240,235,.26)}
-.card h3{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:22px;letter-spacing:-.01em;margin:10px 0 8px;color:#fff}
-.card .tag{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:11.5px;font-weight:600;letter-spacing:.16em;color:var(--acc)}
-.card p{color:#c6c9ce;line-height:1.65}
-.card .hook{color:var(--mut);font-size:14.5px;border-left:2px solid rgba(143,208,178,.55);padding-left:14px;margin-top:16px}
-.card .actions{margin-top:22px}
-.pbtn{padding:10px 18px;border-radius:9px;font-weight:650;font-size:14.5px;color:#0a0c10;background:var(--ink)}
-.pbtn:hover{background:#fff}
-.pbtn.alt{background:transparent;color:var(--ink);border:1px solid rgba(242,240,235,.28)}
-.pbtn.alt:hover{border-color:var(--ink);color:#fff}
-.when{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:var(--mut);font-size:12.5px;font-weight:500;letter-spacing:.06em}
-.timeline{gap:16px}
-.timeline .card{padding-left:28px}
-.timeline .card::before{left:0;top:28px;bottom:28px;width:2px;border-radius:0;background:rgba(111,199,212,.5)}
-ul{color:#c6c9ce}li{margin:8px 0}
-.plain li,.edu div{background:var(--card);border:1px solid var(--line);border-radius:12px}
-.pill{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:999px;font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:11.5px;font-weight:500}
-.roles li{border-left:2px solid rgba(111,199,212,.4)}
-.roles .rw{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:var(--mut);font-weight:500;font-size:12.5px}
-.cta{margin-top:80px;text-align:left;background:#101820;border:1px solid var(--line);border-radius:16px;padding:44px}
-.cta h2{justify-content:flex-start;margin:0 0 14px;font-family:Georgia,"Times New Roman",serif;font-size:clamp(28px,4vw,38px);font-weight:500;text-transform:none;letter-spacing:-.01em;color:#fff}
-.cta h2::before{content:none}
-.cta p{color:#c6c9ce;margin:0 0 26px;max-width:52em}
-footer{margin-top:56px;padding-top:22px;font-size:13.5px}
-footer a{color:var(--ink);text-decoration:underline;text-decoration-color:rgba(111,199,212,.55);text-underline-offset:3px;font-weight:550}
-.lightbox figure{background:#0d1015;border-radius:16px}
-.lbclose{border-radius:9px}
-a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-.rv{transform:translateY(10px);transition:opacity .5s ease,transform .5s ease}
-@media(max-width:700px){
- .wrap{padding:0 20px 72px}
- header{padding:52px 0 40px;gap:28px}
- .ava img{width:124px;height:124px;border-radius:22px}
+.lightbox .lbtitle{font-weight:800;font-size:19px;color:#14202c}
+.lbclose{background:#fff;border:1.5px solid var(--line);color:var(--ink);border-radius:8px;padding:7px 16px;font-weight:700;cursor:pointer;font-family:inherit}
+.lbfallback{display:none;border:1.5px dashed #b9cbdc;border-radius:10px;padding:44px 22px;text-align:center;color:var(--mut)}
+.rv{opacity:0;transform:translateY(12px);transition:opacity .55s ease,transform .55s ease}
+.rv.on{opacity:1;transform:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.rv{opacity:1;transform:none}}
+@media(max-width:900px){
+ .layout{grid-template-columns:1fr}
+ aside{padding:28px 24px 34px}
+ aside .photo{width:180px;height:180px}
+ nav .in{padding:12px 20px}
+ main{padding:34px 20px 56px}
+ .menu-btn{display:block}
+ nav .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#fff;border-bottom:1px solid var(--line);padding:6px 20px 14px}
+ nav .links.open{display:flex}
+ nav .links a{margin:0;padding:13px 2px;font-size:16px;border-bottom:1px solid var(--line)}
+ nav .links a:last-child{border-bottom:none}
+ .grid.products{grid-template-columns:1fr}
  .stats{grid-template-columns:1fr 1fr}
- .stat{padding:20px 16px 20px 0}
- .stat+.stat{padding-left:16px}
  .stat:nth-child(3){border-left:none;padding-left:0}
  .stat:nth-child(n+3){border-top:1px solid var(--line)}
- h2{margin:56px 0 20px}
- .card{padding:24px}
- .cta{padding:30px 24px}
+ .cta{padding:28px 22px}
 }
-@media print{body{background:#fff}.stats{border-color:#ccc}.stat+.stat{border-color:#ccc}}
-
-/* Minimal editorial figures */
-.fig{margin:34px 0;padding:26px 26px 18px;background:#10141a;border:1px solid var(--line);border-radius:14px}
-.fig svg{width:100%;height:auto;display:block}
-.fig figcaption{color:var(--mut);font-size:13.5px;line-height:1.55;margin-top:16px}
-.fig .fl{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:11px;letter-spacing:.14em;fill:#a7adb6;text-transform:uppercase}
-.fig .ft{font-family:Georgia,"Times New Roman",serif;font-size:17px;fill:#f2f0eb}
-.fig .fs{font-size:12.5px;fill:#a7adb6}
-.fig .box{fill:#141922;stroke:rgba(242,240,235,.16)}
-.fig .acc{fill:#6fc7d4}.fig .grn{fill:#8fd0b2}.fig .line{stroke:rgba(242,240,235,.28);fill:none}
+@media print{nav,.btns,.cta{display:none}.layout{grid-template-columns:280px 1fr}aside{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style></head><body>
+<div class="layout">
+<aside>
+<img class="photo" src="/profile.jpg" alt="Bill Shoap" width="400" height="400">
+<h2>Core Skills</h2>
+<p><b>Applied AI / FDE:</b> customer discovery &amp; deployment, agentic &amp; multi-agent systems, RAG, AI evaluation frameworks, MCP servers &amp; tool use, prompt engineering, LLM guardrails, PII/PHI-safe design, document processing, call summarization, voice AI, rapid prototyping, integration &amp; adoption</p>
+<p><b>Engineering:</b> TypeScript/JavaScript, C#/.NET, SQL/T-SQL (hand-coded); Python via AI agents; Azure, Google Cloud (Vertex AI, Firebase/Firestore), Vercel, Docker, PostgreSQL, SQL Server, Snowflake, Guidewire, Power BI, vector databases (Pinecone, Chroma), GitHub Actions CI/CD</p>
+<p><b>Leadership:</b> solution &amp; data architecture, cross-functional leadership, IT strategy, team leadership, hiring, vendor selection/RFPs, executive advising</p>
+<p><b>Data platforms:</b> data integration &amp; ETL pipelines, enterprise reporting, multidimensional analytics, data warehousing &amp; modeling</p>
+<h2>Key Achievements</h2>
+<div class="ach"><b>Agent Platform</b><span>Invented and architected it from no specification — nine-plus subsystem integrations, including the core insurance platform.</span></div>
+<div class="ach"><b>AI Test-Policy Generator</b><span>Self-architected end to end — AI test-policy generator across HOP, Farm, BOP, Commercial Auto, and CPP.</span></div>
+<div class="ach"><b>Payer Quality Data Warehouse</b><span>Built the first Stars data warehouse; designed Star Quality Measures architecture (SUPD, opioids).</span></div>
+<div class="ach"><b>Healthcare AI Applications</b><span>Author / builder: medication-adherence, emergency-department triage, and claims-arbitration applications.</span></div>
+<h2>Education</h2>
+<div class="edu"><b>M.S., Educational Administration</b><span>Florida State University</span></div>
+<div class="edu"><b>B.S., Theoretical / Pure Mathematics</b><span>Florida State University</span></div>
+<div class="edu"><b>B.S., Math / Science Teaching</b><span>Florida State University</span></div>
+</aside>
+<div class="maincol">
 <nav><div class="in"><span class="brand">bill<b>shoap</b>.com</span><button type="button" class="menu-btn" aria-label="Menu" aria-expanded="false">&#9776;</button><span class="links">
-<a href="#work" class="hideS">Work</a><a href="#data" class="hideS">Data as an asset</a><a href="#products" class="hideS">Projects</a><a href="#experience">Experience</a><a href="/writing/">Writing</a><a href="/resume.pdf">Résumé PDF</a><a href="#" class="copy-email" role="button">Copy Email</a>
+<a href="#work">Work</a><a href="#data">Data as an asset</a><a href="#products">Projects</a><a href="#experience">Experience</a><a href="/writing/">Writing</a><a href="/resume.pdf">Résumé PDF</a><a href="#" class="copy-email" role="button">Copy Email</a>
 </span></div></nav>
-<div class="wrap">
+<main>
 <header>
-<div class="ava"><img src="/profile.jpg" alt="Bill Shoap" width="176" height="176"></div>
-<div class="headtext">
-<p class="kicker">Forward Deployed Engineering</p>
-<h1>Bill <span class="grad">Shoap</span></h1>
-<p class="role">Healthcare AI, agents, RAG &amp; evals — embedded with the teams who use them.</p>
-<p class="meta">Thompsons Station, Tennessee (Nashville area) · Remote US · <a href="#" class="copy-email" role="button">Copy Email</a> · <a href="https://www.linkedin.com/in/bill-shoap-1a441810">LinkedIn</a></p>
-<div class="btns"><a class="btn" href="/resume.pdf">Download résumé (PDF)</a><button type="button" class="btn alt copybtn copy-email">Copy Email</button><!-- GITHUB_PLACEHOLDER: replace YOUR_GITHUB_URL below and uncomment to show the GitHub button.
-<a class="btn alt" href="YOUR_GITHUB_URL" target="_blank" rel="noopener noreferrer">GitHub</a> --></div>
-</div>
+<h1>Bill Shoap</h1>
+<p class="title">Forward Deployed Engineering — healthcare AI, clinical &amp; pharmacy data, agents, RAG, evals</p>
+<p class="meta">Thompsons Station, Tennessee (Nashville area) · Remote US · <a href="#" class="copy-email" role="button">Copy Email</a> · <a href="https://billshoap.com">https://billshoap.com</a></p>
+<div class="btns"><a class="btn" href="/resume.pdf">Download résumé (PDF)</a><button type="button" class="btn alt copy-email">Copy Email</button></div>
 </header>
 
 <div class="stats rv">
@@ -243,16 +165,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
 
 <h2 id="work">Summary</h2>
 <p class="lede rv">Forward deployed applied-AI engineer and data architect with <strong>15+ years embedding with business and clinical teams in regulated healthcare, insurance, real estate, and public safety</strong>. I design and direct autonomous agents, RAG systems, MCP tooling, and AI evaluations — taking customer workflows from discovery through proof of concept, working application, integration, and adoption. Deep payer, pharmacy, and insurance background: CMS Stars, pharmacy claims, medication adherence, and Medi-Span data integration on the health side; P&amp;C and life insurance — underwriting, claims, and actuarial data — on the Farm Bureau side.</p>
-<div class="ship rv"><strong>What I actually ship:</strong> hands-on architecture and code — multi-agent systems, RAG pipelines, MCP servers, and production evals/guardrails — embedded with the customer team from discovery through adoption. Not slideware; working systems in regulated production environments.</div>
-
-<h2>Core skills</h2>
-<div class="tags rv">
-<span>Forward deployed engineering</span><span>Agentic &amp; multi-agent systems</span><span>RAG</span><span>AI evaluations &amp; guardrails</span><span>MCP servers &amp; tool use</span><span>PII/PHI-safe design</span><span>Customer discovery &amp; adoption</span><span>TypeScript / JavaScript</span><span>C# / .NET</span><span>SQL / T-SQL</span><span>Azure</span><span>Google Cloud · Vertex AI · Firebase</span><span>Guidewire</span><span>Snowflake</span><span>PostgreSQL · SQL Server</span><span>Pinecone · Chroma</span><span>Docker · CI/CD</span><span>CMS Stars · PDC adherence</span><span>Pharmacy &amp; payer data</span><span>P&amp;C · life insurance data</span><span>Data integration &amp; ETL pipelines</span><span>Enterprise reporting</span><span>Multidimensional analytics</span><span>Data warehousing &amp; modeling</span><span>Real estate market data</span>
-</div>
+<div class="ship rv"><strong>What I actually ship:</strong> hands-on architecture and code — multi-agent systems, RAG pipelines, MCP servers, and evals/guardrails — embedded with the customer team from discovery through adoption. Not slideware; working systems built for regulated teams.</div>
 
 <h2 id="data">Data as an asset</h2>
 <p class="lede rv" style="font-size:17px">Models are becoming a commodity. <strong>Governed, proprietary data — connected to a real workflow and a measurable decision — is the asset that compounds.</strong> I have treated data that way throughout my career: first as a data architect in payer, pharmacy, insurance, and public-safety systems, now by leveraging those same assets with modern AI/SI — Super Intelligence, in the federal government&rsquo;s new terminology — and systems-integration practices. An extract nobody trusts is a liability. A data product with an owner, a contract, lineage, and an outcome attached is capital.</p>
-<p class="lede rv" style="font-size:17px;margin-bottom:18px">The pattern is consistent across the work below: find the value trapped in operational data — adherence gaps before Star measures slip, recoverable dollars buried in 835 remittances, underwriting and loss signals scattered across Guidewire, warehouses, and file shares — then make that data safe and usable for agents, and prove the result with evals instead of demos.</p>
+<p class="lede rv" style="font-size:17px">The pattern is consistent across the work below: find the value trapped in operational data — adherence gaps before Star measures slip, recoverable dollars buried in 835 remittances, underwriting and loss signals scattered across Guidewire, warehouses, and file shares — then make that data safe and usable for agents, and prove the result with evals instead of demos.</p>
 <div class="grid products">
 <div class="card rv"><span class="tag">1 · Inventory the asset</span><h3>Put data on the balance sheet</h3>
 <p>Catalog what the organization actually holds, what decision each dataset drives, and what that decision is worth — recoverable revenue, avoided loss, adherence and Star-measure movement, cycle time.</p>
@@ -262,7 +179,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
 <p class="hook">Integration plumbing done properly: HL7/FHIR, 835 EDI, Guidewire, warehouse and file-system sources, with PII/PHI tokenization and least-privilege access by design.</p></div>
 <div class="card rv"><span class="tag">3 · Put agents to work</span><h3>RAG &amp; tools, not raw databases</h3>
 <p>Agents retrieve from governed corpora and act through MCP tools with scoped permissions — never with a raw connection string and a hope. Multi-agent workflows decompose the job; humans approve the consequential steps.</p>
-<p class="hook">Production evals and guardrails on every system: grounded answers, audit trails, and failure modes measured before customers find them.</p></div>
+<p class="hook">Evals and guardrails on every system: grounded answers, audit trails, and failure modes measured before customers find them.</p></div>
 <div class="card rv"><span class="tag">4 · Compound it</span><h3>Outcomes become training signal</h3>
 <p>Every decision, correction, and outcome feeds back as labeled data and eval cases. The asset appreciates: better retrieval, sharper agents, and reusable data products instead of one-off extracts.</p>
 <p class="hook">Owners, SLAs, and reuse across teams — the difference between a pilot that demos well and a platform the business runs on.</p></div>
@@ -281,17 +198,18 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
 <rect x="374" y="60" width="158" height="86" rx="10" class="box"/>
 <text x="453" y="92" text-anchor="middle" class="ft">Agents work</text>
 <text x="453" y="114" text-anchor="middle" class="fs">RAG + MCP tools,</text><text x="453" y="130" text-anchor="middle" class="fs">human gates</text>
-<rect x="561" y="60" width="158" height="86" rx="10" fill="none" stroke="rgba(143,208,178,.55)"/>
+<rect x="561" y="60" width="158" height="86" rx="10" fill="#eef6fb" stroke="#17779e"/>
 <text x="640" y="92" text-anchor="middle" class="ft">Outcomes</text>
 <text x="640" y="114" text-anchor="middle" class="fs">labels + eval cases</text><text x="640" y="130" text-anchor="middle" class="fs">feed the asset</text>
 </g>
-<g stroke="rgba(111,199,212,.8)" fill="none"><path d="M160 103 H183"/><path d="M347 103 H370"/><path d="M534 103 H557"/></g>
-<path d="M640 150 C640 196 79 196 79 150" stroke="rgba(242,240,235,.28)" fill="none" stroke-dasharray="4 5"/>
+<g stroke="#17779e" fill="none"><path d="M160 103 H183"/><path d="M347 103 H370"/><path d="M534 103 H557"/></g>
+<path d="M640 150 C640 196 79 196 79 150" stroke="#9db4c8" fill="none" stroke-dasharray="4 5"/>
 <text x="360" y="206" text-anchor="middle" class="fs">Each cycle, the asset is worth more than the last</text>
 </svg>
 </figure>
+
 <h2 id="products">Selected projects — past work</h2>
-<p class="lede rv" style="font-size:17px;margin-bottom:18px">Projects I&rsquo;ve built or co-owned over the years. I&rsquo;ve been doing this kind of work — data systems, then applied AI, embedded with the teams who use them. These are examples from that track record, not current engagements.</p>
+<p class="lede rv" style="font-size:17px">Projects I&rsquo;ve built or co-owned over the years. I&rsquo;ve been doing this kind of work — data systems, then applied AI, embedded with the teams who use them. These are examples from that track record, not current engagements.</p>
 <div class="grid products">
 <div class="card rv"><span class="tag">Past project · Medication adherence</span><h3>AdherenceStar</h3>
 <p>Built to identify Medicare Advantage medication-adherence opportunities so payer/pharmacy teams could intervene before Star measures slipped.</p>
@@ -303,16 +221,13 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
 <div class="actions"><a class="pbtn" href="https://nextriage.com" target="_blank" rel="noopener noreferrer">Visit NeXtriage &#8599;</a></div></div>
 <div class="card rv"><span class="tag">Past project · Workforce training</span><h3>VIQKEY</h3>
 <p>Co-owned and built InterventionPro, later rebranded <strong>VIQKEY</strong> — workforce training, certification &amp; performance in one platform. Train. Measure. Certify. Prove.</p>
-<p class="hook">Built to serve law-enforcement agency customers in production (five agencies); multi-tenant training/certification records with audit-ready completion evidence.</p>
-<div class="actions"><button type="button" class="pbtn alt" data-shot="/assets/screenshots/viqkey.png" data-title="VIQKEY" data-alt="Screenshot of the VIQKEY workforce training and certification platform dashboard" data-caption="VIQKEY (built as InterventionPro, later rebranded) — a past project: workforce training, certification &amp; performance platform built for law-enforcement agency customers (five agencies in production). Completed the 13-week Spring 2026 Project Healthcare accelerator at the Nashville Entrepreneur Center.">View Screenshot</button></div></div>
+<p class="hook">Built for law-enforcement agency customers (five agencies); multi-tenant training/certification records with audit-ready completion evidence.</p>
+<div class="actions"><button type="button" class="pbtn alt" data-shot="/assets/screenshots/viqkey.png" data-title="VIQKEY" data-alt="Screenshot of the VIQKEY workforce training and certification platform dashboard" data-caption="VIQKEY (built as InterventionPro, later rebranded) — a past project: workforce training, certification &amp; performance platform built for law-enforcement agency customers (five agencies). Completed the 13-week Spring 2026 Project Healthcare accelerator at the Nashville Entrepreneur Center.">View Screenshot</button></div></div>
 <div class="card rv"><span class="tag">Past project · Claims</span><h3>ArbiClear</h3>
 <p>Built claims-arbitration analysis that turned raw remittance data into a clear picture of what was paid, denied, and why.</p>
 <p class="hook">Parsed 835 remittance files into analyzable claim-line data — the unglamorous EDI plumbing that decides whether arbitration analysis is trustworthy.</p>
 <div class="actions"><button type="button" class="pbtn alt" data-shot="/assets/screenshots/arbiclear.png" data-title="ArbiClear" data-alt="Screenshot of ArbiClear claims-arbitration analysis from 835 remittance data" data-caption="ArbiClear — a past project: claims-arbitration analysis from 835 remittance data: paid/denied claim lines reconciled into an arbitration-ready view.">View Screenshot</button></div></div>
 </div>
-<!-- Screenshot assets: drop real PNGs at /assets/screenshots/viqkey.png and /assets/screenshots/arbiclear.png
-     (recommended 1600x900, 16:9). No code change needed — the lightbox loads these paths directly and
-     shows a graceful fallback panel if a file is missing. -->
 <p class="meta" style="margin-top:14px">Project Healthcare, Spring 2026 cohort, Nashville Entrepreneur Center — completed the 13-week accelerator.</p>
 
 <h2 id="experience">Experience</h2>
@@ -334,7 +249,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
 </ul>
 <ul>
 <li>Led cross-functional data-warehouse and application-development teams; architecture governance, prioritization, hiring, and strategic tool evaluations.</li>
-<li>Invented and architected <strong>Agent Information Management (AIM)</strong> from no specification — nine-plus subsystem integrations including Guidewire — shipped to production, still running today.</li>
+<li>Invented and architected <strong>Agent Information Management (AIM)</strong> from no specification — nine-plus subsystem integrations including Guidewire.</li>
 <li>Led P&amp;C data-warehouse migration to SQL Server, loss-triangle and rate-setting data-mining processes, Azure cloud reporting; key role in Guidewire data/reporting migration.</li>
 </ul></div>
 
@@ -354,45 +269,37 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
 <li>Earlier data warehousing, integration, reporting, and analytics roles in healthcare and publishing — including <strong>Data Manager / BI Analyst, MarketGraphics Research Group</strong> (real estate market data: reporting/dashboards, large-volume data movement, SQL administration, client demos); rebuilt a healthcare SQL Server warehouse with fail-safe rerunnable data pipelines; warehouse/reporting and sales-demo replication coordinating multiple teams, ahead of schedule; six enterprise dashboards and operational data store deployment of 205 tables.</li>
 </ul>
 
-<h2>Education</h2>
-<div class="edu rv">
-<div><b>M.S., Educational Administration</b><span>Florida State University</span></div>
-<div><b>B.S., Theoretical / Pure Mathematics</b><span>Florida State University</span></div>
-<div><b>B.S., Math / Science Teaching</b><span>Florida State University</span></div>
-</div>
-
-
 <h2>Writing</h2>
 <div class="grid rv">
-<div class="card"><span class="tag">Future of coding</span><span class="pill">Coding · 6 min read</span><h3><a href="/writing/claude-writes-the-code/" style="color:inherit;text-decoration:none">Claude writes the code now. Developers write the judgment.</a></h3><p>Anthropic says Claude writes nearly 100% of its merged code — and its own engineers can fully delegate only 0–20% of their work. What that gap means, and how the developer job shifts over the next 2–3 years.</p><p><a href="/writing/claude-writes-the-code/" style="color:var(--acc);font-weight:750;text-decoration:none">Read &rarr;</a></p></div>
-<div class="card"><span class="tag">Agents in production</span><span class="pill">Agents · 6 min read</span><h3><a href="/writing/hermes-fleet/" style="color:inherit;text-decoration:none">I run a 33-agent Hermes fleet. Here&rsquo;s what actually breaks.</a></h3><p>Architecture, approval gates, and failure modes from running 33 Nous Hermes agents across multiple machines — orchestration, handoffs, memory, and the unglamorous parts that decide whether agents survive contact with real work.</p><p><a href="/writing/hermes-fleet/" style="color:var(--acc);font-weight:750;text-decoration:none">Read &rarr;</a></p></div>
-<div class="card"><span class="tag">Evals &amp; guardrails</span><span class="pill">Evals · 5 min read</span><h3><a href="/writing/evals-regulated-ai/" style="color:inherit;text-decoration:none">In regulated AI, the evals are the product</a></h3><p>Golden sets from real workflows, deterministic checks before LLM judges, PII tokenization, human approval for irreversible actions, and audit trails — how to make agents safe where mistakes cost money and compliance.</p><p><a href="/writing/evals-regulated-ai/" style="color:var(--acc);font-weight:750;text-decoration:none">Read &rarr;</a></p></div>
-<div class="card"><span class="tag">Forward deployed</span><span class="pill">FDE · 5 min read</span><h3><a href="/writing/forward-deployed-honestly/" style="color:inherit;text-decoration:none">Forward deployed, honestly</a></h3><p>Discovery, prototyping on real data shapes, the ugly integration middle, adoption metrics, and knowing what to reuse vs. rebuild — notes from 15+ years embedding with clinical, business, and public-safety teams.</p><p><a href="/writing/forward-deployed-honestly/" style="color:var(--acc);font-weight:750;text-decoration:none">Read &rarr;</a></p></div>
-</div>
-<div class="cta rv" id="contact">
-<h2>Let&rsquo;s put AI into production</h2>
-<p>Senior/staff Forward Deployed Engineering and Applied AI roles in regulated healthcare and insurance — discovery to adoption, hands-on architecture and code, with the domain depth to know what &ldquo;good&rdquo; looks like in production.</p>
-<div class="btns" style="justify-content:center;margin:0"><button type="button" class="btn copybtn copy-email">Copy Email</button><a class="btn alt" href="/resume.pdf">Résumé PDF</a><a class="btn alt" href="https://www.linkedin.com/in/bill-shoap-1a441810" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+<div class="card"><span class="tag">Future of coding</span><span class="pill">Coding · 6 min read</span><h3><a href="/writing/claude-writes-the-code/" style="color:inherit;text-decoration:none">Claude writes the code now. Developers write the judgment.</a></h3><p>Anthropic says Claude writes nearly 100% of its merged code — and its own engineers can fully delegate only 0–20% of their work. What that gap means, and how the developer job shifts over the next 2–3 years.</p><p><a href="/writing/claude-writes-the-code/" style="font-weight:750;text-decoration:none">Read &rarr;</a></p></div>
+<div class="card"><span class="tag">Agents in production</span><span class="pill">Agents · 6 min read</span><h3><a href="/writing/hermes-fleet/" style="color:inherit;text-decoration:none">I run a 33-agent Hermes fleet. Here&rsquo;s what actually breaks.</a></h3><p>Architecture, approval gates, and failure modes from running 33 Nous Hermes agents across multiple machines — orchestration, handoffs, memory, and the unglamorous parts that decide whether agents survive contact with real work.</p><p><a href="/writing/hermes-fleet/" style="font-weight:750;text-decoration:none">Read &rarr;</a></p></div>
+<div class="card"><span class="tag">Evals &amp; guardrails</span><span class="pill">Evals · 5 min read</span><h3><a href="/writing/evals-regulated-ai/" style="color:inherit;text-decoration:none">In regulated AI, the evals are the product</a></h3><p>Golden sets from real workflows, deterministic checks before LLM judges, PII tokenization, human approval for irreversible actions, and audit trails — how to make agents safe where mistakes cost money and compliance.</p><p><a href="/writing/evals-regulated-ai/" style="font-weight:750;text-decoration:none">Read &rarr;</a></p></div>
+<div class="card"><span class="tag">Forward deployed</span><span class="pill">FDE · 5 min read</span><h3><a href="/writing/forward-deployed-honestly/" style="color:inherit;text-decoration:none">Forward deployed, honestly</a></h3><p>Discovery, prototyping on real data shapes, the ugly integration middle, adoption metrics, and knowing what to reuse vs. rebuild — notes from 15+ years embedding with clinical, business, and public-safety teams.</p><p><a href="/writing/forward-deployed-honestly/" style="font-weight:750;text-decoration:none">Read &rarr;</a></p></div>
 </div>
 
-<footer><span>Bill Shoap · Thompsons Station, TN</span><span><a href="#" class="copy-email" role="button">Copy Email</a> · <a href="https://www.linkedin.com/in/bill-shoap-1a441810" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="/resume.pdf">Résumé PDF</a><!-- GITHUB_PLACEHOLDER: replace YOUR_GITHUB_URL and uncomment: · <a href="YOUR_GITHUB_URL" target="_blank" rel="noopener noreferrer">GitHub</a> --></span></footer>
+<div class="cta rv" id="contact">
+<h2>Let&rsquo;s build AI that earns adoption</h2>
+<p>Senior/staff Forward Deployed Engineering and Applied AI roles in regulated healthcare and insurance — discovery to adoption, hands-on architecture and code, with the domain depth to know what &ldquo;good&rdquo; looks like with real users.</p>
+<div class="btns" style="margin:0"><button type="button" class="btn copy-email">Copy Email</button><a class="btn alt" href="/resume.pdf">Résumé PDF</a></div>
 </div>
-<script>
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-</script>
+
+<footer><span>Bill Shoap · Thompsons Station, TN · <a href="https://billshoap.com">https://billshoap.com</a></span><span><a href="#" class="copy-email" role="button">Copy Email</a> · <a href="/resume.pdf">Résumé PDF</a> · <a href="/writing/">Writing</a></span></footer>
+</main>
+</div>
+</div>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" aria-hidden="true">
 <figure>
 <div class="lbhead"><span class="lbtitle" id="lb-title">Screenshot</span><button type="button" class="lbclose" id="lb-close">Close &#10005;</button></div>
 <img id="lb-img" src="" alt="">
-<div class="lbfallback" id="lb-fallback">Screenshot coming soon — drop the PNG at the path in the page comments (1600&times;900 recommended) and it will appear here automatically.</div>
+<div class="lbfallback" id="lb-fallback">Screenshot coming soon.</div>
 <figcaption id="lb-caption"></figcaption>
 </figure>
 </div>
 <script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 (function(){
-  // Copy Email: address assembled in JS only, to reduce scraping of the raw markup.
   var addr=['wshoap','gmail.com'].join('@');
   document.querySelectorAll('.copy-email').forEach(function(el){
     el.addEventListener('click',function(e){
@@ -402,7 +309,6 @@ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
       else{window.location.href='mailto:'+addr;}
     });
   });
-  // Screenshot lightbox: Escape / backdrop click close, focus in on open, focus back on close.
   var lb=document.getElementById('lightbox'),img=document.getElementById('lb-img'),
       cap=document.getElementById('lb-caption'),title=document.getElementById('lb-title'),
       fb=document.getElementById('lb-fallback'),closeBtn=document.getElementById('lb-close'),lastFocus=null;
@@ -426,12 +332,11 @@ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
   closeBtn.addEventListener('click',close);
   lb.addEventListener('click',function(e){if(e.target===lb)close();});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.classList.contains('open'))close();});
+  var b=document.querySelector('.menu-btn'),l=document.querySelector('nav .links');
+  if(b&&l){
+    b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'\u2715':'\u2630';});
+    l.addEventListener('click',function(e){if(e.target.closest('a')){l.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='\u2630';}});
+  }
 })();
-</script>
-<script>
-(function(){var b=document.querySelector('.menu-btn'),l=document.querySelector('nav .links');if(!b||!l)return;
-b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'\u2715':'\u2630';});
-l.addEventListener('click',function(e){if(e.target.closest('a')){l.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='\u2630';}});
-document.addEventListener('keydown',function(e){if(e.key==='Escape'){l.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='\u2630';}});})();
 </script>
 </body></html>

@@ -3,185 +3,717 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R] /Count 3 >>
+<< /Type /Pages /Kids [3 0 R 4 0 R] /Count 2 >>
 endobj
 3 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> /XObject << /Im1 10 0 R >> >> /Contents 5 0 R >>
 endobj
 4 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> /XObject << /Im1 10 0 R >> >> /Contents 6 0 R >>
 endobj
 5 0 obj
-<< /Length 2739 >>
+<< /Length 11288 >>
 stream
-BT /F1 10 Tf 50 750 Td 13 TL
-(Bill Shoap) Tj T*
-T*
-(Forward Deployed Engineering - healthcare AI, clinical & pharmacy data, agents, RAG, evals) Tj T*
-T*
-(Thompsons Station, Tennessee  |  wshoap@gmail.com  |  +1 \(615\) 394-3501  |) Tj T*
-(linkedin.com/in/bill-shoap-1a441810  |  billshoap.com) Tj T*
-T*
-(SUMMARY) Tj T*
-T*
-(Forward deployed applied-AI engineer and data architect with 15+ years embedding with) Tj T*
-(business and clinical teams in regulated healthcare, insurance, and real estate. Designs and) Tj T*
-(directs autonomous agents, RAG systems, MCP tooling, and AI evaluations; takes customer) Tj T*
-(workflows from discovery through proof of concept, working application, integration, and) Tj T*
-(adoption. Deep payer/pharmacy background: CMS Stars, pharmacy claims, medication adherence,) Tj T*
-(and Medi-Span data integration at PharmMD. Previously led cross-functional data and) Tj T*
-(application teams.) Tj T*
-T*
-(CORE SKILLS) Tj T*
-T*
-(Applied AI / FDE: customer discovery & deployment, agentic & multi-agent systems, RAG, AI) Tj T*
-(evaluation frameworks, MCP servers & tool use, prompt engineering, LLM guardrails, PII/PHI-) Tj T*
-(safe design, document processing, call summarization, voice AI, rapid prototyping,) Tj T*
-(integration & adoption) Tj T*
-T*
-(Engineering: TypeScript/JavaScript, C#/.NET, SQL/T-SQL \(hand-coded\); Python via AI agents;) Tj T*
-(Azure, Google Cloud \(Vertex AI, Firebase/Firestore\), Vercel, Docker, PostgreSQL, SQL Server,) Tj T*
-(Snowflake, Guidewire, Power BI, vector databases \(Pinecone, Chroma\), GitHub Actions CI/CD) Tj T*
-T*
-(Leadership: solution & data architecture, cross-functional leadership, IT strategy, team) Tj T*
-(leadership, hiring, vendor selection/RFPs, executive advising) Tj T*
-T*
-(Data platforms: data integration & ETL pipelines, enterprise reporting, multidimensional) Tj T*
-(analytics, data warehousing & modeling) Tj T*
-T*
-(HEALTHCARE AI APPLICATIONS - Author / Builder, 2026-Present) Tj T*
-T*
-(AdherenceStar - Medicare Advantage medication-adherence opportunity identification, applying) Tj T*
-(payer/Stars domain expertise to adherence workflows.) Tj T*
-T*
-(NeXtriage - emergency-department triage decision support, built on Firebase/Firestore.) Tj T*
-T*
-(ArbiClear - claims-arbitration analysis from 835 remittance data.) Tj T*
-T*
-(Project Healthcare, Spring 2026 cohort, Nashville Entrepreneur Center - completed the) Tj T*
-(13-week accelerator \(Feb-May 2026\); continuing active EC member.) Tj T*
-T*
-(EXPERIENCE) Tj T*
-T*
-(Research and Development Engineer, AI Data Innovation - Farm Bureau Insurance of Tennessee) Tj T*
-(|  May 2025-Present) Tj T*
-T*
-(R&D hub across departments: embed with underwriting, customer service, and actuarial teams;) Tj T*
-ET
+0.07 0.23 0.36 rg 20 28 176 736 re f
+q 132 0 0 132 42.0 624 cm /Im1 Do Q
+BT /F2 10 Tf 1 1 1 rg 32 600 Td (CORE SKILLS) Tj ET
+0.45 0.6 0.72 RG 0.8 w 32 593 m 184 593 l S
+BT /F2 8.0 Tf 1 1 1 rg 32 578 Td (Applied AI / FDE: ) Tj ET
+BT /F1 8.0 Tf 0.73 0.8 0.86 rg 98.81 578 Td (customer discovery &) Tj ET
+BT /F1 8.0 Tf 0.73 0.8 0.86 rg 32 567.4 Td (deployment, agentic & multi-agent) Tj ET
+BT /F1 8.0 Tf 0.73 0.8 0.86 rg 32 556.8 Td (systems, RAG, AI evaluation frameworks,) Tj ET
+BT /F1 8.0 Tf 0.73 0.8 0.86 rg 32 546.1999999999999 Td (MCP servers & tool use, prompt) Tj ET
+BT /F1 8.0 Tf 0.73 0.8 0.86 rg 32 535.5999999999999 Td (engineering, LLM guardrails, PII/PHI-safe) Tj ET
+BT /F1 8.0 Tf 0.73 0.8 0.86 rg 32 524.9999999999999 Td (design, document processing, call) Tj ET
+BT /F1 8.0 Tf 0.73 0.8 0.86 rg 32 514.3999999999999 Td (summarization, voice AI, rapid prototyping,) Tj ET
+BT /F1 8.0 Tf 0.73 0.8 0.86 rg 32 503.79999999999984 Td (integration & adoption) Tj ET
+BT /F2 8.0 Tf 1 1 1 rg 32 487.1999999999998 Td (Engineering: ) Tj ET
+BT /F1 8.0 Tf 0.73 0.8 0.86 rg 83.11 487.1999999999998 Td (TypeScript/JavaScript,) Tj ET
+BT /F1 8.0 Tf 0.73 0.8 0.86 rg 32 476.5999999999998 Td (C#/.NET, SQL/T-SQL \(hand-coded\);) Tj ET
+BT /F1 8.0 Tf 0.73 0.8 0.86 rg 32 465.9999999999998 Td (Python via AI agents; Azure, Google Cloud) Tj ET
+BT /F1 8.0 Tf 0.73 0.8 0.86 rg 32 455.39999999999975 Td (\(Vertex AI, Firebase/Firestore\), Vercel,) Tj ET
+BT /F1 8.0 Tf 0.73 0.8 0.86 rg 32 444.7999999999997 Td (Docker, PostgreSQL, SQL Server,) Tj ET
+BT /F1 8.0 Tf 0.73 0.8 0.86 rg 32 434.1999999999997 Td (Snowflake, Guidewire, Power BI, vector) Tj ET
+BT /F1 8.0 Tf 0.73 0.8 0.86 rg 32 423.5999999999997 Td (databases \(Pinecone, Chroma\), GitHub) Tj ET
+BT /F1 8.0 Tf 0.73 0.8 0.86 rg 32 412.99999999999966 Td (Actions CI/CD) Tj ET
+BT /F2 8.0 Tf 1 1 1 rg 32 396.39999999999964 Td (Leadership: ) Tj ET
+BT /F1 8.0 Tf 0.73 0.8 0.86 rg 79.5625 396.39999999999964 Td (solution & data architecture,) Tj ET
+BT /F1 8.0 Tf 0.73 0.8 0.86 rg 32 385.7999999999996 Td (cross-functional leadership, IT strategy,) Tj ET
+BT /F1 8.0 Tf 0.73 0.8 0.86 rg 32 375.1999999999996 Td (team leadership, hiring, vendor) Tj ET
+BT /F1 8.0 Tf 0.73 0.8 0.86 rg 32 364.59999999999957 Td (selection/RFPs, executive advising) Tj ET
+BT /F2 8.0 Tf 1 1 1 rg 32 347.99999999999955 Td (Data platforms: ) Tj ET
+BT /F1 8.0 Tf 0.73 0.8 0.86 rg 92.89500000000001 347.99999999999955 Td (data integration & ETL) Tj ET
+BT /F1 8.0 Tf 0.73 0.8 0.86 rg 32 337.3999999999995 Td (pipelines, enterprise reporting,) Tj ET
+BT /F1 8.0 Tf 0.73 0.8 0.86 rg 32 326.7999999999995 Td (multidimensional analytics, data) Tj ET
+BT /F1 8.0 Tf 0.73 0.8 0.86 rg 32 316.1999999999995 Td (warehousing & modeling) Tj ET
+BT /F2 10 Tf 1 1 1 rg 32 295.59999999999945 Td (KEY ACHIEVEMENTS) Tj ET
+0.45 0.6 0.72 RG 0.8 w 32 288.59999999999945 m 184 288.59999999999945 l S
+BT /F2 8.8 Tf 1 1 1 rg 32 273.59999999999945 Td (\225 Production Agent Platform) Tj ET
+BT /F1 8.4 Tf 0.73 0.8 0.86 rg 32 262.09999999999945 Td (Invented and architected it from no) Tj ET
+BT /F1 8.4 Tf 0.73 0.8 0.86 rg 32 251.19999999999945 Td (specification \227 shipped fully to) Tj ET
+BT /F1 8.4 Tf 0.73 0.8 0.86 rg 32 240.29999999999944 Td (production, where it still runs today.) Tj ET
+BT /F2 8.8 Tf 1 1 1 rg 32 222.39999999999944 Td (\225 AI Test-Policy Generator) Tj ET
+BT /F1 8.4 Tf 0.73 0.8 0.86 rg 32 210.89999999999944 Td (Self-architected end to end \227 AI) Tj ET
+BT /F1 8.4 Tf 0.73 0.8 0.86 rg 32 199.99999999999943 Td (test-policy generator across HOP, Farm,) Tj ET
+BT /F1 8.4 Tf 0.73 0.8 0.86 rg 32 189.09999999999943 Td (BOP, Commercial Auto, and CPP.) Tj ET
+BT /F2 8.8 Tf 1 1 1 rg 32 171.19999999999942 Td (\225 Payer Quality Data Warehouse) Tj ET
+BT /F1 8.4 Tf 0.73 0.8 0.86 rg 32 159.69999999999942 Td (Built the first Stars data warehouse;) Tj ET
+BT /F1 8.4 Tf 0.73 0.8 0.86 rg 32 148.79999999999941 Td (designed Star Quality Measures) Tj ET
+BT /F1 8.4 Tf 0.73 0.8 0.86 rg 32 137.8999999999994 Td (architecture \(SUPD, opioids\).) Tj ET
+BT /F2 8.8 Tf 1 1 1 rg 32 119.9999999999994 Td (\225 Healthcare AI Applications) Tj ET
+BT /F1 8.4 Tf 0.73 0.8 0.86 rg 32 108.4999999999994 Td (Author / Builder: medication-adherence,) Tj ET
+BT /F1 8.4 Tf 0.73 0.8 0.86 rg 32 97.5999999999994 Td (emergency-department triage, and) Tj ET
+BT /F1 8.4 Tf 0.73 0.8 0.86 rg 32 86.69999999999939 Td (claims-arbitration applications.) Tj ET
+BT /F2 27 Tf 0.1 0.13 0.16 rg 212 750 Td (BILL SHOAP) Tj ET
+BT /F1 11 Tf 0.09 0.47 0.62 rg 212 724 Td (Forward Deployed Engineering \227 healthcare AI, clinical & pharmacy data,) Tj ET
+BT /F1 11 Tf 0.09 0.47 0.62 rg 212 709.5 Td (agents, RAG, evals) Tj ET
+BT /F1 8.6 Tf 0.35 0.4 0.45 rg 212 693.0 Td (Thompsons Station, Tennessee  |  wshoap@gmail.com  |  +1 \(615\) 394-3501) Tj ET
+BT /F1 8.6 Tf 0.35 0.4 0.45 rg 212 680.0 Td (linkedin.com/in/bill-shoap-1a441810  |  https://billshoap.com) Tj ET
+BT /F2 11.5 Tf 0.1 0.13 0.16 rg 212 654.0 Td (SUMMARY) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 636.0 Td (Forward deployed applied-AI engineer and data architect with 15+ years embedding) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 624.0 Td (with business and clinical teams in regulated healthcare, insurance, and real estate.) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 612.0 Td (Designs and directs autonomous agents, RAG systems, MCP tooling, and AI) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 600.0 Td (evaluations; takes customer workflows from discovery through proof of concept, working) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 588.0 Td (application, integration, and adoption. Deep payer/pharmacy background: CMS Stars,) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 576.0 Td (pharmacy claims, medication adherence, and Medi-Span data integration at PharmMD.) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 564.0 Td (Previously led cross-functional data and application teams.) Tj ET
+BT /F2 10.25 Tf 0.1 0.13 0.16 rg 212 540.0 Td (HEALTHCARE AI APPLICATIONS \227 AUTHOR / BUILDER, 2026\226PRESENT) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 522.0 Td (\225) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 522.0 Td (AdherenceStar \227 Medicare Advantage medication-adherence opportunity) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 510.1 Td (identification, applying payer/Stars domain expertise to adherence workflows.) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 495.20000000000005 Td (\225) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 495.20000000000005 Td (NeXtriage \227 emergency-department triage decision support, built on) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 483.30000000000007 Td (Firebase/Firestore.) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 468.4000000000001 Td (\225) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 468.4000000000001 Td (ArbiClear \227 claims-arbitration analysis from 835 remittance data.) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 451.5000000000001 Td (Project Healthcare, Spring 2026 cohort, Nashville Entrepreneur Center \227 completed the) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 439.60000000000014 Td (13-week accelerator \(Feb\226May 2026\); continuing active EC member.) Tj ET
+BT /F2 11.5 Tf 0.1 0.13 0.16 rg 212 415.70000000000016 Td (EXPERIENCE) Tj ET
+BT /F2 11 Tf 0.1 0.13 0.16 rg 212 397.70000000000016 Td (Research and Development Engineer, AI Data Innovation) Tj ET
+BT /F1 9.5 Tf 0.09 0.47 0.62 rg 212 386.20000000000016 Td (Farm Bureau Insurance of Tennessee) Tj ET
+BT /F1 9.5 Tf 0.35 0.4 0.45 rg 376.764296875 386.20000000000016 Td (|  May 2025\226Present) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 371.20000000000016 Td (\225) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 371.20000000000016 Td (R&D hub across departments: embed with underwriting, customer service, and) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 359.3000000000002 Td (actuarial teams; run discovery on their workflows and take ideas from proof of) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 347.4000000000002 Td (concept to full working applications, built directly or coordinated with other teams, and) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 335.5000000000002 Td (support adoption.) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 320.60000000000025 Td (\225) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 320.60000000000025 Td (Built multi-agent autonomous systems over property & casualty metadata, retrieving) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 308.7000000000003 Td (transactional data from Guidewire, multiple data warehouses, and file systems to) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 296.8000000000003 Td (answer claims/policy questions and supply actuaries underwriting and loss-analysis) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 284.9000000000003 Td (data.) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 270.00000000000034 Td (\225) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 270.00000000000034 Td (Self-architected PolicyForge end to end \227 AI test-policy generator across HOP,) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 258.10000000000036 Td (Farm, BOP, Commercial Auto, and CPP, with a 2-tier hybrid binding engine, Kanban) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 246.20000000000036 Td (UI, and batch autopilot \227 evaluated and benchmarked against manual policy) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 234.30000000000035 Td (generation.) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 219.40000000000035 Td (\225) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 219.40000000000035 Td (Built quote-analytics AI application monitoring incoming internet and agent quotes;) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 207.50000000000034 Td (Journey Documentation AI Agent and Customer Service Copilot Studio Agent) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 195.60000000000034 Td (\(chatbots, call summarization, document processing, image recognition\) with) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 183.70000000000033 Td (automated deployment pipelines.) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 168.80000000000032 Td (\225) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 168.80000000000032 Td (Custom MCP server connecting AI to internal data; modular Agent + LLM + MCP) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 156.90000000000032 Td (platform on Azure or locally hosted models. Vision-model proof of concept classifying) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 145.0000000000003 Td (property/auto damage photos with bounding boxes for adjuster claims.) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 130.1000000000003 Td (\225) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 130.1000000000003 Td (Designed reusable enterprise zero-trust pattern tokenizing PII before it reaches an) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 118.2000000000003 Td (LLM and restoring it on the response.) Tj ET
+BT /F2 11 Tf 0.1 0.13 0.16 rg 212 95.3000000000003 Td (Data Manager & Data Architect) Tj ET
+BT /F1 9.5 Tf 0.09 0.47 0.62 rg 212 83.8000000000003 Td (Farm Bureau Insurance of Tennessee) Tj ET
+BT /F1 9.5 Tf 0.35 0.4 0.45 rg 376.764296875 83.8000000000003 Td (|  Nov 2021\226May 2025) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 68.8000000000003 Td (\225) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 68.8000000000003 Td (Led cross-functional data-warehouse and application-development teams;) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 56.9000000000003 Td (architecture governance, prioritization, hiring, and strategic tool evaluations.) Tj ET
 endstream
 endobj
 6 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+<< /Length 5584 >>
+stream
+0.07 0.23 0.36 rg 20 28 176 736 re f
+BT /F2 10 Tf 1 1 1 rg 32 750 Td (EDUCATION) Tj ET
+0.45 0.6 0.72 RG 0.8 w 32 743 m 184 743 l S
+BT /F2 8.8 Tf 1 1 1 rg 32 726 Td (M.S., Educational Administration) Tj ET
+BT /F1 8.4 Tf 0.73 0.8 0.86 rg 32 714.5 Td (Florida State University) Tj ET
+BT /F2 8.8 Tf 1 1 1 rg 32 695.5 Td (B.S., Theoretical / Pure Mathematics) Tj ET
+BT /F1 8.4 Tf 0.73 0.8 0.86 rg 32 684.0 Td (Florida State University) Tj ET
+BT /F2 8.8 Tf 1 1 1 rg 32 665.0 Td (B.S., Math / Science Teaching) Tj ET
+BT /F1 8.4 Tf 0.73 0.8 0.86 rg 32 653.5 Td (Florida State University) Tj ET
+BT /F2 11 Tf 0.1 0.13 0.16 rg 212 750 Td (Data Architect) Tj ET
+BT /F1 9.5 Tf 0.09 0.47 0.62 rg 212 738.5 Td (Farm Bureau Insurance of Tennessee) Tj ET
+BT /F1 9.5 Tf 0.35 0.4 0.45 rg 376.764296875 738.5 Td (|  Sep 2018\226Nov 2021) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 723.5 Td (\225) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 723.5 Td (Invented and architected Agent Information Management \(AIM\) from no specification) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 711.6 Td (\227 web UI, SQL Server backend, nine-plus subsystem integrations including) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 699.7 Td (Guidewire \227 shipped fully to production, where it still runs today managing agent) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 687.8000000000001 Td (status and inter-branch movements.) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 672.9000000000001 Td (\225) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 672.9000000000001 Td (Led P&C data-warehouse platform migration to SQL Server; built loss-triangle) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 661.0000000000001 Td (process, scalable rate-setting data-mining process, and Azure cloud reporting \(Azure) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 649.1000000000001 Td (SQL DB, Data Factory, Power BI\); key role in Guidewire data/reporting migration.) Tj ET
+BT /F2 11 Tf 0.1 0.13 0.16 rg 212 626.2000000000002 Td (Data Architect) Tj ET
+BT /F1 9.5 Tf 0.09 0.47 0.62 rg 212 614.7000000000002 Td (PharmMD) Tj ET
+BT /F1 9.5 Tf 0.35 0.4 0.45 rg 260.75296875 614.7000000000002 Td (|  Sep 2016\226Sep 2018) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 599.7000000000002 Td (\225) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 599.7000000000002 Td (Designed Star Quality Measures architecture \(SUPD, opioids\); led major revisions to) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 587.8000000000002 Td (Stars adherence measures \(Diabetes, RAS, Statin\) including new daily PDC metrics.) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 575.9000000000002 Td (Worked directly with large multi-regional and national health-insurance payers on) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 564.0000000000002 Td (healthcare and pharmacy-claims data; integrated CMS/Acumen data with billing.) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 549.1000000000003 Td (\225) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 549.1000000000003 Td (Integrated Medi-Span data into pharmacy adherence workflows.) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 534.2000000000003 Td (\225) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 534.2000000000003 Td (Created PharmMD's first SDLC process and first automated client billing) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 522.3000000000003 Td (reconciliation; remediated MRM product line and automated its billing.) Tj ET
+BT /F2 11 Tf 0.1 0.13 0.16 rg 212 499.4000000000003 Td (Director, Data & Analytics / Data Warehouse Developer) Tj ET
+BT /F1 9.5 Tf 0.09 0.47 0.62 rg 212 487.9000000000003 Td (PharmMD) Tj ET
+BT /F1 9.5 Tf 0.35 0.4 0.45 rg 260.75296875 487.9000000000003 Td (|  Mar 2014\226Feb 2016) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 472.9000000000003 Td (\225) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 472.9000000000003 Td (Built PharmMD's first Stars data warehouse \(dimensional modeling, analytics,) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 461.00000000000034 Td (executive dashboard\) supervising three developers; distributed architecture with first) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 449.10000000000036 Td (Operational Data Store for daily reporting; first fully automated billing and StarCard;) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 437.2000000000004 Td (membership identification process; database-platform migration with 100% business) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 425.3000000000004 Td (uptime.) Tj ET
+BT /F2 11.5 Tf 0.1 0.13 0.16 rg 212 398.40000000000043 Td (EARLIER EXPERIENCE) Tj ET
+0.75 0.8 0.85 RG 0.8 w 212 388.40000000000043 m 576 388.40000000000043 l S
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 212 374.40000000000043 Td (\225) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 374.40000000000043 Td (Earlier: data warehousing, integration, reporting, and analytics roles in healthcare and) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 362.50000000000045 Td (publishing \227 including Data Manager / BI Analyst at MarketGraphics Research) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 350.6000000000005 Td (Group \(real estate market data: reports/dashboards, large-volume data movement,) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 338.7000000000005 Td (SQL administration, client demos\); rebuilt a healthcare SQL Server warehouse with) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 326.8000000000005 Td (fail-safe rerunnable data pipelines; warehouse/reporting and sales-demo replication) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 314.90000000000055 Td (coordinating multiple teams, ahead of schedule; six enterprise dashboards and) Tj ET
+BT /F1 9.3 Tf 0.16 0.2 0.24 rg 223 303.00000000000057 Td (operational data store deployment of 205 tables to production.) Tj ET
+endstream
 endobj
 7 0 obj
-<< /Length 3238 >>
-stream
-BT /F1 10 Tf 50 750 Td 13 TL
-(run discovery on their workflows and take ideas from proof of concept to full working) Tj T*
-(applications, built directly or coordinated with other teams, and support adoption.) Tj T*
-T*
-(Built multi-agent autonomous systems over property & casualty metadata, retrieving) Tj T*
-(transactional data from Guidewire, multiple data warehouses, and file systems to answer) Tj T*
-(claims/policy questions and supply actuaries underwriting and loss-analysis data.) Tj T*
-T*
-(Self-architected PolicyForge end to end - AI test-policy generator across HOP, Farm, BOP,) Tj T*
-(Commercial Auto, and CPP, with a 2-tier hybrid binding engine, Kanban UI, and batch) Tj T*
-(autopilot - evaluated and benchmarked against manual policy generation.) Tj T*
-T*
-(Built quote-analytics AI application monitoring incoming internet and agent quotes; Journey) Tj T*
-(Documentation AI Agent and Customer Service Copilot Studio Agent \(chatbots, call) Tj T*
-(summarization, document processing, image recognition\) with automated deployment pipelines.) Tj T*
-T*
-(Custom MCP server connecting AI to internal data; modular Agent + LLM + MCP platform on) Tj T*
-(Azure or local Ollama. Gemini Vision proof of concept classifying property/auto damage) Tj T*
-(photos with bounding boxes for adjuster claims.) Tj T*
-T*
-(Designed reusable enterprise zero-trust pattern tokenizing PII before it reaches an LLM and) Tj T*
-(restoring it on the response.) Tj T*
-T*
-(Data Manager & Data Architect - Farm Bureau Insurance of Tennessee  |  Nov 2021-May 2025) Tj T*
-T*
-(Led cross-functional data-warehouse and application-development teams; architecture) Tj T*
-(governance, prioritization, hiring, and strategic tool evaluations.) Tj T*
-T*
-(Data Architect - Farm Bureau Insurance of Tennessee  |  Sep 2018-Nov 2021) Tj T*
-T*
-(Invented and architected Agent Information Management \(AIM\) from no specification - web UI,) Tj T*
-(SQL Server backend, nine-plus subsystem integrations including Guidewire - shipped fully to) Tj T*
-(production, where it still runs today managing agent status and inter-branch movements.) Tj T*
-T*
-(Led P&C data-warehouse platform migration to SQL Server; built loss-triangle process,) Tj T*
-(scalable rate-setting data-mining process, and Azure cloud reporting \(Azure SQL DB, Data) Tj T*
-(Factory, Power BI\); key role in Guidewire data/reporting migration.) Tj T*
-T*
-(Data Architect - PharmMD  |  Sep 2016-Sep 2018) Tj T*
-T*
-(Designed Star Quality Measures architecture \(SUPD, opioids\); led major revisions to Stars) Tj T*
-(adherence measures \(Diabetes, RAS, Statin\) including new daily PDC metrics. Worked directly) Tj T*
-(with large multi-regional and national health-insurance payers on healthcare and pharmacy-) Tj T*
-(claims data; integrated CMS/Acumen data with billing.) Tj T*
-T*
-(Integrated Medi-Span data into pharmacy adherence workflows.) Tj T*
-T*
-(Created PharmMD's first SDLC process and first automated client billing reconciliation;) Tj T*
-(remediated MRM product line and automated its billing.) Tj T*
-T*
-(Director, Data & Analytics / Data Warehouse Developer - PharmMD  |  Mar 2014-Feb 2016) Tj T*
-T*
-(Built PharmMD's first Stars data warehouse \(dimensional modeling, analytics, executive) Tj T*
-ET
-endstream
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 8 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 9 0 obj
-<< /Length 1192 >>
-stream
-BT /F1 10 Tf 50 750 Td 13 TL
-(dashboard\) supervising three developers; distributed architecture with first Operational) Tj T*
-(Data Store for daily reporting; first fully automated billing and StarCard; membership) Tj T*
-(identification process; database-platform migration with 100% business uptime.) Tj T*
-T*
-(EARLIER EXPERIENCE) Tj T*
-T*
-(Earlier: data warehousing, integration, reporting, and analytics roles in healthcare and) Tj T*
-(publishing - including Data Manager / BI Analyst at MarketGraphics Research Group \(real) Tj T*
-(estate market data: reports/dashboards, large-volume data movement, SQL administration,) Tj T*
-(client demos\); rebuilt a healthcare SQL Server warehouse with fail-safe rerunnable data) Tj T*
-(pipelines; warehouse/reporting and sales-demo replication coordinating multiple teams, ahead) Tj T*
-(of schedule; six enterprise dashboards and operational data store deployment of 205 tables) Tj T*
-(to production.) Tj T*
-T*
-(EDUCATION) Tj T*
-T*
-(M.S., Educational Administration - Florida State University) Tj T*
-T*
-(B.S., Theoretical / Pure Mathematics - Florida State University) Tj T*
-T*
-(B.S., Math / Science Teaching - Florida State University) Tj T*
-T*
-ET
-endstream
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
 endobj
 10 0 obj
-<< /Title (Bill Shoap Resume) /Author (Bill Shoap) >>
+<< /Type /XObject /Subtype /Image /Width 400 /Height 400 /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter [/ASCIIHexDecode /DCTDecode] /Length 50058 >>
+stream
+ffd8ffe000104a46494600010100000100010000ffdb0043000302020302020303030304030304050805050404050a070706
+080c0a0c0c0b0a0b0b0d0e12100d0e110e0b0b1016101113141515150c0f171816141812141514ffdb004301030404050405
+09050509140d0b0d141414141414141414141414141414141414141414141414141414141414141414141414141414141414
+1414141414141414ffc20011080190019003012200021101031101ffc4001c00000105010101000000000000000000000501
+02030406000708ffc400190100030101010000000000000000000000000102030405ffda000c03010002100310000001f247
+3df93674889d93c17410172e34c4eae739646ab9c11ac8a287a546e3e91cdb5dca8457234d64a810456236aa456a10639ce5
+5c934690f165472b1d1ccd555ba5413193a02d98ec013d566b522384a912df2955dce6a863a1ea7e6fe991389b2ab5674207
+479b2e5c793cf5915dc86f3f9b62bf84c59382349398d739f244b22b6c64ec735a2b5139ab0d860e291659be659884347151
+e50b8e76469024c8c8d93c687d986d344f5599d5b8377a910da27773ea2a8932245f3a25c64baadb7cd49a210664344c6958
+d5fcf7223493926f3b81aaee6d8d72895dcacee5a8d5b8fcb02d4face6bc7ea52f60d77ccbe9935ea73667479dcd14b1328d
+027426c4b6c47370b65683193461259ad3818d565b51707898f25ae52bdafa8ac28c084783c64999d8feb8950f3148c2abc4
+a9909d1cafe499cfe42364e6a3591022739697321f116b6de53569691344eb340569c6202dcbfcc936fe6f725fd272fce1f4
+2676ca0507e7a0a8ec578d1aaae1c514ec05b114ae4bea32dacb93a46810d7299fcb5158399143f2482fc386c3db6e3ace43
+038b0af90a77d5aa390111fc09caa28f9eb530a49e7018bc4d73140dd0edf4d8767985bf57bf3af9447ebcd4fc4827bc6474
+c7c8abfa536f1c65f12dd31fa09be71e9386a3e39e3cf48d2541c51d88c692f49524f5795d4b83a48790df3b0a8fa8aa30b0
+81797c5662c37a715865653141c48095fa378a939ca26364429bcf46915dd485fce9ea1e20490f590da6e3f4c8e8061fe4f4
+669e49b45d15981c54a25e29bce89d18c9588f2ef79f36ecf3bcebe82f9d3d53a7837ec95bcbd2d49162ab3676073d7b4921
+aacaeb35c8f5fa2436ce57a3da80419122f2c6f263ad68df156770a0d26d1220388cd49ddcdb5cbc844915a8f9d1d4fcf946
+32746b4f00d3f93ee133344867bdf7366d739daf6dcd064f167a8fa17ab6562335ab09bf2789c5a6cafa7e2fbc3925e4eb45
+e74544c9611aaf49a45dd5e5b55a647095021b653f238508b2c299e4f1ba3caebb796b3b648613613254884dbf9fcc6b656a
+15dcad3619bae7e659acd19ade6b323aef2fda2b76b138e89aeb6d6d9ac1696e03b0ad5cf50f48d8bc683032e035e6c58226
+07d5f1bdaa7a76f8fa951b1a6e6c4b2ec490cf737b559ad36906c88d21b656d6373860b242c3c8a1e60379a82ba4c41568c1
+2165554ebca8e4770272f0939e947cfb9dd4828bda6f3ccac72fa5ec56bc78795efb378f6ee36d23e8c51a16870596d31f5d
+a7e3c4dc6bf2e2caa9f3515a901d9e67ae3e3939fa991ba0133a18a15cb212c8b51a9c3ea749d4910c4fa3321d0bea182af0
+74bc91aa973c8ad0b26039902c54614556151d2239558ce770db9bd36633e8f0e276ecc694b47267b9fa2613ad3ba4f9c694
+d43974fa58dea38f479c02dfc9b73e08beb075e4895cf62c2f9bfaa88eae53287f398f5b2296be9c3529591b2992528e33d4
+ec3cef5da1bd2b9a27d1279e2df79b04c82d4e05ae6682a2b02f1906680e13145e6a67a390d5e5a6de72b5c08ed3cfa3ccc2
+eab25cbdfa7354b43cbd62e5d14ab40744c02b93b5a59d6d55d5742640ec9c82188a45c5919e5ae5fa78c8670d04654acea7
+7c55e83e924ad87a7229a2c716d237e4f165f49d6f6687d2d251cdca9556b99d0d18b5c440ee774299d2c1cc4d5beee0ee5e
+a117918ad5e270395db643cef6cdeaf29abe7ef2f5630aea11bd05e5e808c90d332505bd4eb67cb179b94197cfcc86be2b49
+bf10d14446ebca3e811a4f9c4512144881ac88ce7261add65a1b99d56b503c65e6fa5ac0436d1c4ee91b12b1ab9a0cf68933
+e6041a9ab0aa8354e4a3916225e8ce0cf607d43cd793d2b3adc9cfc3e91e1f93afbf2d705a9874c881ec3918dc46dc098d31
+d6d6cec196db51038e73740dd0018ba39e381a9af1434efd32038e303dc8a8ae4465525af0de37ad0cd0356afdc91b0d97d9
+0802138c29d0d1266352e973fa14f40643169ab88c68ded48ea5ec64629ba06859c5e943cd87824bde67b3901baa66b9674c
+e6f715b568f504a1f9f8ade642807a032f9cae10a6673d0104b79fdf8aed81775e734169e80d40f8ea90758cd17012a1781e
+4cd98ed8d2b7c5eed2ca01f4205679e1a0e74d25758922a02c3ee81b201ecd22bc363689306c1525a210c68cb41f20bb06a0
+c6db156797ada6f33a79d6acbcb9fa26a4acba6b2d17d1cf3bbd673d5c54f581e232cd0db15fa392e96185e6acd95bb163a0
+3bd53961daea6e7175750389b7a5cf9b6f485031dd72840e881dcf941b06730e824e6ae7a45356639292886d499882c548c4
+019948c4226211560a8c5a19f3d798b0baaf2f65fd7f9ce8f5e7da09bd373fa35243e2ded42cc4688118bd7e3ba7cad2845b
+bcbdb9a78187a793645e2bb79dbbd0ddc7591b2baa68d33142f2ce063d9e1a9ac8980de98c81bdf228265aa8f2e35488e1d1
+6dcb1e5a57af343b66914d1322824ac4a35620e8fa34d1f132593933385d235bbdf1ff0061e5ee171990327a39ef2fd3ed96
+91c02cc74e8db5327592e6d97a22d9be5e3f471be31eefe07e9797ebbe9ff2aefb6e6f73b591d3f36f7d2b32a6d0d78ddb21
+99c319ca54af05bf4b5e731a7aa344c1d1228592cd9d44c4507e7a55735ee1b5ee550a95edc4d5649eaa3a965b283d5e5eb3
+b4846bdb48b7b378bfb4f07a3773e72b7276508ed96ac8159d724bc8cda262618921b9da41d6991ae43c2fd67ca7d5f162ee
+5ebe34d466151ee3b3f970de77efa3715b04e90ad142d652e96b17148b3895cd6a85ab2344b3b968306e8296740e12508ead
+5ec00b723bcac4b5afc846eb962bdae79ea8c677393b1edbe19ee3c5de5eb97abc1e90abee79176e39aaa0a84e355d34f4b3
+d39cf86a3c670c6047b9e0c5dc9a62f8a48d92ab15125f1ae2bd3379f3ccc8fa59de17e822dddc94d5a0b1e858e41bc459e4
+ebbd471de3971eb1e698f754c91aad4f2b969379c82e724616229180d56a26ff0046f3b8234faac5d6b9e47b45c614b99699
+998bb595ae4c4a2ab89bc39a9f1c6fe74ede2ae9d27a7e4d76cf082f239a6398e1b95bc123a3702f35a82feade26e67d8e6b
+e25f66a9d1463b3be777f99889e1eee25e72823b95ae55504e5633a27f218e7f031af60e7a9769a2ff00b1f882e7afd31abf
+9bbd63cef4b4691ddc3a5a57299ea9d5637cdb31ddc16c5cf176705d55e6ba393914d5eace6b9a35ee5691cbc8e47359cae4
+06cd0c89fade208e239778a37f74f3b97a4a6c57351dc8e6ba291885563c1d149c0c8ac571d9a972a21fdc80eee7339cc543
+539c254e50673641da4731ae63980e63e2056ab41fcaac47af077390117a306c9cd414093c32dfdceb4e56489f2770315f1b
+393b84d920990ad738228ac561dca576a09ed7b41258251b93b848a889b9111a8ad54be0e545046a736c45e4a256bc164578
+dae570358f4124166a84d1c91a22735cc73e398116398115aadf324885cd5e4472c5283b95423af66b8eed1b94c4f7f70339
+50155b202277035b23421bf4ef2179cd6311cc63592c08595b202af28772ab6de720920922091aac446f6a83a5af384162bc
+e1272b5891f7072a28339c88915bc0d827802cd79a11bbb95ae473938d5af1723980cee6b1f7aad94d5aad67472422746e54
+2bd558d5ee04772822f342092b59442a8a9fffc4002d10000202020006010402030100030000000001020304110510121321
+312006142241303223334215072443ffda0008010100010502e7a2a45252882f868d1a35cb5f2d1a1a1a1f2d73648b099af0
+8d79109796b6632285e2af0445ca65c68d1ae55142294411ae5a173d1a346be5a18c68d72d09132489a2487fd6286bcebc24
+4579d18c631511425ca65d13468d1a2945254887f1eb9311a19a1a25f04892264d13435e2235ca24466398e56445ca6bc5c8
+e91ae5a2a31e256887c75cf46b968d1af2687c9a1f9e5a12344912458588fd411234217b68c6451eaa2284b94cb8e93a4e93
+a4a6251e0ac8a35f2d7c11af8e566471cbb8b3acc0e38b26c7e0484b94fd32689fbfd447ec88bdb318c72a202e532e3a4d1d
+27494c4a4ac872d72d7c746b96f96565d7854e57d53df95ff5acf57f19bf324f32dd51973c6c8c4faa2c31f8d5569558ae88
+c6899621af1124bcebc448fb918c5053ea3cb44cb8713a0e93a4aa2551f304417c3468668d7c25a82e27f56d1831c9e2391c
+4ed97e52b2b718ebaa6ab728fdb388dce2533b20f857d49f6f2a6d8df5c90cb098fd4092f2c485ed98c63a2a23e45ca45e74
+1d0749d2548ae2422411a35fc393930c5a78afd476f1395d1857396475b8cba4d6abae87aec7885524a5f8a6fb44a3dd8f0b
+e3591c32ec5c9866e3cc99343f5592f6fd223ee4631422b4405ca45ebc388e2389a2a895a2b22b9bf9b7a5f53f1796765773
+b0538f66511e0ed15f0a9270e16e70ff00cdea77f0cd9670e974dd44a4aca6522119e34a54c73a1c1b8edfc2658b991cea6c
+2435e20892f2fd244579918a52cac8af0b948b46868d0ca8ad1023cf5f1d1a3eace2d2e1f8b0b9c2dc2e17665183c3541c30
+14c8f0f8eebe1d08a5c3e094f87c24b2387ae8c8e1bb27c325172e14a71ccc6b312cca6aeafe91cdfcacf24cfd4112434212
+248c631d15111729978d0d7268a881023cb5cb468d1a3467642c5a38f7138f14cce1f84f22ec7a635c29aca96928785a4f48
+7a44d2992c7893c786eea11c4b862ba16d5d8963ddf6b7f0fc9fbcc59a3a7c568921fa8af09799fac6282a222e532f5ce4b9
+5688158be0868d73fad26a3818f5751c3b0d63d3557e6a86dd3123117e4f4380a238a916434e5027e0fa830b676cfa4f2bae
+333f551244a3e2285ee7eb14a0abd4508649170f93e557b815a12e4f96be3f5465bcbe2f818fd57457e505b54c0a88a20748
+e26bceb4ec8edce25b046750ada7330fc701be54e7b35f8d4489085eec4622284544047b245dcdb3f75902047e4d7297ae21
+b9f18c19f4ca97f963c7acacaf5b4c89fb94b93658f95c5baede6c3b36f0bfc3887ebf5592f6c42f7618c5056479c8bb94bd
+72ad9590228d7c12e767f5e255b5c5b87cd98eb662f869107d441f5382344a2c7e2527b26b44fc164bc643e88e7b571182af
+223a717eab26fcbf5017b9a3191422a23cbd9245bca7cb640acac8fc9f26bc71eabb5c57067f8e34bc62908ecaa0461c91a1
+c0702505aba04bf132dfe36f9b54ca3fd0df8acb1f96fc43c0a5e64cc7282a1739b2d66c66f940acad91f825f1fab299438b
+62ff006c78f9a3a1115113512123afcef4465b368ea1cd164eb322119ab63d7559fe3c8ae8e8b547a61ff3596bf2d9d42b0e
+b31a450fc55222c4f948b99b1be75b2b64190f3fc3f54daace2d814bebb32fed0c4e27b965712b6318f1ab94b1b8e5a61e6f
+7e15cfa876f43cee2b38d96f1bb4ff00dbb652865cad8cb2aea9634bbf5f17c674dca7b9c1bb29ff0098968e47578ee68561
+8b614d852fc41899b2722e99bf8565456439af8f1bc874e3e678b786572916d0edc8de3e146ee370dfdd5d969772b9f0be21
+35761b528e6c9461939ae764bbf38d3c42da0a78e316455c4638547dbcf8a6346c863e2ca5954d73edb7f8c4b499290e7e55
+8635c62d9d453264664644a7e2cb0b67f1aca8ad10e5ae6cd0d1c5e3d6719c7e89e2788a8c546ce1b2cec8a3812846be1908
+9670faac9470d572c197e3c43dcf87d76421814a8be1d09472782e3ca18fc35d324e48cf5baf8752a425ba3fe60cb644e449
+8d9bf38f2f38b614dbe21611b0959e2d9f9b27f0d95949590f92e5c420717ad5a63f88d14a43c584a3f6d288b1ec1e3f42ca
+ff005e16ba33914a8ca33c27b541f6ef4abedc6d5d2f266ba784c3fc52974e33f499648b24396c6f955231aed15e4f88646c
+8dfa27944f2364aef8d6545243e3ae7950eaaad875cabdb961bfc695b2149e8c965f25d584db32d78aa4a252f4dd4a476f4e
+d5a1fe46745ca5c3d76717365d38edfe3b2d6592366cd91b34eab0a6df15de3c82dcbd11cadb776fe35b2865443e3be72fca
+36ae9c86ba6cc328fc64bddd91d26459ddb6e87f9b8751b32ead108ff928c8e875dfb3d964516ae95992ff002569f6f3dfe6
+ff00afeed2c1f26c4ca6642cd10bf47dc1659d4d4ba4fb8e6cd953282a21fc39f1d597c7a6fc0f2572d0ededc5b791295b0a
+b225935cedc3b7fc793627177c233a3a6fb575634e37f529ccc99976e4531331eed7fd4b913263f06c4c84f42b87790b1b22
+b65ab4a5769f50c66ca998e5443f8367128eadbb7dcc69f6e50b0bb22322de25055e6cddc578f2aace1dc7254bcbe32bb4eb
+b322dc2c9d3b7262e10caedb77752df5e55de2ff00153ba5d53fd161622448623aceb2b8f5155647c17b3221e7ab9366ca7d
+d0548aff00873719e4d5969c2562ff000e5e57dbd519cae83d6ee8f52853d4edc751bb1a0d41a709cbb5126ff2bafdc3127b
+8e2c377e6a71959913b09cb67fc96a2c89280d799a43f039157978f0d94e3f8ec97545b50a627b3f6d14fba3d52887c5fc3a
+b47d415ed421dec2955f7589e6976e75543a73aac9709ce275d7312ae23a1d8644d622ab8bbcb7878ef26ca317ed4c05a9e7
+addeec4ceaf29889c7cca24e24a08922c474eca2afcb0e82babf1ec79b71ba8c8c7d10657e9ae5518e54424751d4391d4873
+3a8ea3ac761c4e3ddc4e153eb8e2c7b664ca3df780b32aff00c6b70b221c52d738f10c4eccf8961461667dcadb787cb895d5
+e1578f5d68b3323646a87671acbba9f7366c8795088e04a04e925512879b6042af38b46de3d5a5557b5d925599749490468e
+8211d153d15b2333b8759d6759dd3b8774769dc253f15a78995996a50aa4f3e7d9d465a93af1b72eced42844f1f6a508d11c
+683de445575f0bff00ecce76f5473adec909102b4422746c7493a4950594165246ad3c4879abdd228ec95665c4a515a2313a
+7956425a3acee0ed3b83b47668771de3be770ee19f73aa75d91b162c7a72ebba3ab20b554a515d36dcab8c8958e33b1391d3
+f6e67ce46054b1eabad9556672ea9422568ad1088a02ac9564aa27496543afcd1e0a594902c2f5b292a2237ca32d0a62b077
+1df259077b63bc770ee3be2b8571c41ed635df6e7acac0c7bacaee82a95b4a93c573a68aed9c95b649454958afafa6ab1f6a
+7d4ebc6845d8713be3415c76aa895c48a231121d63acb205d12d2bb0a26533f15c8b245a505647d127a3a8eb3ba3b4ee0ec1
+d8770ee0e6750a456667f571dd51bdf769e2d72714ae54a86d26a30abadd93575d4f4ca19d7cba6db1db933caeec31d74c3e
+aa5d587f4f7148db155688448210b93265e5ac7669e3dc63d846c1cc99522b4450c9f3636366f931b362910f25d955e1d78d
+c5accfe230d1910e87f7728cf16fde2d55ea565aab9fdc754fb718e3ca6b1e9cfe230efa764658d522c876e1c668ef615537
+5cb817d43198978891626750d9748c8916cc9cfcd1669d37155c2b764ac20b44393f4cd726498f937c9f29c940b78dd38f1c
+bcdb332ce0ef59f57bc9afae2e3b31b29e3cebe291b23919e9d98d95db3bf1859999dd456a4e715d66357db8db63eae21e31
+19b3847d556e0c707ea2c2cd3ab6750e63b0bac2f96cbd8e5b7494bf35c88cc9584693b7a3c8f7cb435b1f8248d72e91c0ba
+eae8593c6922cc99df27cb8578cea7d35fe3ba1ab235f8fb5eb94316511772b8c1cdcba642a746163f53da4496df1db3b584
+f9fef87f1fcbe1e60fd5d8f9042f8db1b27a2cb0b1ecb21b3b1e6aacae1a2b364a5a71a8759389234219343e5a3232e9c58e
+671e94c9db2b18973e1cf5c431bf2ad6f7743a8ae5d32ae0d10a36a54a4d636c9d6a092ee98ff8c5e85ebeabbb54be7ae499
+87c572309e27d50ac2a9d7951748f1cfb7238da21411a3c7609d1e544e82caf64a91c0d0d78921c4c8c9a31a39bf504a4596
+cad7c92f2f9e3cba32703f22fad8bfabad4a50aa7594dd2df7a03bdcc95529ba2b7a9e88454cb17e5f555fdccd7f0df9e5bd
+18f9b663cb0beab3133f1334fb416311a7cf60540f1f624748e25889a15666713c5c359bf54754aee2f937139b9b35cd7343
+fc5f0997769947c28b2da6525458d11c8fc7bfb72523b5b3ab51942447c9912e9af89dddfce6be0fc3f8262934627d479b86
+70dfad6ab5e25d466255f8ed0e914cea365f3856b88fd53898866fd4b97964a6e6f96be09791f2d92f30fa4b88a438f5c232
+e99f61b874f4c9c4af5bee7985364ced46a8d9f915d5e38ff145858cdbb2435c90ff0087138864614b84ff00f204a070fe37
+85c4d32361de38e7d471e1ab88f1cc9e22d8be3a35c94fa79324c43fe98f6ca99fd3dc621c5b1f3a3db9e0cfaa131d55b153
+02be881096cc8b144aa7dd9717e2d570ba389710b388e447c1ece91ad098fc25c97cb7ca9be78f3e09f5ef6eaebd16e4f66b
+cdc979791fbfe17e486e27b1f2f718af1859b6f0fbf87fd434713af066e3392dab20e2fae457ed4d461933ee4b88fd51470f
+8e5665b9b77ffa7392f0de9a81ae5ebf87d0ac38f6576b04ff00ae4b92e4f93346888c42feb1f1cbca385fd4b7e03c3facf8
+7dea1c4b07264eec725c5b06833feb5c4aa3c43ea1cace3df28f99fc346f46f92468d0be2bfbb239071ecbef5a6bf25f3978
+51f5f14bc43927cb46cdbe6972652bcebe1a19ae7be4b97b35ca033ee3a55d6776d25ed72d1ae4d1a25ea3eb9687e85fd61c
+b7b11b3c72da3ab47b3fa926546fe1bd8c91fb3c0b97be73f118ad4599577f8f94979d7c5be70f8b21ea3efdf25ef9fef932
+4cabd0d7267ed1bdb4311a172df2b3c9a1964b6c44c5bf8be5fb5fdb9b190feb110cfdc797b3d7c190f96f484235cbd7c1f9
+b1bd0bcfc25fd13f86be1ff5cd8fdd7ebfefe08fdfc3fe972dfc2c109734cdfc2bf364973d727fd108f5cfdf362e6c7ee1ea
+7fecf935c9f282dcfe0d913db888dfc366c6cabd6c6f92e4bd445fc107cd8cac9ffb37cff51f833f54fbe4f9cbfaa35fc137
+e1788b1217381ea51f9e85e1f2632b2cfeff000d79e5ae522a5f8fc3db97b172d72fdf29781f97262e5fffc4002911000202
+0104010401040300000000000000010211031012202131041330324122234051426062ffda0008010301013f01fe33d1eabe
+1bd16ab8be4be1b2c4fe063d5ad173bd6b54ec5c58f8342e35a28b64701ec1ec12c547b6c6a88f6b8b1fc7e4c18e95886cbe
+cebf238a33e3eac83ef8318f83e71ed98fc72c9e0fcf0631f245f087931f82e8932c5213323e87e793d6f55c61f623928f7b
+fb1352368e4a27ba6fddd13fb70bd1fc5e9a3bf2244e1b735118d128e6be849ad1c5cbc108655f6251fc9b2f3247a954d71b
+f8bd3cfdbc8999e3fb96638da28a45145138f4423796cf532b9517a33717f1c9ee8a662faebdee1792bfa27f531f53b32bb9
+bd64f9ae58e69c12233da87ea2df45b1659781647117a868f7379b945bb1bb77a34343e35ce2e996990c685b97e073ff0093
+6ca5fe24e1463fe8cb2b9f063456a91b4a287c6327b6998b2598f2ede99ef2259afc19a7b453a8d2f24d6d9509f27a2e3451
+45108ee850ae12ec8cad1b228975e0c8dca461877b999fee2d1e886c7a474bd2cbd5b3d3bfd265c7646e0fb1e644b2df4886
+3fcb22a91ea576275e4bd1f04265f1dd4377a7a6f04bb4559eda3dba231247a97faf4b37eaf9df1f4cff001a577a793c0d99
+5dc9be37c1c4ba2f9c27b1d8a69ab5c73e6dab68fe17e3e286470f063cf07e4dc87960bcb32fa9bea05dfc53975fc97fe97f
+ffc4002711000202010304010501010000000000000001021110122021033031415104132232402360ffda0008010201013f
+01c3cbfe15b5f79ed42d963dd456349a471ec2dabb09595459658d0d56e42ee781f50fb87dc14cd6791f0f165e222eda3ab3
+e4b1618a4ce9cbd135c0f2842edfa262cbc43c9eb0f2bb8fc1312b12286868879178c5656cadb597e0d16681f06b12b341a6
+88f8cb1085daeaba8f05fe03958bedd7248f42af649f4fd0a5e84ffcc861e109e1f63a8ae247f5a1958ac388917f85115b16
+2fb4d5363f25e2d562fe4be47caa1719aeef5234ec6ad91e9d634fb287d3b1c7490e57f0c95a2a99635f07224fd97cf04c84
+6a3be8a1b2cb16e9456a25111a9fc0f921134dbe48f2ac6b6562387b2cb3516593753b3f6451650b847525c69474bf41e522
+8484b12c24515b228eb2a9109d1c3f0691449cfe0be4fa77c128fc15ce16d7134edd22558fa8f222e8d6cd4d8d88fa75f8e2
+ac70f82ab0b7d15b3ea17b2f6a3a6b4c56da2845099456f9c75aa1c5c5d32cbc559d1e8df3d9b23e7b53e9a993e8491f6d8b
+a52643e9ebf63c76a11e6ffa52ff008bffc40039100001030204030605030303050000000001000211032112314151102261
+041330405071202332428152629182a1b114707292b2c1d1f0ffda0008010100063f02ff007823ea72388f37e96ac119ba07
+a69a954c0d912669d01a3732bbbecdd9c346ee2897d4206cd58586c839ae21c0cca68aed0ed9c33430f34eca5be9124c009d
+dd37be7ff65df768719fb59a2e6e63a3428d75500596a10c5ca742835e2172998419da018fd683d87134ede8cea8f7616858
+29f253d06ebe61151e34d0286884437fa9c8bc8ff88448584e9aa201b8d0a8cbf69532429a66fb2185c4d3d6994dab4f2778
+63cd7fa7a67e5b0e9aa3abd46a5490a6149ba7374014eeba8080398c8a8d974589b0dabb6eb01bd29bb4e88556647d0c53a6
+79ea5a5632713d6370b669b01582e6d542ea808c964bd90b2821744dac3323993a94db3f427d42630aef29628022eae2dba0
+d02071cbe2ca518e152938c0cc20e69800e498f301da8f413de3b0ce41b995104a1ba6a1a7c6789b4ac41b7504a75271fa72
+9f047982d2ee4a7a293fc21e1c70727c0b854e3dbd07b413bd9728fca6f18f8eeb345394fda6c533a3bd07b40d9cbff28709
+f86dc73e0e53aa20263dba19423d03b45ed9f01e15d593baa25119754e839267b7a03b670502f08203105659fc79acc225a4
+221104147626133dbd01d06708843752d12e50664eaacffe17313c24e7c0a21aa0b8a8871f65a844a04eab10c823ade531d1
+16f3f035cd4fe613aa3b54d1165ce04ecb0d2a009d94b2953fab0c37345af185e345dd65c0dd3b0a7b9ac90dcd460e6172d6
+a1ff006bc42fa60ea88d15d777d510ec80f3e02cadaaca1688973c80874eaaed88339ae625df940b459baa0a3750fb7445a2
+403bac3f6a00913d1728247bdd0184808a3570df229dff001f04796947f9e01e1b9a139f4562efc842e4a2e795015b3e175c
+a642bb5670b25645563d513d23c6cfc89e8aa0cac88438e5216682c942827e22dc93da734c6f9f2119d442d9150a7861c826
+dd4acd3a547c12135d9a81f72036f4078fca1a98410d784fda8c9408782842bd9197427169b64bf6ab708d544e1287b23e80
+0ee17484d6f0825611011812d58c1f60b03dc896cb8aef6abc93a35530d9f650544d972943fc2be851d8a27c79f2303ea192
+0d362330a954d8a695888cf2585a7ddc1ab951916d16c516e88370f2a69698f740ff00f1431186fda87777e8519175d541e5
+f42a6fea9cd06e2e84895118ed17d14d53848534463255e9191d14bdb2572041ada2f945d59a606e80a345ee6f5425a0039a
+e63221389ba6847d09e0669cd28b5c8d4e966ac356ff00842a7667441983914e2eecb20888c4a2ad3733dc2c34daea8766b5
+07b7b386b22e09bac55dd224c306416064058a48de106b464aff0051559ee33832f44184d8a0fa772a4e8e466ea08e60b17f
+85d386eba95cc73d9137266eaa6ba2c1ac2ee86a64f913e4da42d1c7650e76164e9aa9323a2c4322b1490843d622fe8aa30b
+b0a6cdfdb541f21ad21171389b9a67ee09ce0ef64d7467e88c424484d2d266f123fba92c07a957e603345d7000d55a651c23
+0b7aae6cbae8b31cb902a39883ba752738be9bed19a88be1c32b1672998b531e88d5d426b8fb2bcc0b0057dceb49e8a0b67d
+d498276581d6728c248073d130e001dd13985cec7fa4263e208ce4668521737944ec2c83b672142a7d5a1f42c6f2b6668385
+ac0aa4f37c36014ce6519f64037341f30510dd2e54ea8b583118cd074e2b6aa625c500ab0e8ac6136876837d1eade7a5c614
+379cac4ffe1338c14d83f2c2a7137373a84c70b99cf70bae284e71389db2c209308389fe95757cca80aa9fdbc453abf35884
+3f03ff004b958f9ae7700a290fcae63c588709852bff004ac4ca89fcac4264e6a211588e43840d556f68f86cfef19fa4a02a
+fca77552c38874f2d2f77e11144611ba97124fc347dd42be63843871c95c4708fb78124d94911b20cdfe3f96f81b28ed0d8e
+a16263811e489a8f03a2c344611ba9712e3f1d2775e122eee184d97eb08cfd2b12e56972c553f80b60af9298e5e0d67e91e0
+cd3796a0ded0c9fdc1725513b1f1257cca82760a283606e55ea9fc2b99f0414d7354e45176683a3f8e1ccacd68e17c942e6b
+0527244c68aa1f0e458a11531376720ded54fbbfdc162a351b5074f8f13dc1a3aa8a7f35dd1101dddb760a4993e215dc3cdf
+4e10a59fc2e66c2b10af9f0c96eee129f39e4d08b8e67c6c546aba99e8833b63310fd6d5f22bb5c7f4ebf07774f9ab2f98fb
+6c3c283f094d7b4c10ae62ab730b18e1bfbafa23db87d3fcf0cd7445cf3cda0dd6379fc7910fa6e2d70d42eefb734bc8c9ed
+e0e7ec13ea1399f13a7c0780ab49d85c160a914eb7f95854cace15b84e6b6469d1f9b5ff00b046a5579738fc5657bf8ce137
+75bc89e36403c77ccd8a02a175077ee0a59da691fea53df53ffa91c5da698fea51466b3bf8088c5ddb0fdadf2eda7b7a7cf0
+24a73b7e03ca65c33f140f1237e23c81f267c103e21e40fa91f251e13bcb1f244f853eb27d287c1fffc40027100003000203
+0100020202030101000000000111213110415161718191a120b1c1d1e1f0f1ffda0008010100013f21948f96a14d1c50489c
+51d384159231109c3a37154b0835c128242c43e20b9e0c10701e10993118944c6e0c62d108683545c1ab5c9a1a33688a454c
+7c646514420f02b921b20d13917898421804c18db1cccc2414e23e2ea194d08f027c2e8c4462546066c30f872216246a1484
+27104421392437425e083ae041a6484e2dc2126f8a8569986a2132247c3a89a1303c46875c0b21f02082e51448d6243b2109
+c2099b0c242fdcd8ee1218443e250ccb890ee363132641ae2264780b58b8706a170f4d0cfc0d192311c1921e1c332102d86b
+1084cf091298320f9a62107471b9b13c2f92d2fc8fd55fb317df0738a78963b649edf043933e250d159c6f0b95d47c2345cc
+dc260d061f12cf8361643512e138427621a1d0b82816496335d98b60ff00d5966842cd8c6fb7d71333813906d6079213785f
+b2ec66b5f01e72e87a14d82c6ccbc35e3380997c3a2c0b20fa8661048434314f89e0682f8e2524e0c088484e0b033d0ac789
+289090eead98db3c7a136e7fecc941a308854d4d235927fa8b634bfe236a9d97e09844fe318c9bde9cc1268d9bd885b1b4b9
+abe8ad2854c2a0b9133c722bc2d49314ae10984605e8d2731e8d4d5990c34b05919441abfc2a77c644a70ef286db2d8df6ac
+4e1fe65625b57470f0cd837a32fe23b8120b3a64ea36a5d6f8d9fd98510afd6debfd15a447c7d0c986aadf7e997719381e35
+559e08299848145a142f07429c1a8c021a8c5c328c25a218328f332230a17826610c8824421303a5b6dc9e8b6d7b1b8e2d7a
+17c6388419c8d3d95476d667821d59b904d25a5b4681660555fe40a7fa01dd6926444da7cfe0ae3ff8c8f06e4f3c9e26621f
+0a416f3a2e8e86a15b9e100981e8d59dc99868c2211e389219a1aa4e490c9c74666f9427839679dffb1c261de5e8dad3b6c8
+3a2aabd36acfa16e17c1c228fb86b2bb7869adaefd1778fc2197293f83cf4f455aed69d2304f5966f5c27ff03d0a4e167228
+4331891d4d05345084821a32ccc2c782ae928733106aae0d4ff008b29a6896b179d80ad1fd82c7e5f61709381387d7c26622
+14e82e06452b8a59aac5cea4d1bb619dfe41ac292f0617b5368acfd821cddfe486858e49c04d9e88a701a8dd1d47c193e2d4
+342831a32715663c3712e1ac19153612189e8de2d907c5678c0c9787558cec88d73f9155ad13d6be089aa44858432b119ebd
+260dd68456d5cfc1541c1ed09558a376a3ba36da9837460f8a6fb2cf812103f0b112a1310f0591d8d866c77c0ab9a5c94138
+bc7504926724ee978144fae123e3d0c51b8911bffe653262e11142b5935e6c6ac7b2c14ba21fde0b4e4c8d320c3ace4bd443
+4a14c2605c898e4e2341485248c98906b8138659942eb838f8e6604d7ec51b23ae1dd79e8ed49ad6910765bf035fe6ac74be
+fa1661efe96c1fb109389899bfd092ca1e50f7e78516307831f08b32a8ad7430096f64d676ff00b8cc3556914691d53022d4
+41a9b09025475344669189b160c85b4d218763c9043e4535706b04e20864a265f4ed0edfa49a99c891b5919ec256ff00429e
+dc1b1e863dac197d6665419925a2c086c8c58d09fc5e1557f21a312ebe0a53172f94767a34271bcbc19510d9118492e0a286
+18d82ca2d0d5132219893fc28310b82429b525ddc7f23f42cc9b1db65a8f783b5a16d288efec4a248d2237fa5b66f1fc05af
+7170b591063547f2d6231b7b05fecc9a94c4c11a3e23186e050cea361707c8858286f341e8f8613d16b246bc244ff0264687
+b62782a4b98c5d3dd154f442049d3232810d269910bb1ae0656746eac6b9ca326a3c8ba6ec39a27498b7cab130f1f48cc75a
+8825e46b996114a33199487738b31806c7303306671e594beccc6a3022444e2097130620d3c1522ec42b9d98f45e0088dde7
+e8ae72f1154a85dc4fe6c72983218849b15ed4ba655fc01a60d461ff000efb4541469cb5e47a964222b2548735b4a2f4aa4b
+181a0e60e9806a8662ab656178aff8657813462791b319a29ba1b2844e0b108a7f61ac7f82d592dc86484573936d8e7b48b8
+68b5a96ea996c6be4a23ea49a0fe888db99d1afd160a8fd2a70db4335c4ca6434de770645d4acccce910154bdd190d5d547f
+8636351e11f4cf6b66a3aa5b5b1ba72ab02ac1bc1e652b314410c43ee41a300c0e41636a2c9a2f0c66e85348981190970981
+041ee161121e1a7a68f213a2932f1a687ec389f08f2a9aa8c205048250eb61f6c60c1e18c53f067975d0cd149205b4a23ce3
+35e74db1699f018d7d2c050f57fd9e6daca3ab140b626c31132188da662d40f49c2c43298653b02c6c2978504d2304b485e8
+490b4317a3d89be1cdafd8b34ac88341b59792545c1445c13dec3a2eba0893fe38daa78880322a68cb236e567d12528bdfea
+2906d646fb426361f825ff00427223a254f4323c25b657326bfc7170860d927c39c672d667fa25f2493238c1b1294a218596
+f87b2a2a1eb42686887c23ef67422f0d7164b62e6fc5952cc71198994a225da6dec5acbc5e86ada24947978248b68cd4dcbe
+0cfd1ee21907947515fd33a28594d9d8b3bb62be90ccd5979e16cc7a6cc578bc8c4903b0cbed944bb18d619eec8ddc48363d
+8ca3af37a0b3c4e170b04fa0a18430c71bab26d2469948e2251f160e926ac457fa4655e94625ac1b3219e60fbb6ca3bf9179
+9b6bbf829f0f054ef4d92e654586f626351da262b2ea8ff0a0e16c3e4ca945ae990cc31247e31e8c0f0c319c1a177c51d418
+cc3d460d0f609ff837ca12cbd82d5bc8632428cce9e2b2db63a535fec45349fa2453769e8c83d504a0925976c7b33fb06cac
+b7642181d218e58fd69acb277d20b13d3325048c6a586fc3dce26f4f9115d8f9b186a38864293436518890972f65ac6f3c2a
+3a816fd41fd1ef25d5ec713a4b79c885192ce7486bf9837b10a5ba5883379345011620af74b912863d2ea8686258d3174aa6
+f7b335f904ece6aa3acd0da13f00b9e6835962466f1623262e0610fc8608888606329054375190706611a8591a2e37c3c0f4
+51b2946ccd42bdcd4c31a4d3851c974d5d09f36f4e415a5b4d4fe809ca5e3296cd424d2e5974961cbde04df5785ba6443cd1
+e84ed2cb68ca1e7b57011f463a1e960ef60a20786f6768dd261636696b8254a0d94c02041ce7606c162e08f4627831712728
+c90c48de70c782980cbc3087f50c55e4138f74ee343715d94a4215d144d45fa3a58aa0f5cdb2dc2bd63f030779b6964a6c9c
+6209e3ede90591dda2486bea631b2d0a9ab5833fabb6652eeb1a3278bdf062371cc4e980484e4c7c0e1449b44f52cc4f0659
+51780d0b93a1a6c510910210f889e2f0c19077dd912356d488a9eeaafe45351b45f9884161ac60f1a45ba866a4a0d3330a9e
+a3ebe55a3fd8b16dc3430b884a7be8ad84cb70aa5b1889302e055d3e89ab44a210c974e899b2f62ced2832122eb432b7c731
+0e8a052846b20092585d0b984646242b18b0c43be98d19767e43cf63fb1a7a3c9e449e88833475d32b864890d4b4a7f81a52
+92428918849e9aec84a24782971fc04af5fe825663f42df868bd2a147e221b4f5ac8a7b4b43757e86be4dc969647be7084fd
+63afd67d1ac4a6332082ccc1a296894f5c5b94212192089424108c0330e634d0581a3423462e2899e68fbb1a30ecfcc5e999
+e9990c0b2d4119652adbbc647318b22c1fe5f84630c3692a97ff007a3b4b4ecb99644bd08af724a607936adef86c6d28715d
+3104a17e5fc0786866f287a0b5376fcf5087d562bdbeccc76637bf476014dbff001c7f31e2f467d1f216ab21430cb86670d4
+d1933668841b0603b1227a7c2b5d8d51f71db653b29a647b14bd97ecb3289fa21b207845d0a22d05401ed5bfe36222f317fa
+3cb12c237f8271e95b8855ec32e384d68936c840df0d0cbf4531e37e17f2362f58307f91214844f0be999f8a19abc533f0ca
+acfe0ca445e0d253051f161166c21394554285d1d23dc0dc5907ae12e366e7e65599363fbe15ecb1c3685bed4adfc850f859
+a7d9decb315fe052aa8cda14b89741c5886216be418bd4d8baa3c6125208aae162f4297228dd5bf1e48548396625e8a155eb
+7b32c4c41c836a63c189b7b369716a1485c4c1f0c9c9919d9969934d663518cdb63d547c2497a62138518cd180fe71d0d8d0
+c06c211f1181351617a41bd2c1626c735662a636c69fc3f9632876ed129b652361cc1f7f0b2691aa9b1bda53afec8a1d66eb
+96cd734ae71303553e6eb4fa1a8f02d061daf491896fe0420ea8a2637a8c2268c16d1e49e9a2d6080883ccaa2349d1aaf15a
+81b16464d8cc19d42fe0dd09e07a32361a1a706dc66196c826813e8c158f439371d745c7122f86b35ba2702089ec6172551c
+b0766b8728d7a2228d26f6cfdfff00048b99b5e852a58d1bd7e06034b287d99d0e43588a97634e8890b4bb666c27523ca154
+346abca2296cde01264869f6858f02915a4ccdbc4e237b0c193630f88a58444e07b10905e03cc6855d1906c700b991e8746d
+7fb32133f6265e6684cf855d0fa2be03643550c64af5e846127b715b187d73544d5d96d64ed2b1ab920a5bff00642ecec534
+be5c21a3549c7e8e927fa2494fd3422eb7b61a183784715c3d015a946f0782268874252311b0a26068ac63b64535f1b3f2ea
+3633fd298c8219d96bd604a9bf913c47657b68dca5e8d2a6bf0c4adccceb446452a6f0b4233d1990d7c9a4d45d0fa16c3bac
+869f075bcbe851f0f0a222523fb5f43a564aa5af18f7d14e879e89343ae8f00c544d0eba2683d327d0a1f129c2e4a7862d7f
+511b7de191f1608b84b27c314468d4bd9f0a6909b4c88580c631afc6c9c789d316f349fd592d4df642a4d770c5a4983a61b0
+cbfa35bf4fc94ad4e8806a8f83df1d0a9d72b00ace1f19240d50b35dd18d1e763ba44f413c461d0be862e17e168e0c5f942b
+2e26333722f302b9eff590420d0b17d1eb85ac6f84e967d6d2d134ea5c08a47e6840bf618b42b08644947a76a35d0992b7fd
+853463a287fa3d8b5fa08d3c4b6631dbb98622e789c19812a638919d21da62a47abe853a7f51f95e1a2c65a448c6644e86b4
+5f6c3d6efeb0d02d7d699db6566c5c74f8b50caa259178100d303677fe8b1d19fd4ee4cc16efa0ddc9aff50fd41f928ce9a0
+aa3fb4c9331f58d1bd02b7b918999c30d6fe866d48ac77b21c9689d2f9c6442782ae3d5e158629e8eedfe041fb138863c2ab
+04d74fe89674fe219b130412a418f21b13031ba3d1e4c3235fe0c8406a062a68444a46577f4ce0af64c6bfa666f319f41caa
+9f43ef1198a776189e7c48bede1e8fcdf8212414c5bc861dc78f08a1207051c0eacdc1be63e88a6645831c77e0b013345046
+421e06219fd8bd05be78732f79e21ec258e109516c6cd17031741af3223cdf04f9159eff00b02d358e9b8bf01cdb0aec4cd9
+7e0c1d51fa7922f6648759fcb1f18f40957429d4ac55fd8cf6bcdd0b41146ca60a98ec9fd2d97a199b27e47e8df151306d68
+fd8c4c53b2581746d8484a8869f05867a365742c4c90d1412890684ad3e0f22adc1933476e7f93f37902fe4c69de2521ff00
+43ff006772bd4b1997ee4bfb19fc2e0ff62a2998c445463750fb762c9786ca0c21b1fa18b46f435f50dcfa900d66c4386122
+e344a444f387d0378acc743d0f63d0de4cd635509e7f07a618d3bc106cfc15fa3183ab03e3fe0a38d04862cf0cb6619e86d5
+1b82f42ad19221069e8f08eff5c5523087b1ec27c24e3230a259e0d84ac8a87c27ca7b1fa8dbe1a6c8ae98e1645af06d483a
+2d123613667ff02f89c1a8b086879548d66fe840d9e24e123559a70b0246657e47a094708c5859624992e04c71d0b0f828f2
+344d7d36c99a3de06bf66c6f3fb850f03b17c1a62e1de4a994d9d4243383fd102a12bd190fd0d9b0a2a210486970acbfc813
+ac0e62fc21b09530b4263170c4c8fc183709b42f5989ba11d9835fa64f850c264acb3c0db4534666090c94791e8b17a64b16
+14304260c3a12b8240a22234b03c574b89e83d95161ddc5e8b4258361a5fbe74bfc70a33a3432e03717f4d0f309913498c40
+daa34877635ffe9b448c508796c6c677a1936bf6132596490ad8c78ec6cc8e10d89612fa2d70a84b24b61f025435a6b8d0f2
+308f4bdf864cd7d1be4f9881b5387b1a85a2ce0908d8f4b02424e70f853b1afea0c058f8db9e8efc141e183322998bf6630c
+f4461df198ecb8ca5c0cd8e526ce9a19b1ec8602e68d83163413d171f46fb0ff0007b1a2e461b682567cec31c434c7b12442
+a6270fa25836cf0f87b833c449f461eb927783c03436878e8781312cf0b2218be8edab42ab91e9ac423b22cf626d0582f4cd
+344f4d193161468d10f154ba33d196c6b383242c6841ec4c691a4218464cfd9fffda000c03010002000300000010dc0de0af
+5c5f22ed4fa13c81a9ece39eea56dca0ed9eff0080c992be4f27f447d39cfab4dcf2189ce5bc9f2917f3f99874a056eca311
+b6a1f6f6f60db86c5faf983929f03945daeca53038502e20c754879bbad390d925787b3241527a1587f5e21ef208efe8f208
+f002bf8c4bdd76dfe5f8344be76ff4227a5c60d7b6edd1d24acf0c9e0b5decb89b86500d0e86a25dd4cc29ad8933396321ad
+6103c17a0640ac60565ceb03cc69784f6585401e42bc9547b1852479614516a1820a78b4115efcc08f20540098eb61ea3b47
+56a687d4b4229586d26bc913b78303d153c1709aba4adc0bbf654dd67306c3805f22ff00e9a6ca077dff007768206d46d914
+28f6256712c361fc80ff00afce48073270c92e0613ebb74c36eea184199a8a27d43feda03f023b26c3013a3285233129b3e6
+9ff27afeb661deca06b3937d10b6dae423087297280314da5a9701c2bfc42c3a4ba4148ab5bacfb13bec9f50e242e55a5d26
+c764f6acf4619203d4d0d603ca15e0bcea317a981f2c27f63aed14b16f0357a2265b249575843312efff0061da3bb0b0c6d5
+4d009a0127e30d0f74ce994514171141cf3b6bd205d587eaa71bde5e89aaf43ce7763a546b69624c27f836ff00c101b56197
+167900e1f367d8cf76ec726cf96af651e357116b7bffc4001f11010101000301010101010100000000000100111021314120
+517161c1ffda0008010301013f10988f38ea5c8e765cb4638fb1ce4cc393c7abe5fef19b665b2f08e31c88f39782f5ce4f03
+c9962625cb5b1f6cc7bddb11c77c3f97037f2ead2d6dcf662ac1b6ec853ce50e3d9fca9b61c0b2c67fe5a913d99c264f218c
+b9d664b3e4ee5d9040d993c3b59c3e4ac30b6cb6db2ea2e87b10360ba4c4f49c6841a0586220c381d70e9659ddecb61c87f0
+c4c18f40b3acbafb1db77b6091ee379d6efd86780bddbc6ff27b8e51cf65d6dcbc6582ec817a8c30374dabbed6f56c3b3dc9
+126d9d5bc2ce3791d207961704e48f9c61af0bb344310589ecdb93b96f1f923f02a5a13d01bb2bcf224df6441629fb9a5625
+e34ffa18dc7d3865b644b96fe0e5896f2c81fa5dc4f6c192b105d8d1ed8452fe4b13f8e0baf0e9c9e48e5851d232e18270ed
+9c735fb21d7cb3d2cfb06cee2b65c321d12c30ecb936fe0dbc331ec81f7e499788476c5a92ddbe440024ac7fe48cbec9c1b1
+060e138fea0b3879cb6426f8923afb79eaee7b976f487cc83a46f9f21b6585d91a9338d3866c433c936cb2cbf9c7cb43bec3
+d49f6d9824219b7f4248ea29666c1b00fc7870d922c664f30342616f90806c049fe226597f97473f9120f65f9b2c7896c3ac
+b49493b96f562377ad909e5b2d89f5201e64710d9e0700b1a807b271ef832e4cbbb1bccf76f28e849eb87dff00d89a41f70e
+7903b65bbb7f16b8fe4ec2f63e19c7c9b5f27fedf2c8eec94262ecfb0f1dcc4d7671d23482666ea5fc383c0a53ecbfcbbf78
+10baf65b6dfedef3b93198179306f640ad884b9060f65ac911f84d933d9825bdb78dfc671d77881c58c3f7a4647fea252d5d
+bdef8eed39de76c704defe3b989859e0c9ebae0339eff1d9bafd61c3fc8eb836de736ce72f79dce3ce3a9ebc8e0c278dfc6f
+1b6fe3cfc3bb3dfeb382c8b339ce1fde05ffc4001d110101010003010101010000000000000001001110213141516120ffda
+0008010201013f1079366da853a8eec9e4278f678dce47be67916610c96ec9e07862395835e1e71e71eb781e5e5bf6352e1c
+9ede3a63eb8042f91fa98f2c8f25de76de2793fdbdb6c4fbc3c03036752404458dcb0c09dde49bde72f3c776fbb0c3c36705
+91af5287be3c40d89fb0210ff23d12e488837e2e965fc8e73822ebc87db4c5a5bb4ec93c84f73ae9bd85de5d8ebbbb3cdb3e
+4449d719671993d6a6eedeb63e49d5887b9f49eea7c8644753ee224e03a991b1c8b3593a9c3dec91cf6df93ca31410f1276c
+ea4c8671d1793e463b92cdbe5fc8a12fe5d7339ec13b2d5d32c41eb38e93f767ce7f89cb48ff002d8410123b0d6e459b97d0
+ee07c7a8ef1669ab2feef58ba7f24a77c872fddd11d92cfb7c8e121838d627d95bd8fd59b0b273724d9c670ff4d916659b20
+308ea15bb6d964c771d96596099e4d3d11a1797ecf7e5d7a8062c61c4bbd5991a63ab6587f7864bc883945c7b26441ee7033
+64ecc247d8912490bceb8f91ef19166c3969692f073a042c2d2f7e4bfd13fc5fc02c47eac09123778cfb0f02608587b77872
+1f661b79ec0b2cc92797c23577d49b3d9f0583e06770326991c0365e4b5888c7bc71c4fd704eba6eab093634ec08c041da34
+bec1027727e7060490ceacbae070c93259575bc8bba7cba76683200d6c4c8eb122c99268ed1d4b80d8dc989b0419ca6c6fd8
+7c590c17a95e2fef34c4bad935facc8f47085d321970cbb2f7c02c7ea01c7ce1b084d724eadc25deeeee58aff2de91de3ac2
+58fdc105e71f3835738840de211f634fe5b77e47467fb1cf23f725016673e71f6f79f4ad0c349fc663a2c8300187f838eaea
+cf9c7b1f38f0ff0005967f8cff001e71b6c7b647edb79645ecf071e721bc1273f6f784e36fe71e77c3f9c7977911d5b311c7
+bcbfe1e0b3edfd93ab7fc0fc9f783d9323fc06c97b65916c0de3c64bc7ffc400261001000202020202020301010100000000
+0100112131415161718191a1b110c1d1e1f0f1ffda0008010100013f100a8626a8818cc0be21b47985451a965a68c710c4a3
+2cd641af4473e607b62ca73e20be679952e4b6f9910155503c34cd199623ed984ea1ac472f997b8267e254afd4cf2e2b3887
+7d3134bf30d39ea3b7d90fbfb856d19830ee5da5fa884950337085aa57daf518550b0bb86ecca50c789a0cf32c3a2c83de26
+c19e1550315a0980dcc42a585a350defcc11811996749704c6b26e0065bf1fc43d5dc035880c080c455966b11cb2d78951cf
+dc078836f9991c5c0d57112f1705d2398688b40cf98aad6a235b9ef3ba96ad95009472b8d78cc50b66208e64c506b3ccb6af
+8404a2fc40289121c4bdee15ab6ca02234c06e399c90ff008308142256a0abcff001c7f0abc10263965e6f531953172c36b3
+995b4d9cc4dee34c854cab7920ab48c2f53ec8ecd41d3f504d513196510128943a9689c4cc252f99637babc7f0b9735a40b1
+286ff1005710e30f988542c799596b31ba199879623e92a58a9627dc011ad4a0b0a65eb3881666e6aafd45c1c4a044a86206
+0712b6edea1855428fb8f289bb883544423119e0f882d9aa8777ca151a88b6dee74e276c15b70071640a5d540b5221d41462
+5b286572f9959d1e25363984fb20abb9ff0004ccaeb528d1f32d05cb8a753047105b2f1319d5ff001095e12c0888ba4e6a00
+e344c11598810f98f96d61b1fa97500f70a01b630cfd4001ccaa2a5c51d1077bf52e0d1154e09cd6e60b4f510287dd408547
+e91061825b8cc485a57888cd4502730c82b30aae098822e4ea2bc1ec70f22741155ed6a9ed3ffa9bf8482677eeaa321695c4
+b4adf926054d04795131677322d37ee30ac67c249753f30dd082fc5c2529dca8477181cad8853cc1bb6751585fbb954c4271
+59898882ea51b2462f12875295a8746663199882b2bc44a9d128e1d45aa82073be25ebb3dcccb6639dc7a819a667271128cc
+1759815c4514cb3a32c3fbaa6de00e58a6b6c7af1f0fc4a21fca5bcb4151c1d0b769a0e7ee5d1129b6ebcd0e5f702db04d5b
+181fa4c3ce4d1ec4be0f8508f59fea28b1d15847c92cd2a9971ac4c8b88c025d7767e60666799baf3281e3314176e632818b
+8142991995185c0134804381eb9951d30cd15305dd4cd1116a2ae08e5aa61911520caa2e28242a0398051d47489e71b60596
+02e3528a9a2b89587cccabcc2aea30855f9987042f75634119d06eb83ef7f08ef50a5ecab41fb8c18cb652f858b5d505860b
+c5e960bd00c98bb5623a1374280ae18f7aeb76faedd426ee4347e4750e2eb2a661fd9f7ee2e1016d7cade20e792d62403c47
+16125ea1a562a44e2598b971831bccc87370bdae6c389c843116a9085b5511a370b8c41797e23a50b2b9b4c4af8c407242c1
+fd430b5041551cb457099978b4c46b48f139717d4aa6352954a431512d56638710df8873bd62118b6251743edd46dff8c123
+72daf58b4b57b5e0f119b50d0c4175ac1eef8b4ef6db19a4b02568a2be656d8a6ecca54d6c53a3b0961a2394becb897511a4
+6d5ef92086b6ce3a079efb8b0568fe3c874f4c1fa4e616c5d30455dc3a5e25e80a23a968cc2ec62057110c651aa7ccca9d31
+5515f705056e2b9ddea1d330431a20c2f30e19501bee3557338f09c404d2ea1641f12b188aa56b532554f531189556364773
+1025e60c825cac7f0b72b98bd4adbb9471f3083885bc02236d40a03c2a7275055c8b0e4dd79fd4568322d79b95620b270f04
+65641ac148e25044dde5f8856aa80daa5ffb005f442d56a8bfd33044a9df2b479d4b475d473470f64a016207871fd44c152a
+99b70dcaf825e1867e0f4caa43d9b6f87643f511296e9e627e61ff00510f733a463e6a71df52b1c4aec9730af30018ea0352
+6d5001898b4d4adb1690ba2301262a1e516dc388f6e3ea113b8ec0b3b9a97ea5e1ea0417751d5c55c13ee24c4b15254de386
+7128870c780272895cfcce100de1fc348609180b002411209a8c538844821a777e20e10ab0771e505a371c00c82c2b881782
+5b85ae884d0859a617d5f70dd2ce5d9ecff63e01d527db32b4c23bf1f11f7a33780cdfc7ea010dfa1bc4612bea52de3e229f
+8f11734454de1b9c4c7a73306bb8d8cccbd879a8f56724d4711a413116cea22313444976aa362d404ba95b4a70622109af18
+830b1b9701a26020f599634904a5e99f08e7b2362efdc46aa65f9938b849466a90d9e04cab16d9b47a8221403b6006015688
+d410803303ab2f212e2286ac88c1878221e1668998137a97559b3ad435d40e1591ee75c0265281e9401100936dd6c2f44727
+47533a59a38fb99ec3536a7512d8896f11b6d1dc4b2a543c41a0f99bbf9811a66514a95c4d459afcc6cb88b2f3322cb2e73b
+228379582ddab8a000100082e1b2354a8505753367538e99ff00440aad1032ad4153388855b135717305f286f0460c9f407b
+61307a63a2252d644ed88a117287d236ad0cbdfb8ae87818cacee410ee4dc70829e9610c28b835050a531509ece52c164d3b
+4c90afb250d851c975177c37ad3679ee593a56e180e46e53f4a8bb427cf2c26a506f7288b2f4dc2f94183340cb3f1275d448
+149ec65ebb6e2e0dccb9cc2291a62142e1c18c4133e213c5f8980c6a0cd465e77e2289b999c5c1e6e21d666586258bd4be3d
+78e76f98e7b07a83e7fc22ddd236aac1e2574cb8a9be2e1011606b7360b0314988aa853170800c3b5f7d44f141e28b94687d
+135d767434cca85dd710118bbc5b772d0143863762e145f1280af421aeee60b3e98a39bd7351df59ab49069965d31c04514b
+0d4a32d421a3306dd44aa110bf508262438976eaa6c27116cf52e0ca2eea0ca96f30901f71750d46143f11b4770cae1ee252
+dbb205ae2a55e189d8aea00a6ff8400c18884199452d5c46aeafc03d4309b957c8ff00dfb8cab7491234a56c2aa1a093bed1
+130673ca08205fb984a81e8adc10574d2312908f357517144b57630c7c417550cb6d2fb12c308af304a6d8a7510b22908ebe
+235b1803780e5ef3508b425f63588dd0a16f1057c398160ddca45ee1ada2b444b5ddc417011d00f986d4e200933d542e840d
+ef7d45462c910ee3dab7528e55d902f0649516fc474efc44ac9b984e5e6658bccc2ddcb82d5e222baa628acc0225fa95996a
+280daf53242d5ad232134c129e6f44e7a34adca9960369dee050bab8a64200dc4c2cbd281ad73097433772a83831cd1127ea
+258d16ca48955af631f274b58c3134357b7b996168cb15f5326c71e60de14472ae087a74bc0bf98a160a54a6e3404aa2e995
+a32f9ee328b9cd89971988766397654081d4ee6008f33434c201c40e88aecc1a34f88ab57e6215cde26abaaf1091564262f3
+2cd54a075985f9997983925d377015188d4550c54cb12c57605978a42ac157dcaaa260355c400762801bb805c5d8b36f530d
+805b44b9b174a3c4ff005288ba9775a8db0ce5b86da9570aa9bdb44a986394944151d1862bb22acf57c47b9098674c56a8d1
+40a55d5f7156f6cbda8e91d9365478c4a02b7cc242d2e28eb772c4b2d3fa948e6e001bccabcc46725a26619fe295c5c56ea5
+4f04c5f7cc5ea5bd4d8b99361ee15c429b43066605dcb21b868ee77413755a9dac00d45cd7643825c24c442a0f2d30dfcc67
+de58e7a5c2bee285402596c7850456e3201cd0ee5e30bee2b6bda55076db5cc001c96a14521ad2c029f43a21c17d6de09482
+0e73a8d85bb950a4509e9ccb185c3429bc9de1823ea85523cfee13ab00bef1190f88816f108c1e6519b9876bf0c1ceefb89a
+83a8e8ac105b3dc3726b88086101f115e61e699641775fa96647cc66c865dd4c4b44054b8b30d23a8502a0a2de25c1788865
+225f9972c2910356bb5d4e7c7bc6f8194a85cbfb8cb10abad1e6509f26e5d642a3327638c1ee961c2c949700d80403607bf4
+c3fcd2dac7c42aee38c6bccc3a1ce34ca3316928b21dd4b9b797c6a8f9888ae32435e8d7ccb29c2f63f2ff00932c4a22a7d5
+7e654d1551f51d929a34a3bcf3510207a404d1ef88b862c46b12ee807328714e61f21752bdf5ccac2ea570532b186ad4c733
+beba96079a84f352e376110b3884d7046ca7216c4a73dcd331078b966ad4042ad661067a9f513cb31b3ad403bc4762165dd3
+7dcabaa3312b5716b317668e270f561e05f888e36d6f21cd47f6fa54c3293a4fc62477615004be6dd7e65571aabe30143f32
+a882a5f90fe9603372d4a591126c26289b427c9fc45b0ec3cd312f2d21e16eafee28d48b339625ad7ccc311e5437c18635d2
+595307d81252cbe8ff00e460371e5c0c5166526eb48c09064560086d4eb702ea27a62c15b88a7172e66a670c3c46a52c3ba8
+6b6ce6120ddd7106856a507a9ac58083f3fc0651e665441ec5cc343be2152b989ea0b4266a0a021074ca1c413cc878b981c4
+4c5c017e586250450f40f702e1a5a310bb42ecc78453f12a8a55613c3c7a8725698938bbbe666a1dad1e1bd58cc96ea3b3df
+ff0062811e29bf45e6a29c9ef71e29529d258a2214837c9e653a727dc1cca30c401a75d2d5788278ece9d5400580c281abcc
+70e9802df662d66b7804e2102028066cd3f551c34158ea9f502fe20ddac43be78e6680dfb9a6d67b806180cb2b28ebcc7bd5
+fb95acd3c416c1ae6002d83cc52a689b571b698dd3be657370d7cd2cb8f370ecc789508b42219a32c34b8b961aa6646095c3
+2d87128685f88585559b8032cc53d303b7633b9a3c017d57500178822fcb2e2853355bc518840e906bfa8df286884815f8e0
+aac02aca944e06dfa89bb211231a753271309e39289f0ac7adae5ffe2a50ca39763dc656ab2852c3212aeffb8fb28028d0bc
+4a2706d6f1b1f77013c5903cdccf2f88f8567b80b564a96f1e2600dcba9c90a0bc4ac2410166128cba8d1576f98d968c48b3
+8feadcc3496af0545a71283cc11b4a7f7312c47f69403dee642adea215620b3ce25abc46057770c10c4bac6e51210bcf50ef
+d17855ba5887004d3bf103b856b930377294ecb6ca4504260423918b6cea2a2aabbdcd00e1aaa84c9571700efb5be6380585
+5f72c006c29c41de6c7512937bc7705ceaae792292c1e6995940b43b712860e546dfa97687999422966e37172465e629d6e3
+50704650dd412c00e611132f31494a43b7ec8a361f31f03b897736724759711f39439d6e3a0acba0188b107a46918509ad44
+4c9298599979984b47635c0eaf883da9b0335dfdca373fc023b916ede53b97030587f5015755797995634031df0459772878
+2f1075f605ea0cecfc73085a35851cccb56e1c24d9c6d99888b4695b218085835cb2ae4aa759951aea2e2cacc3dd5057a2e2
+ad6001d401fa8ab0455bcc155dc215d10c44baa30559cc04ea30b5f4220bb40d90fb8ea9c3ccb96b025287ab95466233c789
+699e2752b169a6546ae272289422ae6e55aa4aa6a1b601e2286d65e1ad4c4cb52ba33010cd44341145db76262f713e901908
+b7dab68656515d728ac5622a8a84426626dd41cb34d0660d8125b4de7cc643da141735a4ed78820357859af1113506ed1d40
+00192d76dc059f24210c48d8accec98380073f7389c0203fadc08a0d80b8287cc20d63c456719d40677999f188ec8017880b
+d9334ad32b9797552a0df51e260663a3ee28b18d4d442ee0d6b4bb9e14c34182c511775b98332875fc7e094d87a9f560aa9c
+bdc1236b0f491a1c9705ff0067501479543ba5e18e3ee6ed3d64bc115958ba183edff6665b30bbf9735d715149ac5a2fb5ec
+8f6b3bbb23c306bcd29ba61c4d614ba1ff0020052d8b526c7ff5cb9520132bff00d86c41627185cbd23590237ea309449b68
+99adfe18cc4178b5788fc5ae3d4c5c74c102165cdc2b44186bc211e278aa0552ea19510d0b918c44d420b29f508a96308739
+9ea1db3ca4a90334a5646d1b218aa2f50062ba81898e5529f98b0b885374c7ed32d4199c4705cc34bea3fd389acd9986d88d
+062994d0d01a15b6e5af2f852eaf64cea4985f83479d422e551a34ce31f2bd47c4ed261555787d40c91a08a299732afb300a
+13bfb843060f8aefd9c9e270922f6fdb9c7f7282a229d347362f3ce60a95c028a7ca177c373193eea228b73ffb31013104bc
+5e65620717e4711c8e58d9f102fb25ba65231baccb4f7718ff000208d615de0232a18ee6743f110e6a58ccba9a8598884a06
+23a40baea35ed7ccdbd312fa31c34e2a1cd985651e60438c78988bbd4c2247469c44c6f111a941640ac367a8b3dff51ca08b
+0a04f5ad59d98b9449b8f544313f21e8098397c42f5c1585cc85272c7c451914cb43ea30b8d4c76e495bf9693f040fb6d285
+fc60cab5072f8d4bae196c9fb86f02b6232c67b585a2adae7c5e489afeb3339abf38dc3aec97c1d0ce55bfc46019c0983cc0
+eaa033832c774a48c37aadc0097897bd44744ad85df116e557a882bb7b94a8455513386d8736297308a433ac185aa31e62a1
+ad45d1863933701cb7295423d84c1c6a6b418ca688cac5b9ee731771472c032d30da730a9069798ddb8945b20eca9982cbf4
+480f68dcb747516fb1966a8bc95465f82b33139dab7471f76dc50a8190d1bf5e660f1158acc75ee1fd368852ed5aaaf51b58
+808b978abc4a099450f850108f3805975a3152a49d4f4af2ff00e208c86866d6a80d45ae8e7416d779edadc26a7085d8ed8b
+8d5d5356f52ce0e1ea61123915b1d0a11e239152c6ae12559ea51038ea366c4f32c0ac47082a9964aae228a65e61b326542a
+8ad407325f62217d1359b9515623831705e2a606b11183518c2d15c949b8315c3b854b66e830ca30de569c221b6bee5a02df
+64b1cb72d9705240badd96b9ccace944036c0fb86a8c59ba3374500f9e259a6ab2be8e8ff27c45801e65b05def0044896357
+5bfc4a894e86d71e1e4431ee375cc02ca788e9b20a6c6f8ae08d84c6caf2e098b3658d121ce3388c32e0e5c1a96b915daf4f
+d4d0b119799a961734920e1512d0b883d1609a1fa8a36876951e8a0ee5226a54d5544a014c38996e20d44a4b986868820758
+8b32c7b82e539f316e73339f043c23025cd218e0d1ce615818eddfd4b30477179b8271f4c4a7f0415a943a997933792ef172
+ac84d001507eea1e0b60b21614a6a8e73732bbc627611473dc0cbc66060ddf5eb72ea5acbbce02bbc44aa84d6a9be6f8e655
+ed08e4210388439cbc32be1085f117f941df08327929dd9677150402428397bf0d6a2511d2b665b7bcbf513b28f32adb4315
+5fa8cd0061e5b88183fe4753f71cac6f9818b2125ede623355136b8962d89b5d63084174517059580941c91ad6e3a96926b4
+fb84a08804acdea02f18f114b377e2000b3fd44c3579f731a85201c198a582cf98f875220466f269e2354cbbccff00a1956e
+f2aa9de213cba78821962dee0546cec846f06c2bb609c390cb3cb965e2bdc12d10526bc06cfa9708c38877ba14198c986b3d
+2ddb9e6ffb99fe08055e280737bcc37bd57c97847682d43828483170f77647d43a27fe0b1fb256a21c877818d5e4a599ca5f
+0031a1e432be608259db9babe678bb71558b847484b1e531b12e055c76b1af4861a68964dd0cac560a83108b5a398019c4b1
+b0d435c97a8dc68656dd406f06577b4ce5c77dd4692f31d28098776c09a65261cc74b76c5efe444aafe26b611e906dc116dc
+dcdba82b86e63db1572ccb5ae0fea599297daa28128203b35bfefa87a8f4415e1b71effe4570491fc7f7b9ac4629c8388ae1
+2c4469803a8e4d7aebb3218341d732e3f8b646517e252298fa3756678af9958910d56a81529d6185a200b01ca177763eae20
+5ac768b5679428826519ad2f32d14608ea14f15334e9970c831caefc41049c4be9c4aa84ab2a1d30cb0a8ecd710da35dca2c
+3106ada564b48647b82723131c79e618639a8c2d4216e6542b8c4af772eb462252e35644168656242612b33773bd6ce63321
+9885388df44cbe995a5744bc6a15bacee002bb34872426cb4e692509036d3435739bfb9bf869d94c7deae13a56c8550709f3
+f996e02a4b9cfc903b46aae2b41862fd5170bc9e62c69d8015ecf1752f0d052e1c84c2e52f12df7c82a1717d5e25d3c95ac8
+03b6194f3cc06071b9a4cc1843549492b608b5abe8623c18516328d9c403b8208db00cbd4346f30b237102b9983b8eef3327
+a862328f0b67ab95a988219c23076c462a6a19bcbcb5bf7096b732f67a8c19288f6a2e222d1142d4770d44be6503a8394733
+6aa8640d51adcc7bdaf44b8d58892879e59e2039cf4e03317a8d2d171a17298ae5c66e059520102a9471d792a02f45d041b0
+ec5fa843674145bd80b7566bcc714a56c342847ab8c886f4dc8c3463ff005ca5b36ad37c5bd5c64364ac183d075062800302
+6d8854d54a21575f4c08df2cb42190498b89e91d1709c0a64061e66309624a2832916db806ee02ca15873c12a68da713054d
+f7300ab2a384ac03a37282e8d4235730db87512aa3110e4e6597d46b9386071980857c9081376288fa6a3dcf4ddc6b629944
+71abccfd76af88a97739c25ad9ccc89ccc5edb512ecbf0ee15954655922114c6cbafa2984b557b511c08041ba8eeba9686eb
+59f95cc34366db7f68642159b2d961b0cddde600f904acaf883bec6af8788b605d2ce231005b86f89628771b61dc07da1851
+7d82094bdb03c32dd900ecbee022cd9708920a91e2db989ab9123b7196692ee0b58cc4a9b5f13ea49400e7f8a2961aea5cc5
+bc47580a2052046bad7311e65752503f11c17b832ce02337f584b5e2a6453c73a3c70db9265b2ea665e600b58187042636b3
+e480f1cf0d8cb01e95f7e650d6ec7708b8880abe92106070050ffd94587368f7170c1c473c1568e1f98814194a4cc6a015dd
+32f820c4e8c4e0e2333ddd2b2b2a119ae53ca50814db6c2546b53819956135063cc497c21116fee5aceca2d7c4bda5aca3ec
+8101834567c472855ea396d3519a50cf333459ee541f6a8e0fd2599caf516d4e65e63704e443a0535103cc2b118ba96e99ea
+120accc16e0edc402a8c015806131c8c6e47960d91a895288724c8a31d44bb38874a353e8013c5a01e6585aba19acea3e44a
+cd26a05b770babf13c761931fec521d122cf1dce3095c0af72a17db701f9d54aac0f01eae77185540753767c2b0514168383
+c0821b45a1d1e20bdc901d2c4270c1769554c1b612f0b1856aa89a73a9de5f883813d03ec97ac0c3b3da40429583860001d2
+6482c510a9dfd463054aa0827e91d8b17e652b330b41f737c1c63514ab072b31219a904a2c501965b55e4850c99b658a74d4
+c6ad316155083b65e5d915177372a6a665d7f946b14585d95a65102941c25aada9aad1ec84d7396c47fc992f5b1dfcc5016a
+e41898daee1f8b2105662e858118181b3bc3774d00c2f8948cc6f0c9e98ed483e40ea658dc3b16b52f0c2bbc6a10b104ab97
+4d39b973238e6105cdb04877e26ddd1d46ef2d713c71c7888295bee502f28a8c6ce3ae89d4348f45ab7f3d4a4b3b451ee180
+9a8801a220ba8591a663cea58532ccbca9304e2d186a7cb0302ad616bcb3307c6f2fccb1e7c42d6a505dd130204e18a096cb
+079a992f030f2ce40dc031c36cb8721b8e0419edf700402ce06cbf53a35010d473c889fa63c1ef922dab2dd28fab95bb217a
+3e1c450a8bbb80f8aee50187bc747825ac00a3569e4952282ed4bccd1c961b8eceaa172f7145b531db0d9052f32e582470c5
+65b9959f1a4948b6b8a9613813663f10c2eef9635c25bc4e06c9932d3ee0aaa64f30870c1c0f269958f2a857b3ca37272df9
+8063153185171f880a86750e8476dea418de257b8ee2d882bd71fc3031f7038fdcc1aab84846a21f50a2bdea1ede68ff0070
+3406ef30eec404a2bf69717544c6788749e8536428dbda20e1c8c6072d8101eb497930c0d05ef82658f32c63ee2568c3c1fa
+962afa239f823879e4a044a8819595f1e259c27af47716385965e0ebcc69063371768840311dc311a8355dcb01d4a0a0fb84
+2b1f3997db8bd728dcf7005fc4c0a715ccc14f7b8596cdf3105c7e252d86045d92e5a6391ab690c5a320228f0585914f9944
+eb0be08fe18b39a2f10d15daca72616527e66235bee28263b504b1398d0d5b002a6af894cde21672c8968756ea5b2c828c91
+c4a3ea0bd2a61222886d9a1d3d931242448ed3cf862b69627490e590572628102d1e7ea5002061145eae005edcae61e8d0d0
+5acddaebb71e5833a1bd6bdf23e08c6d2ede0741c1e2354ad666a34e615c54bdce08a16e5aa8d457f030471e237a3d4469d1
+03486528596eb8834414cc510ac7502c764c1ad5b03ade6175dba8ea9e56895a8c15380bd5cc47350bcd30ab62564f128177
+145d4c2c2c8e1dc596f4f994a36770b918205b5ee597854d8bb6170704b4a6a6654b7e2508ac8cb4d5a735c406b491fc8226
+2e0c70e78ff50088013f00bc7b8a88e4035f6952ad8e32b3196632497e05853b957ecfb3e885272eb91d3b3058aa2ed65e92
+ae8c3354c1888682a8d546c3cc229c4b0a5baee0a95df70b229750458b8f316d8fb8cb7f119a4b0bd404687b872c5f170d2a
+0a816af1e210435adcac9d2f728cd0fe61ba254e5057b8edecfe463cd3a9c8e9810c66520e2f171082b5b65586a8942d55e0
+9458191ddcbcd0ee08ae07fe10053a9c5ab89f282135ee38cea228d8b0aabbbcbb802fba3c4565a676cb51ca2aaba8c80b86
+ae258b4561df2c4266fab9773b6ef1287682f235f3012e1b8031c4b1dc217588a9869392364a874152e1b01ee5686e51c1a8
+9e05440acd40a2dfc4c8c11bb6931b3e12b5551d47779bb5f8965bdc1a042db6376aaa7a8c372d7766e5985c4282b8220e41
+825c8b81703de62a5e98215530ce2b1a8c1aeaa3844dc4179f728856fcc220ba4e20a179972a3e6d953eee222669a98cd1cb
+b986ac0d0ca2b8f21713dc8d095bbbd446a85e33087b44a23702a1c9fea711046f75ddc28d71cdc02ec0f24548e2a252cbd1
+1b76a6ecc10501467b22bba9150385cbea3d8b7cc012969ee5d979100eb5c54c0d060dd1008cbeda940e3e52dced2884265a
+8e9731b12764ea22858c55d1dc05ddc2c590abed991aba3750b0d3f72d655dc4af30424190bb967969a43d0ed972ac4ba10f
+b635f2986bcee1066dc6aa24a2cca7632f4404e7cc40e097691be256b6ebcc1c200bccb3229ad0107248c120d7ccbce38c4d
+be198a37b4a852b97c4a0057cc0c7620428011054602a656d51b27184b380771506949626bdcdcea596ed5e23b433d45b6f5
+072ee87ce6303dbbc005135a97e9b3025365199c8c613424b10c1e6536089e09e2ef98316aa78209e2a5bbf544d17921a5f1
+973f79c445318ec8496328d05bd4a1b1b65c60b25c8e49a018d9dc351a813662615aa3c3286cd798edd17cc058475512c847
+b65018be9cca0abf88b8fea3bd5656a6da06ef3140e1f3029053e669bb1317136059f31beeea83b61ac65e61bba602073e2a
+622e8df30934a4ee172d04891cdbfa8a262cea21770e2613c17ea70bd43684b676ee006a1509b967c1997876c68b142462d5
+b6f64a32af985ecafa8cc6a2b17b82dee937115f08c0203a80179f101125ee3696d950d3d5c575cfc13cb584c6368772c139
+2a2737ae2562d220d0db14a36cd261e6e70b4f2434b3b8ab55083f9615d6ae0bc9a399620851aa0be61f1ace61af482ef689
+ed2cb9753215bf51b17f100a296ee2a9aafcce483ea5edb1bae20182b030b43572c2596f11d3fc477a8c8c40c3a800ae3301
+28df502bc5aee1a7f0437dc5438a6b71e480192f302c4ac280ed5c57f32ae1784b33af50897a792bf8820b6d807b65234d6d
+863853820b8dbdbdc0828fa956280b19950b3e0886863110482e44a8c4b8e479788d6729295663dcadaabbe664568da92a47
+6d0f10fabe6223558a96b2f5d4451396c8572a4af23ee0aed641141af8dc2575ccbf2c2df7156d52216a317115d794c889b9
+9c26698dc9c291b8341e2641651b31631a8206f100f0c4052a234f720295dea072d626461c7702ec4be6e6179665d9961114
+cd84b08be23e06e22e5396e2190aea022204d541480b3b8d774fcc732e08b80a48c3012c4cde20ecc14622605cdee0a00e7f
+10e69cbc91a521e8e25e52dc2e2ba2cd46053071381bf3144d257968e2160f1029b4002d55b960d3e9ccd595c5419ab063a2
+3a97b842ba94c798bbc475437f32c59a8d6bbb892e86b6c1dc7d4404b4cd85f9978959a965c56a37a04597e7c6d21c1b1698
+993b444e6fc32a36b9f10e6edf512e56371e0f15980a6ccb064ab226978ee2d50b5618040f12f6bbcf17039072519d468f23
+df3018caee52faa2669e7c4c15cf0d43178979c511caf30c271e61b0582daee020a7e65d5e0755004ac46e194f2c16c02a2d
+c78d32ee3c6e334225e08d84af171c1cdb7516bc04a5898398de4d373fffd9>
+endstream
+endobj
+11 0 obj
+<< /Title (Bill Shoap Resume) /Author (Bill Shoap) /Keywords (Forward, Deployed, Engineering, Healthcare, AI) >>
 endobj
 xref
-0 11
+0 12
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000127 00000 n 
-0000000197 00000 n 
-0000000323 00000 n 
-0000003114 00000 n 
-0000003240 00000 n 
-0000006530 00000 n 
-0000006656 00000 n 
-0000007900 00000 n 
+0000000121 00000 n 
+0000000294 00000 n 
+0000000467 00000 n 
+0000011808 00000 n 
+0000017444 00000 n 
+0000017541 00000 n 
+0000017643 00000 n 
+0000017748 00000 n 
+0000067994 00000 n 
 trailer
-<< /Size 11 /Root 1 0 R /Info 10 0 R >>
+<< /Size 12 /Root 1 0 R /Info 11 0 R >>
 startxref
-7970
+68123
 %%EOF
